@@ -1,0 +1,35 @@
+# Pre-work · kit por sesión
+
+Cada sesión tiene su pre-work: una guía que se manda por correo, un script de verificación y una forma
+de comprobar que la persona llegó lista. El objetivo siempre es el mismo: **que el tiempo en vivo se use
+para construir, no para instalar**.
+
+## Sesión 1 · Del problema al PRD (entrega: jueves 3 dic, 18:00)
+
+| Archivo | Qué es |
+|---|---|
+| `Pre-work-Sesion-01.pdf` | La guía que recibe el equipo: 8 páginas, ruta Mac y ruta Windows, verificación y ficha de ideas |
+| `prework-s1.html` | Fuente de la guía (para editar y volver a exportar) |
+| `email-s1.html` / `email-s1.txt` | El correo de invitación, en HTML y en texto |
+| `../instalacion-mac.md` / `../instalacion-windows.md` | Guías largas, con la solución a cada error |
+| `../git-en-15-minutos.md` | Lectura opcional para llegar con el vocabulario básico |
+
+**Cómo se comprueba que llegaron:** responden el correo con la salida de `scripts/arranque.sh`
+(o `arranque.ps1`), su sistema, su nivel y sus tres ideas. Quien no responde, recibe un mensaje directo.
+
+**Bloque de rescate:** jueves previo a cada sesión, 17:00–18:30, en vivo. No es una clase: es soporte
+uno a uno para desbloquear instalaciones.
+
+## Cómo se edita la guía
+
+1. Cambia el contenido en `prework-s1.html` (el CSS está arriba, comentado por secciones).
+2. Exporta a PDF con Chrome: `--headless=new --print-to-pdf="Pre-work-Sesion-01.pdf" --no-pdf-header-footer archivo.html`.
+3. Revisa las 8 páginas antes de mandarla: las tablas y los bloques de comandos se desbordan fácil.
+
+## Pre-work de las siguientes sesiones (borrador)
+
+| Sesión | Qué se pedirá | Evidencia |
+|---|---|---|
+| S2 · 11 dic | Cuenta de Figma, producto corriendo en local, PRD actualizado | Captura de `npm run dev` y enlace al PRD |
+| S3 · 14/15 dic | CLI de Supabase y Vercel, cuentas creadas, Vercel conectado con GitHub | `supabase --version`, `vercel --version` |
+| S4 · enero | Llave de la API de Claude con crédito y límite de gasto, Sentry, PostHog, guion de demo | Captura del límite de gasto y guion a medias |

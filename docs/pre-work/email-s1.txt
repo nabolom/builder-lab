@@ -1,0 +1,59 @@
+Asunto: Pre-work sesión 1 · 45 minutos y tres ideas (viernes 4 dic, 9:00)
+
+Hola:
+
+El viernes arrancamos y quiero que llegues con la laptop lista para construir, no para instalar. Por eso te pido entre 45 y 60 minutos antes del jueves: instalar las herramientas, correr una verificación de dos minutos y traer tres ideas de producto.
+
+No necesitas saber programar. Vas a construir tu propio producto con un mentor IA que te explica cada paso, y al final vas a poder contar cómo funciona cada parte.
+
+LO QUE NECESITO DE TI
+
+1. Instalar. Terminal, Git, Node, GitHub, VS Code y el mentor. La guía adjunta tiene la ruta de Mac y la de Windows, paso por paso, con el punto de control de cada uno.
+
+2. Verificar. Un comando revisa todo y te dice qué falta. No instala nada: solo diagnostica.
+
+3. Traer tres ideas de producto. Veinte minutos con una ficha simple: problema en una frase, quién lo sufre y qué hace hoy sin la app.
+
+EL TALLER VIVE EN UN REPOSITORIO
+
+Todo el programa está en un repositorio de GitHub: las reglas del mentor IA, los retos de cada sesión, las plantillas y tu bitácora de avance.
+
+  git clone https://github.com/nabolom/builder-lab.git
+
+  Guía completa: https://github.com/nabolom/builder-lab
+
+CÓMO SABES QUE YA QUEDÓ
+
+Dentro de la carpeta del repositorio:
+
+  Mac:      bash scripts/arranque.sh
+  Windows:  powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1
+
+Si todo está bien, termina con RESULTADO: TODO LISTO. Si dice FALTA en algo, no pasa nada: mándamelo igual. El reporte es justo lo que necesito para prepararte el rescate.
+
+RESPÓNDEME CON ESTO
+
+Contesta este mismo correo, antes del jueves 3 a las 18:00, con cuatro cosas:
+
+1. Mac o Windows.
+2. Tu nivel con la terminal: nunca la he abierto, la he abierto alguna vez, o la uso de vez en cuando.
+3. Toda la salida del script, pegada tal cual.
+4. Tus tres ideas, aunque estén a medias.
+
+SI ALGO SE ATORA: RESCATE EL JUEVES
+
+Jueves 3 de diciembre, de 17:00 a 18:30, con tu laptop. Entra, comparte pantalla y lo desbloqueamos en menos de 20 minutos.
+Enlace de la videollamada: {{LINK_VIDEO}}
+
+Una cosa más: si tu laptop es de la empresa y no te dejan instalar software, avísame hoy mismo. Hay dos caminos y los dos tienen solución, pero el viernes ya no hay tiempo.
+
+Nos vemos el viernes a las 9:00. Llega con dudas: eso es exactamente lo que buscamos.
+
+Un abrazo,
+Leon
+
+--
+Desarrollo de producto con IA · Equipo DIT
+Sesiones: 4 dic · 11 dic · 14 o 15 dic · enero 2027
+Guía adjunta: Pre-work-Sesion-01.pdf
+Repositorio: https://github.com/nabolom/builder-lab
