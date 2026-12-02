@@ -1,18 +1,20 @@
-Asunto: Pre-work sesión 1 · 45 minutos y tres ideas (viernes 4 dic, 9:00)
+Asunto: Pre-work sesión 1 · 45 minutos, cuenta de GitHub y tres problemas reales (viernes 4 dic, 9:00)
 
 Hola:
 
-El viernes 4 arrancamos a las 9:00. Antes del jueves 3 a las 18:00 necesito que dediques entre 45 y 60 minutos a tres cosas: instalar las herramientas, correr un comando de verificación y escribir tres ideas de producto. La guía adjunta tiene los pasos exactos para Mac y para Windows.
+El viernes 4 arrancamos a las 9:00. Antes del jueves 3 a las 18:00 necesito que dediques entre 45 y 60 minutos a tres cosas: crear tu cuenta de GitHub, instalar las herramientas y traer tres problemas reales de tus proyectos. Esta vez no usamos casos inventados: vas a construir sobre un problema que ya tienes. La guía adjunta tiene los pasos exactos para Mac y para Windows.
 
-Nadie del equipo ha usado GitHub antes. La página 3 de la guía explica desde cero qué es la terminal, qué es Git y qué es GitHub, y trae tres videos de 20 minutos para ver antes de instalar. Si nunca has abierto una terminal, empieza por ahí.
+Nadie del equipo ha usado GitHub antes. La página 4 de la guía explica desde cero qué es la terminal, qué es Git y qué es GitHub, y trae tres videos de 20 minutos para ver antes de instalar. Si nunca has abierto una terminal, empieza por ahí.
 
-LAS TRES TAREAS
+LAS CUATRO TAREAS
 
-1. Instalar. Git, Node, GitHub CLI, VS Code y el mentor IA. Siete pasos por sistema, cada uno con el comando y con el resultado que debes ver.
+1. Crear tu cuenta de GitHub y revisar qué plan de IA tienes. Página 3 de la guía: son cuatro pasos y no cuesta nada.
 
-2. Verificar. Un comando revisa las seis piezas y escribe un reporte. Tarda un minuto.
+2. Instalar. Git, Node, GitHub CLI, VS Code y el mentor IA. Siete pasos por sistema, cada uno con el comando y con el resultado que debes ver.
 
-3. Escribir tres ideas. Para quién, qué problema y qué haría tu producto. Una línea cada una.
+3. Verificar. Un comando revisa las seis piezas y escribe un reporte. Tarda un minuto.
+
+4. Elegir tres problemas reales. Para quién, qué pasa hoy, qué cuesta y qué haría tu producto. Anota también si crees que necesita IA o si se resuelve con una regla; si no sabes, escribe "no sé".
 
 EL PROGRAMA VIVE EN UN REPOSITORIO
 
@@ -29,14 +31,25 @@ Dentro de la carpeta del repo:
   Mac:      bash scripts/arranque.sh
   Windows:  powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1
 
-Si termina con "RESULTADO: TODO LISTO", ya estás. Si aparece "[ FALTA ]" en algo, mándame el reporte igual: con eso preparo la sesión del jueves.
+Si termina con "RESULTADO: TODO LISTO", ya estás. Si aparece "[ FALTA ]" en algo, pega el reporte igual en el formulario: con eso preparo la sesión del viernes.
 
-RESPÓNDEME CON ESTO (antes del jueves 3, 18:00)
+LLENA EL FORMULARIO (antes del jueves 3, 18:00)
 
-1. Mac o Windows.
-2. Tu experiencia con la terminal: nunca la he abierto / la abrí alguna vez / la uso de vez en cuando.
-3. El reporte completo del script, pegado tal cual.
-4. Tus tres ideas, aunque estén a medias.
+https://prework-dit.netlify.app
+
+Son pocos campos y se guardan mientras escribes. Ahí pones:
+
+1. Tu nombre y tu equipo.
+
+2. Mac o Windows.
+
+3. Tu usuario de GitHub y qué plan de IA tienes.
+
+4. El reporte completo del script, pegado tal cual.
+
+5. Tus tres problemas reales, aunque estén a medias.
+
+Si algo te bloquea, escríbelo en el campo "¿Dónde te atoraste?" y te escribo por directo.
 
 RESCATE EL JUEVES
 

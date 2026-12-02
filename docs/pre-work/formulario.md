@@ -13,7 +13,8 @@ Si no hay formulario, el correo pide lo mismo y se responde el mismo hilo.
 5. **¿El mentor (Claude Code o Codex) abrió y te dejó entrar?** · opción múltiple: Sí / No / No lo intenté · obligatoria
 6. **Salida del script de verificación** · párrafo · obligatoria · *"Copia todo el texto, desde ARRANQUE BUILDER-LAB hasta la última línea."*
 7. **¿Qué te costó más?** · párrafo · opcional
-8. **Tus tres ideas de producto** · párrafo · opcional · *"Nombre, problema en una frase y quién lo sufre. Si aún no tienes, escribe 'aún no'."*
+8. **Tus tres problemas reales** · párrafo · opcional · *"Para quién, qué pasa hoy, qué cuesta y qué haría tu producto. Si aún no tienes, escribe 'aún no'."*
+9. **IA o regla** · lista por problema · *"Necesita IA / Se resuelve con una regla / Las dos / No sé"*
 9. **¿Necesitas el rescate del jueves?** · opción múltiple: Sí / No / Tal vez · obligatoria
 
 **Configuración:** recopilar correos · una respuesta por persona (opcional) · notificación por correo

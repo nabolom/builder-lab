@@ -1,12 +1,12 @@
 # Guion de demo · <nombre del producto>
 
-**Duración:** 5 minutos · **Sesión 4**
+**Duración:** 6 minutos · **Sesión 4 · Demo Day cerrado al equipo**
 
-> La demo prueba una decisión de producto. Lleva cinco minutos y responde: qué cambiaste, para quién y qué dato lo justifica.
+> La demo prueba una decisión de producto. Lleva seis minutos y responde: qué problema resolviste, para quién y qué dato lo justifica. Al final hay un minuto de preguntas.
 
 ## 1. El problema (45 s)
 
-"<Quién> pierde <qué> cada <frecuencia>. Hoy lo resuelve con <alternativa>."
+"<Quién> pierde <qué> cada <frecuencia>. Hoy lo resuelve con <alternativa>. El dueño de este problema es <nombre>, <puesto>, y esto le cuesta <cifra>."
 
 ## 2. El antes (45 s)
 
@@ -20,9 +20,9 @@ Muestra cómo se hace hoy: la hoja de cálculo, el WhatsApp, el correo. Que se s
 4. Muestra que los datos están protegidos: cierra sesión y entra con otro usuario ficticio;
    no se ven los datos del primero.
 
-## 4. La función de IA (45 s)
+## 4. La IA o la regla (45 s)
 
-"Esto lo hace la IA: <tarea>. Cuesta <costo aproximado por uso> y tarda <tiempo>."
+"Esto lo hace <la IA / una regla / las dos>: <tarea>. Elegí <IA / regla> porque <razón>. Cuesta <costo aproximado por uso> y tarda <tiempo>."
 
 ## 5. La evidencia (45 s)
 
@@ -43,7 +43,7 @@ Muestra cómo se hace hoy: la hoja de cálculo, el WhatsApp, el correo. Que se s
 ## Checklist antes de presentar
 
 - [ ] La URL pública abre en una ventana de incógnito
-- [ ] Tengo dos usuarios ficticios para probar el aislamiento de datos
+- [ ] Tengo dos usuarios de prueba para mostrar el aislamiento de datos, sin nombres reales en pantalla
 - [ ] La demo no depende de mi laptop (todo en producción)
 - [ ] Sé qué decir si algo falla (y tengo captura de respaldo)
 - [ ] Puedo explicar cualquier archivo del repo si me lo piden

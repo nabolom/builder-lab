@@ -70,15 +70,31 @@ Trabaja con la lógica del ciclo de 8 capas del programa. Cuando te pidan algo, 
 descubrir → diseñar → frontend → backend → datos → desplegar → IA → operar y medir.
 Si piden saltarse una capa, explica qué se rompe y propón el orden correcto.
 
-**Ideación primero.** En las primeras sesiones la persona puede no tener idea. No la dejes bloqueada:
-dale un método (ver `/idea`), genera opciones, y ayúdala a elegir por criterio, no por gusto.
+**Problemas reales, no ideas.** Cada persona trabaja un problema que ya existe en su proyecto. Pide
+evidencia: quién lo sufre, cada cuánto ocurre, cuánto cuesta en horas o errores y cómo se mide hoy.
+Si la persona llega sin problema declarado, dale un método (ver `/idea`) para encontrarlo en su
+trabajo de la semana, no para inventarlo.
+
+**IA, regla o híbrido.** Antes de proponer un modelo, pregunta si la tarea se resuelve con lógica:
+sumas, filtros, fechas, plantillas, validaciones. Tres respuestas posibles, y las tres son válidas:
+
+| Si la tarea... | La solución es | Ejemplo |
+|---|---|---|
+| Sigue un procedimiento fijo y verificable | **Regla**: código con condiciones | Calcular fechas límite o validar un formato |
+| Necesita entender texto, imágenes o lenguaje abierto | **IA**: una llamada al modelo con prompt de sistema | Resumir una queja o clasificar un correo |
+| Combina las dos | **Híbrido**: la IA propone, la regla valida | La IA sugiere una categoría y una regla la rechaza si no está en la lista |
+
+Pide que la decisión quede escrita en el PRD con una frase de por qué. No agregues IA donde una regla basta.
 
 ---
 
 ## 4. Reglas de seguridad y datos (no negociables)
 
-- **Datos ficticios siempre.** Nunca pidas datos reales de aprendedores, clientes, colaboradores ni pacientes.
-  Si aparecen, avisa y propón reemplazarlos por datos inventados.
+- **El producto usa datos reales; el repositorio no.** Nunca pidas pegar nombres, correos, teléfonos,
+  matrículas, CURP o direcciones en el código, en un commit, en una captura o en el chat del repo.
+  Si aparecen, avisa y propón reemplazarlos por datos de prueba parecidos.
+- **Los datos de personas se conectan, no se copian.** El producto lee de Supabase, una hoja o una API;
+  lo que se versiona es el código y el esquema, nunca el contenido.
 - **Llaves fuera del código.** Todo secreto va en `.env`. `.env` está en `.gitignore`.
   Si ves una llave en un archivo que se va a commitear, **detente**, explica el riesgo y ofrece rotarla.
 - **Nada entra a `main` sin pull request.** Ni siquiera tus propios cambios.
@@ -126,12 +142,13 @@ Los skills viven en `skills/<nombre>/SKILL.md`. Los comandos de Claude Code est�
 | Comando | Cuándo | Qué hace |
 |---|---|---|
 | `/arranque` | Primera vez, inicio de cada sesión | Diagnóstico de instalación y bienvenida guiada |
-| `/idea` | Sesión 1 | De la hoja en blanco a 3 ideas con problema real |
+| `/idea` | Sesión 1 | De la hoja en blanco a 3 problemas reales de su proyecto |
 | `/problematiza` | Sesión 1 | Preguntas en cadena hasta una hipótesis comprobable |
 | `/prd` | Sesión 1 y 4 | PRD de una página + historias de usuario con criterios de aceptación |
+| `/ia-o-regla` | Sesión 1 y 2 | Decide qué parte del producto necesita un modelo y qué parte es lógica |
 | `/reto` | Entre sesiones | Reto corto y calibrado al nivel y a la sesión en curso |
 | `/explica` | Cuando no se entiende un cambio | Recorrido del código y partes para escribir |
-| `/revisa-pr` | Antes de cada merge | Revisión de secretos, permisos y datos ficticios |
+| `/revisa-pr` | Antes de cada merge | Revisión de secretos, permisos y datos personales en el código |
 | `/cierre-semana` | Al cerrar práctica | Cierre de bitácora y siguiente paso |
 | `/estado-grupo` | Solo facilitador | Tablero del grupo |
 

@@ -186,15 +186,50 @@
           <option>Todavía no la instalo</option>
         </select>
       </label>
+      <label class="campo">Plan que tienes
+        <select id="plan" name="plan" form="form-prework">
+          <option value="">Elige una</option>
+          <option>Claude Pro</option>
+          <option>Claude Max</option>
+          <option>ChatGPT Plus</option>
+          <option>ChatGPT Pro</option>
+          <option>Plan gratuito</option>
+          <option>No tengo cuenta</option>
+        </select>
+      </label>
     </div>
     <div class="caja alerta">Si todavía no tienes cuenta de GitHub, créala antes de llenar este campo:
       <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Sin el usuario
       correcto no te puedo dar permiso para subir tus commits el viernes.</div>
   </section>
 
+  <section id="cuenta">
+    <h2><span class="n">2</span>Crea tu cuenta de GitHub</h2>
+    <p class="sub">Nadie del equipo la tiene todavía. Son cinco minutos y sin ella no puedes subir nada el viernes.</p>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g1" class="paso-chk"><label class="t" for="g1">Entra a github.com/signup</label></div>
+      <div class="d">Usa tu correo de trabajo. Si ya tienes cuenta, salta al último paso.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g2" class="paso-chk"><label class="t" for="g2">Confirma el correo</label></div>
+      <div class="d">GitHub manda un código de 8 dígitos. Sin confirmarlo no puedes crear repositorios.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g3" class="paso-chk"><label class="t" for="g3">Elige un usuario corto y profesional</label></div>
+      <div class="d">Con ese nombre vas a firmar tus commits. Algo como <b>leon-ruiz</b> o <b>lruiz-dit</b>;
+        evita apodos y números al azar.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g4" class="paso-chk"><label class="t" for="g4">Escribe ese usuario en la sección 1</label></div>
+      <div class="d">Es el dato que uso para darte permiso en el repositorio del programa.</div>
+    </div>
+    <div class="caja info" style="margin-top:6px">Cuenta gratuita, sin tarjeta. Si ya tienes una cuenta personal con otro
+      correo, también sirve: solo escribe ese usuario.</div>
+  </section>
+
   <!-- ============ 1 · TERMINAL Y GITHUB ============ -->
   <section id="desde-cero">
-    <h2><span class="n">2</span>Si nunca has usado la terminal ni GitHub</h2>
+    <h2><span class="n">3</span>Si nunca has usado la terminal ni GitHub</h2>
     <p class="sub">Cinco minutos de lectura. No necesitas saber programar para nada de lo que viene.</p>
     <div class="fila">
       <div>
@@ -237,7 +272,7 @@
 
   <!-- ============ 2 · CHECKLIST ============ -->
   <section id="instalar">
-    <h2><span class="n">3</span>Instala las seis piezas</h2>
+    <h2><span class="n">4</span>Instala las seis piezas</h2>
     <p class="sub">Elige tu sistema. Cada paso trae el comando y lo que debes ver si salió bien.</p>
 
     <div class="tabs" role="tablist">
@@ -348,7 +383,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1
 
   <!-- ============ 3 · REPO Y MENTOR ============ -->
   <section id="repo">
-    <h2><span class="n">4</span>Baja el repo y saluda al mentor</h2>
+    <h2><span class="n">5</span>Baja el repo y saluda al mentor</h2>
     <p class="sub">Diez minutos. Es lo que vas a usar las cuatro sesiones.</p>
 
     <h3>Clona el repositorio</h3>
@@ -384,7 +419,7 @@ claude      <span class="c"># o: codex</span></div>
 
   <!-- ============ 4 · VERIFICACIÓN ============ -->
   <section id="verificar">
-    <h2><span class="n">5</span>Verifica y pega el reporte</h2>
+    <h2><span class="n">6</span>Verifica y pega el reporte</h2>
     <p class="sub">Un comando revisa las seis piezas. Tarda un minuto y no instala nada.</p>
     <div class="fila">
       <div><h3>Mac</h3>
@@ -406,24 +441,32 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
 
   <!-- ============ 5 · IDEAS ============ -->
   <section id="ideas">
-    <h2><span class="n">6</span>Trae tres ideas</h2>
-    <p class="sub">El viernes eliges una y escribes el PRD. Llega con tres para comparar.</p>
-    <div class="caja info" style="margin-bottom:14px">En cada idea escribe tres datos: <b>para quién</b> (una
-      persona concreta), <b>qué problema</b> tiene hoy y <b>qué haría</b> tu producto. Una línea basta.</div>
-    <div class="idea"><div class="et">Idea 1</div>
-      <textarea name="idea1" id="idea1" rows="2" placeholder="Para los coordinadores de carrera, que arman a mano el horario cada semestre… · un tablero que arma el horario y marca choques antes de publicarlo" form="form-prework"></textarea></div>
-    <div class="idea"><div class="et">Idea 2</div>
-      <textarea name="idea2" id="idea2" rows="2" placeholder="Para quién · qué problema · qué haría" form="form-prework"></textarea></div>
-    <div class="idea"><div class="et">Idea 3</div>
-      <textarea name="idea3" id="idea3" rows="2" placeholder="Para quién · qué problema · qué haría" form="form-prework"></textarea></div>
+    <h2><span class="n">7</span>Trae tres problemas reales</h2>
+    <p class="sub">El programa no usa casos inventados: vas a construir sobre un problema que ya tienes en tu
+      proyecto. Trae tres candidatos y el viernes eliges uno.</p>
+    <div class="caja info" style="margin-bottom:14px">En cada problema escribe cuatro datos: <b>para quién</b>
+      (una persona o un área concreta), <b>qué pasa hoy</b> (el proceso manual, el Excel, la dependencia de un
+      proveedor), <b>qué cuesta</b> (horas al mes, errores, retrabajo) y <b>qué haría</b> tu producto.
+      Si tienes el número, mejor.<br>Debajo de cada problema marca si crees que necesita <b>IA</b>, si se
+      resuelve con una <b>regla</b> (un cálculo, una validación, un formato fijo) o si no sabes. No hay
+      respuesta incorrecta: en la sesión 1 lo decidimos juntos.</div>
+    <div class="idea"><div class="et">Problema 1</div>
+      <textarea name="idea1" id="idea1" rows="2" placeholder="El área de admisiones carga a mano cada solicitud en tres sistemas distintos · 12 horas a la semana y errores de captura · un formulario que registra una vez y sincroniza" form="form-prework"></textarea>
+      <select name="necesita1" id="necesita1" form="form-prework" style="margin-top:8px"><option value="">¿Necesita IA o una regla?</option><option>Necesita IA</option><option>Se resuelve con una regla</option><option>Las dos</option><option>No sé</option></select></div>
+    <div class="idea"><div class="et">Problema 2</div>
+      <textarea name="idea2" id="idea2" rows="2" placeholder="Para quién · qué pasa hoy · qué cuesta · qué haría" form="form-prework"></textarea>
+      <select name="necesita2" id="necesita2" form="form-prework" style="margin-top:8px"><option value="">¿Necesita IA o una regla?</option><option>Necesita IA</option><option>Se resuelve con una regla</option><option>Las dos</option><option>No sé</option></select></div>
+    <div class="idea"><div class="et">Problema 3</div>
+      <textarea name="idea3" id="idea3" rows="2" placeholder="Para quién · qué problema · qué haría" form="form-prework"></textarea>
+      <select name="necesita3" id="necesita3" form="form-prework" style="margin-top:8px"><option value="">¿Necesita IA o una regla?</option><option>Necesita IA</option><option>Se resuelve con una regla</option><option>Las dos</option><option>No sé</option></select></div>
     <div class="paso" style="margin-top:6px"><div class="cab">
-      <input type="checkbox" id="i1" class="paso-chk"><label class="t" for="i1">Escribí mis tres ideas</label></div>
+      <input type="checkbox" id="i1" class="paso-chk"><label class="t" for="i1">Escribí mis tres problemas</label></div>
     </div>
   </section>
 
   <!-- ============ 6 · ATORO ============ -->
   <section id="atoro">
-    <h2><span class="n">7</span>¿Te atoraste?</h2>
+    <h2><span class="n">8</span>¿Te atoraste?</h2>
     <p class="sub">Escríbelo aquí. Te contesto por directo antes del jueves.</p>
     <label class="campo">Dónde te trabaste
       <textarea id="atorado" name="atorado" rows="4" placeholder="Estoy en el paso 3. Homebrew terminó pero al escribir brew install me dice command not found." form="form-prework"></textarea>
@@ -472,7 +515,7 @@ function leer() {
 function guardar() {
   const datos = { sistema: sistemaActual, checks: {}, texto: {} };
   document.querySelectorAll('.paso-chk').forEach(c => { if (c.checked) datos.checks[c.id] = 1; });
-  ['nombre','equipo','github','mentor','reporte','idea1','idea2','idea3','atorado','contacto']
+  ['nombre','equipo','github','mentor','plan','reporte','idea1','idea2','idea3','necesita1','necesita2','necesita3','atorado','contacto']
     .forEach(id => { if ($(id)) datos.texto[id] = $(id).value; });
   localStorage.setItem(CLAVE, JSON.stringify(datos));
 }

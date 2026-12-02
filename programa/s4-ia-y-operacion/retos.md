@@ -1,11 +1,22 @@
 # Retos · Sesión 4 · IA, operación y demo
 
 **Capas del ciclo:** 6 · Función de IA · 8 · Operar y medir · 7 · Desplegar
-**Entregable de la sesión:** producto en producción, un rollback ejecutado y su demo
+**Entregable de la sesión:** producto en producción, un rollback ejecutado y la demo del Demo Day
 
 ---
 
+### R0 · ¿Tu producto usa IA, regla o las dos? `[a]`
+**Practicas:** confirmar la decisión antes de escribir código.
+1. Abre tu PRD y busca la sección 8.
+2. Si dice regla: escribe los pasos de la regla como una lista numerada y prueba tres casos a mano.
+3. Si dice IA: sigue con R1.
+4. Si dice híbrido: escribe qué parte hace cada una y dónde se juntan.
+
+**Evidencia:** la sección 8 del PRD actualizada y, si es regla, los tres casos resueltos a mano.
+**Aprendes:** una regla bien escrita se prueba en papel; un modelo, no.
+
 ### R1 · El prompt de sistema `[b]`
+**Solo si tu producto usa IA.**
 **Practicas:** escribir instrucciones que la IA obedezca.
 1. Escribe en un archivo `prompts/<funcion>.md` el rol, la tarea, el formato de salida y qué hacer si falta información.
 2. Prueba el mismo texto con tres entradas distintas.
@@ -58,11 +69,11 @@
 
 **Evidencia:** tiempo del rollback y capturas de antes y después.
 
-### R7 · Ensayar la demo `[c]`
-**Practicas:** contar la historia en 5 minutos.
+### R7 · Ensayar la demo del Demo Day `[c]`
+**Practicas:** contar la historia en 6 minutos.
 1. Llena `plantillas/guion-demo.md`.
 2. Ensaya solo, cronometrado.
 3. Ensaya con tu pareja y pídele que te diga qué parte no entendió.
-4. Recorta hasta llegar a 5 minutos.
+4. Recorta hasta llegar a 6 minutos.
 
 **Evidencia:** el guion lleno y el tiempo del último ensayo.

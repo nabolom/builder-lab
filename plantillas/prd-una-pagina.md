@@ -9,6 +9,9 @@
 <Quién> pierde <qué> porque <por qué>, cada <frecuencia>. Hoy lo resuelve con <alternativa>,
 y eso le cuesta <horas / errores / dinero>.
 
+**Dueño del problema:** <nombre y puesto de la persona real que lo sufre>
+**Evidencia:** <qué dato, captura o cifra demuestra que el problema existe y cuánto cuesta>
+
 ## 2. Usuario
 
 **Primer usuario:** <puesto, nombre ficticio>
@@ -43,12 +46,21 @@ y eso le cuesta <horas / errores / dinero>.
 **Si es falso,** <qué se cae>.
 **Lo sabríamos porque** <criterio de muerte>.
 
-## 8. Función de IA
+## 8. IA, regla o híbrido
 
-**Qué hace:** <tarea acotada: resumir, clasificar, redactar, extraer, recomendar>
+**Decisión:** <IA / regla / híbrido>
+**Por qué:** <qué parte de la tarea no se puede escribir como pasos>
+
+Si es IA o híbrida:
+
+**Qué hace la IA:** <tarea acotada: resumir, clasificar, redactar, extraer, recomendar>
 **Qué recibe:** <entrada>
 **Qué devuelve:** <salida>
-**Sin IA sería:** <imposible / muy caro / muy lento>
+**Qué valida la regla:** <qué revisa el código antes de mostrar el resultado>
+
+Si es regla:
+
+**Pasos:** <1. ... 2. ... 3. ...>
 
 ## 9. Riesgos
 

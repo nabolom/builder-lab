@@ -79,3 +79,14 @@
 | **PostHog** | La herramienta que registra qué hacen los usuarios. |
 | **Evento** | Una acción registrada: "abrió el informe", "generó el resumen". |
 | **Embudo** | La secuencia de pasos y dónde se cae la gente. |
+| **Demo Day** | La última sesión: cada persona presenta su producto en 6 minutos, con el equipo como público. |
+## Problema y decisión
+| Término | Qué es, en llano |
+|---|---|
+| **Problema real** | Algo que le pasa a una persona con nombre, con frecuencia y con un costo que se puede medir. |
+| **Dueño del problema** | La persona que lo sufre y que diría si el producto sirve. |
+| **Línea base** | El número de hoy, antes de que exista el producto. Sin línea base no hay con qué comparar. |
+| **Regla** | Código con condiciones que resuelve una tarea con pasos fijos: fechas, validaciones, cálculos. |
+| **Híbrido** | La IA propone y la regla valida antes de mostrar el resultado. |
+| **Repo privado** | El repositorio de tu producto: solo lo ven tú y quien invites. |
+| **Copia de prueba** | Datos parecidos a los reales, pero inventados, para desarrollar sin exponer a nadie. |

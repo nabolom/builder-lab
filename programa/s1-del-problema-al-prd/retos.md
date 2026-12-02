@@ -1,7 +1,7 @@
 # Retos · Sesión 1 · Del problema al PRD
 
 **Capas del ciclo:** 1 · Descubrir
-**Entregable de la sesión:** PRD de una página + repo con 3 commits y un pull request
+**Entregable de la sesión:** PRD de una página con dueño y evidencia + repo privado + 3 commits y un pull request
 
 > Cada reto dura 15–30 minutos, practica **una** habilidad y deja evidencia verificable.
 > El mentor elige el primero no completado que corresponda al nivel: `[a]` nunca abrió la terminal,
@@ -47,11 +47,11 @@
 
 ### R4 · Tu primer commit `[a]`
 **Practicas:** guardar una foto de tu trabajo.
-1. Crea un archivo `notas/ideas.md` con las tres ideas de `/idea`.
+1. Crea un archivo `notas/problemas.md` con los tres problemas reales que trajiste del pre-work.
 2. `git status` — mira que aparece como "untracked" (sin seguimiento).
 3. `git add notas/ideas.md`
 4. `git status` otra vez — ahora está "staged" (preparado).
-5. `git commit -m "docs: mis tres ideas de producto"`
+5. `git commit -m "docs: mis tres problemas reales"`
 6. `git log --oneline -1`
 
 **Evidencia:** `git log --oneline -1` y el `git status` final ("working tree clean").
@@ -59,10 +59,10 @@
 
 ### R5 · Un cambio, un commit `[b]`
 **Practicas:** commits pequeños y con intención.
-1. Agrega una línea a `notas/ideas.md`.
-2. Commit: `git commit -am "docs: agrego la versión mínima de la idea 1"`
+1. Agrega a `notas/problemas.md` cuánto cuesta el problema 1 (horas, errores o dinero).
+2. Commit: `git commit -am "docs: agrego el costo del problema 1"`
    (o `git add .` y luego `commit`).
-3. Cambia el título del archivo y haz otro commit.
+3. Cambia el título del problema 2 y haz otro commit.
 4. Revisa: `git log --oneline -3`.
 
 **Evidencia:** los tres commits, con mensajes que se entienden sin abrir el archivo.
@@ -70,7 +70,7 @@
 
 ### R6 · Ver qué cambió antes de guardar `[b]`
 **Practicas:** leer un diff.
-1. Abre `notas/ideas.md` y cambia una palabra.
+1. Abre `notas/problemas.md` y cambia una palabra.
 2. `git diff` — identifica la línea roja (lo que quitas) y la verde (lo que pones).
 3. Explica en una frase qué cambió.
 
@@ -91,7 +91,7 @@
 ### R8 · Publicar y abrir tu primer pull request `[c]`
 **Practicas:** el flujo completo del programa.
 1. `git push -u origin rama/<tu-nombre>`
-2. `gh pr create --title "docs: ideas de <nombre>" --body "Qué: mis tres ideas y la elegida. Por qué: ..."`
+2. `gh pr create --title "docs: ideas de <nombre>" --body "Qué: mis tres problemas y el elegido. Por qué: ..."`
 3. Abre el enlace que devuelve y lee tu propio PR.
 4. Pide a tu pareja que lo revise.
 
@@ -104,7 +104,7 @@
 
 ### R9 · Problematizar sin el mentor `[b]`
 **Practicas:** hacerte las preguntas difíciles solo.
-1. Toma tu hipótesis.
+1. Toma el problema que elegiste en la sesión.
 2. Escribe la respuesta a: "¿cuándo fue la última vez que esto le pasó a alguien real?"
 3. Si no tienes una fecha, tienes una suposición, no un problema. Anótalo.
 4. Hazle la pregunta a una persona del equipo (5 minutos, sin presentación).
@@ -131,10 +131,21 @@
 
 **Evidencia:** el plan aprobado y una frase explicando qué cambiarías.
 
+### R12 · ¿IA, regla o híbrido? `[b]`
+**Practicas:** decidir con criterio qué parte de tu producto necesita un modelo.
+1. Escribe en tu PRD la tarea principal de tu producto.
+2. Responde: ¿sigue un procedimiento fijo que se puede escribir como pasos? Si sí, es **regla**.
+3. ¿Necesita entender texto, imágenes o lenguaje abierto? Si sí, es **IA**.
+4. ¿Necesita las dos cosas? Escribe qué parte propone la IA y qué parte valida la regla.
+5. Pega el PRD en el mentor con `/ia-o-regla` y pide que te haga las preguntas que faltan.
+
+**Evidencia:** la frase del PRD que dice qué es IA, qué es regla y por qué.
+**Aprendes:** la IA no es el default. Muchas tareas se resuelven con diez líneas de código.
+
 ---
 
 ## Orden sugerido para un nivel inicial
 
-`R1 → R2 → R3 → R4 → R6 → R9 → R5 → R7 → R11 → R8 → R10`
+`R1 → R2 → R3 → R4 → R6 → R9 → R12 → R5 → R7 → R11 → R8 → R10`
 
 Las ramas y el PR (R7, R8) se ven en vivo en la sesión 1; en práctica se repiten hasta que salgan sin mirar la guía.

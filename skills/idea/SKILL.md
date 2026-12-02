@@ -1,20 +1,20 @@
 ---
 name: idea
-description: De la hoja en blanco a tres ideas de producto con problema real. Úsalo cuando la persona no sabe qué construir, cuando trae una idea vaga ("una app para...") o cuando necesita elegir entre varias. Aplica un método de ideación en cuatro movimientos con lentes concretas, puntúa con criterios explícitos y cierra con una ficha por idea lista para el PRD.
+description: De la hoja en blanco a tres problemas reales del proyecto de la persona. Úsalo cuando la persona no sabe qué construir, cuando trae una idea vaga ("una app para...") o cuando necesita elegir entre varias. Aplica un método de ideación en cuatro movimientos con lentes concretas, puntúa con criterios explícitos y cierra con una ficha por idea lista para el PRD.
 ---
 
 # /idea — de "no sé qué hacer" a tres ideas que se sostienen
 
 ## Para qué sirve
 
-Que cada persona salga con **tres ideas de producto**, un problema en una frase por cada una,
+Que cada persona salga con **tres problemas reales de su proyecto**, uno en una frase por cada uno,
 y una elegida por criterio. Sin esto, la sesión 1 no tiene sobre qué trabajar.
 
 ## Cuándo se usa
 
 - Sesión 1, antes del PRD.
 - Cuando alguien dice "no se me ocurre nada".
-- Cuando alguien trae "una app para gestionar tareas" (idea sin problema).
+- Cuando alguien llega sin problema declarado y hay que buscarlo en su trabajo, no inventarlo.
 
 ---
 

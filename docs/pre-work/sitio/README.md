@@ -37,7 +37,7 @@ Con eso armas el mensaje directo: quien trae `[ FALTA ]` en el reporte o un come
 
 ## Qué ve la persona
 
-Siete secciones: quién es (con el usuario de GitHub, que es lo que te permite invitarla al repo), una explicación de terminal y GitHub con tres videos, el checklist de instalación con pestañas Mac y Windows, el repo y el mentor, la verificación con el campo para pegar el reporte, las tres ideas y el comentario de bloqueo.
+Ocho secciones: quién es (con el usuario de GitHub, que es lo que te permite invitarla al repo), cómo crear la cuenta de GitHub en cuatro pasos, qué plan de IA tiene, una explicación de terminal y GitHub con tres videos, el checklist de instalación con pestañas Mac y Windows, el repo y el mentor, la verificación con el campo para pegar el reporte, los tres problemas reales con su costo y si necesitan IA o una regla, y el comentario de bloqueo.
 
 El avance se guarda en el navegador: puede cerrar la página y volver el día siguiente sin perder lo marcado. La barra de arriba muestra el porcentaje.
 

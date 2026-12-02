@@ -7,7 +7,7 @@ de comprobar que la persona llegó lista. La idea es que el tiempo en vivo se us
 
 | Archivo | Qué es |
 |---|---|
-| `Pre-work-Sesion-01.pdf` | La guía que recibe el equipo: 9 páginas. Terminal, Git y GitHub desde cero con videos (p. 3), ruta Mac, ruta Windows, verificación y ficha de ideas |
+| `Pre-work-Sesion-01.pdf` | La guía que recibe el equipo: 10 páginas. Cuenta de GitHub y plan de IA (p. 3), terminal, Git y GitHub desde cero con videos (p. 4), ruta Mac, ruta Windows, verificación y ficha de problemas reales |
 | `prework-s1.html` | Fuente de la guía (para editar y volver a exportar) |
 | `email-s1.html` / `email-s1.txt` | El correo de invitación, en HTML y en texto |
 | `../instalacion-mac.md` / `../instalacion-windows.md` | Guías largas, con la solución a cada error |
@@ -24,7 +24,7 @@ uno a uno para desbloquear instalaciones.
 
 1. Cambia el contenido en `prework-s1.html` (el CSS está arriba, comentado por secciones).
 2. Exporta a PDF con Chrome: `--headless=new --print-to-pdf="Pre-work-Sesion-01.pdf" --no-pdf-header-footer archivo.html`.
-3. Revisa las 9 páginas antes de mandarla: las tablas y los bloques de comandos se desbordan fácil.
+3. Revisa las 10 páginas antes de mandarla: las tablas y los bloques de comandos se desbordan fácil.
 
 ## Pre-work de las siguientes sesiones (borrador)
 

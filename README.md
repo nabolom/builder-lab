@@ -112,10 +112,10 @@ En Codex, el mismo comando se escribe `$arranque`.
 
 | Sesión | Fecha | Tema | Entregable |
 |---|---|---|---|
-| 01 | Vie 4 dic | Del problema al PRD | PRD de una página + repo con 3 commits y un pull request |
-| 02 | Vie 11 dic | Principios de front y back | 3 pantallas navegables + una ruta de API con datos de ejemplo |
+| 01 | Vie 4 dic | Del problema al PRD | PRD de una página con dueño y evidencia + repo privado + 3 commits y un pull request |
+| 02 | Vie 11 dic | Principios de front y back | 3 pantallas completas + una ruta de API, y la decisión de IA, regla o híbrido |
 | 03 | Lun 14 o mar 15 dic | Supabase y Vercel | Login, datos protegidos y URL pública |
-| 04 | Enero 2027 | IA, operación y demo | Función de IA, un rollback ejecutado y tu demo |
+| 04 | Enero 2027 | IA, operación y Demo Day | Función de IA o regla, un rollback ejecutado y tu demo de 6 minutos |
 
 Cada sesión usa lo que dejó lista la anterior. Front y back van antes que datos, porque la base de datos se conecta a una ruta que ya funciona. La función de IA va al final, cuando el producto ya está publicado y protegido.
 
@@ -123,11 +123,13 @@ Cada sesión usa lo que dejó lista la anterior. Front y back van antes que dato
 
 ## Las reglas de la casa
 
-1. **Datos ficticios, siempre.** Nada de datos reales de aprendedores, clientes o colaboradores.
-2. **Ninguna llave en el código.** Las llaves van en `.env`, que está bloqueado en `.gitignore`.
-3. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
-4. **Explica lo que construyes.** El mentor te va a preguntar por qué cada parte está así.
-5. **Pregunta las veces que haga falta.** El mentor está para responder, a cualquier hora.
+1. **El producto usa datos reales; el repositorio no.** Nada de nombres, correos o matrículas en el código ni en las capturas. Los datos de personas se conectan desde su fuente y se desarrolla con una copia de prueba.
+2. **Ninguna llave en el código.** Las llaves van en las variables de entorno de Vercel. En el repo solo `.env.example`.
+3. **Dos repos: tu producto y el programa.** El código vive en un repo privado creado desde la plantilla; `builder-lab` guarda tu PRD y tu bitácora.
+4. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
+5. **IA solo donde hace falta.** Si una regla resuelve la tarea, va regla. El mentor te ayuda a decidir.
+6. **Explica lo que construyes.** El mentor te va a preguntar por qué cada parte está así.
+7. **Pregunta las veces que haga falta.** El mentor está para responder, a cualquier hora.
 
 ---
 
