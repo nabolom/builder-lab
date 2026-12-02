@@ -9,6 +9,7 @@ ok=0; faltan=0; pendientes=""
 
 linea() { printf '%s\n' "------------------------------------------------------------"; }
 bueno() { printf '[ OK ]    %-14s %s\n' "$1" "$2"; ok=$((ok+1)); }
+aviso() { printf '[ AVISO ] %-14s %s\n' "$1" "$2"; }
 malo()  { printf '[ FALTA ] %-14s %s\n' "$1" "$2"; faltan=$((faltan+1)); pendientes="$pendientes
   - $1: $2"; }
 
@@ -122,6 +123,8 @@ if [ "$faltan" -eq 0 ]; then
   linea
   exit 0
 else
+  command -v supabase >/dev/null 2>&1 || aviso "supabase" "se instala para la sesión 3"
+  command -v vercel   >/dev/null 2>&1 || aviso "vercel"   "se instala para la sesión 3"
   printf '  RESULTADO: FALTAN %d COSAS\n' "$faltan"
   printf '  PENDIENTES:%s\n' "$pendientes"
   printf '\n  Copia TODO este texto y pégalo en el formulario del pre-work.\n'

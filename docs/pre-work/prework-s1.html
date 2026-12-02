@@ -175,7 +175,7 @@
       <ul class="small" style="margin-bottom:0;">
         <li>Tu laptop, la misma que vas a usar en las cuatro sesiones.</li>
         <li>Conexión a internet estable.</li>
-        <li>Poder instalar programas: en Mac te va a pedir tu contraseña; en Windows puede pedir permisos de administrador.</li>
+        <li>Permisos de administrador: en Mac te va a pedir tu contraseña; en Windows necesitas la cuenta de administrador para los <code>winget install</code>. Si es una laptop de Tecmilenio y no los tienes, pídelos hoy a TD (Transformación Digital).</li>
         <li>Una cuenta de correo para GitHub (la de Tecmilenio o tu Gmail).</li>
         <li>Cuenta de Anthropic o de OpenAI para el mentor. La página siguiente te dice cuál plan alcanza.</li>
       </ul>
@@ -380,7 +380,8 @@ git config --global user.email "tu@correo.com"</span>
     <b>Entra a tu cuenta de GitHub</b> (créala antes en github.com si no la tienes)
     <span class="cmd">gh auth login</span>
     <span class="small">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> (autenticar Git) →
-      <b>Login with a web browser</b>. Copia el código de 8 caracteres, pégalo en el navegador y autoriza.</span>
+      <b>Login with a web browser</b>. Copia el código de 8 caracteres, pégalo en el navegador y autoriza.
+      Al final pregunta "Authenticate Git with your GitHub credentials?": responde <b>Yes</b>.</span>
   </div></div>
 
   <div class="step"><span class="num">6</span><div class="txt">
@@ -450,6 +451,7 @@ git config --global user.email "tu@correo.com"</span>
     <b>Entra a tu cuenta de GitHub</b> (créala antes en github.com si no la tienes)
     <span class="cmd">gh auth login</span>
     <span class="small">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> → <b>Login with a web browser</b>.
+      A "Authenticate Git with your GitHub credentials?" responde <b>Yes</b>.
       Copia el código, pégalo en el navegador y autoriza.</span>
   </div></div>
 
@@ -481,17 +483,16 @@ powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1
     <div class="card teal">
       <h3>Bajar el repo</h3>
       <p class="small">En la Terminal, entra a tu carpeta de Documentos y clona el repositorio:</p>
-      <span class="cmd" style="margin-bottom:1.6mm;font-size:6.9pt;">cd ~/Documents
+      <span class="cmd" style="margin-bottom:1.6mm;font-size:6.9pt;">mkdir -p ~/dev && cd ~/dev
 git clone https://github.com/nabolom/builder-lab.git</span>
       <p class="small" style="margin:0;">En Windows el primer comando es
-        <code>cd $HOME\Documents</code>. Si pide usuario y contraseña, el usuario es tu nombre de GitHub y
-        la contraseña es un <i>token</i>: lo generas en github.com → Settings → Developer settings →
-        Personal access tokens.</p>
+        <code>New-Item -ItemType Directory -Force "$HOME\dev" ; cd "$HOME\dev"</code>. Si el clon pide usuario y contraseña, corre
+        <code>gh auth setup-git</code> y vuelve a clonar.</p>
     </div>
     <div class="card green">
       <h3>Saludar al mentor</h3>
       <p class="small">Entra a la carpeta del repo y abre el mentor:</p>
-      <span class="cmd" style="margin-bottom:1.6mm;">cd ~/Documents/builder-lab
+      <span class="cmd" style="margin-bottom:1.6mm;">cd ~/dev/builder-lab
 claude      <span class="c"># o: codex</span></span>
       <p class="small" style="margin:0;">Escribe tu primer comando: <code>/arranque</code>.
         En Codex se escribe <code>$arranque</code>. El mentor revisa tu instalación y te dice en qué paso del
@@ -503,7 +504,8 @@ claude      <span class="c"># o: codex</span></span>
   <table>
     <tr><th style="width:22%">Comando</th><th>Qué hace</th><th style="width:26%">Cuándo usarlo</th></tr>
     <tr><td><code>/arranque</code></td><td>Revisa tu instalación y te ubica en el programa</td><td>Ahora y cada viernes</td></tr>
-    <tr><td><code>/idea</code></td><td>Te hace preguntas para aterrizar una idea de producto</td><td>Antes de la sesión 1</td></tr>
+    <tr><td><code>/ia-o-regla</code></td><td>Decide qué parte de tu producto es IA y qué parte es regla</td></tr>
+    <tr><td><code>/idea</code></td><td>Te hace preguntas para aterrizar un problema real de tu proyecto</td><td>Antes de la sesión 1</td></tr>
     <tr><td><code>/problematiza</code></td><td>Cuestiona si el problema que planteas es real</td><td>Sesión 1</td></tr>
     <tr><td><code>/prd</code></td><td>Te ayuda a escribir el documento de producto</td><td>Sesión 1 y 2</td></tr>
     <tr><td><code>/revisa-pr</code></td><td>Revisa tu rama antes de pedir revisión</td><td>Sesiones 2 a 4</td></tr>
@@ -542,12 +544,12 @@ claude      <span class="c"># o: codex</span></span>
   <div class="grid2">
     <div>
       <h3>Mac</h3>
-      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd ~/Documents/builder-lab
+      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd ~/dev/builder-lab
 bash scripts/arranque.sh</span>
     </div>
     <div>
       <h3>Windows</h3>
-      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd $HOME\Documents\builder-lab
+      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd $HOME\dev\builder-lab
 powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</span>
     </div>
   </div>
@@ -559,7 +561,7 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</span>
   <span class="cmd" style="font-size:7.4pt;margin-bottom:3mm;">  ARRANQUE BUILDER-LAB
   Fecha: 2026-12-03 17:20
   Sistema: Darwin 23.6.0
-  Carpeta: /Users/leonruiz/Documents/builder-lab
+  Carpeta: /Users/tu-usuario/dev/builder-lab
 ------------------------------------------------------------
 [ OK ]    git            2.47.1
 [ OK ]    node           v22.11.0
@@ -609,7 +611,7 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</span>
   <table>
     <tr><th style="width:31%">Mensaje que ves</th><th style="width:33%">Por qué pasa</th><th>Qué haces</th></tr>
     <tr><td><code>command not found</code></td><td>El programa quedó instalado pero la Terminal no lo ve</td><td>Cierra y abre la Terminal. Si sigue, reinicia la laptop.</td></tr>
-    <tr><td><code>Permission denied</code></td><td>Falta el permiso del sistema</td><td>Mac: antepon <code>sudo</code> y escribe tu contraseña. Windows: abre PowerShell como administrador.</td></tr>
+    <tr><td><code>Permission denied</code></td><td>Falta el permiso del sistema</td><td>No uses <code>sudo</code>: crea archivos que después no puedes tocar. Copia el error en el formulario. Windows: cierra PowerShell y ábrelo otra vez.</td></tr>
     <tr><td><code>brew: command not found</code></td><td>Homebrew quedó instalado fuera del PATH</td><td>Corre las dos líneas con <code>eval</code> que imprimió el instalador.</td></tr>
     <tr><td><code>winget no se reconoce</code></td><td>App Installer está desactualizado</td><td>Microsoft Store → App Installer → Actualizar.</td></tr>
     <tr><td><code>gh: not logged in</code></td><td>No completaste la autenticación</td><td>Corre <code>gh auth login</code> otra vez y termina en el navegador.</td></tr>
@@ -641,8 +643,8 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</span>
 <div class="page">
   <div class="kicker">La parte de producto</div>
   <h2>Trae tres problemas reales</h2>
-  <p class="lead">El programa no usa casos inventados: vas a construir sobre un problema que ya existe en tus
-    proyectos. Llega con tres candidatos y el viernes eliges uno.</p>
+  <p class="lead">Vas a construir sobre un problema real de tu proyecto. Llega con tres candidatos y el viernes
+    eliges uno. Descríbelo por puesto o área, sin nombres de personas.</p>
 
   <div class="grid2">
     <div class="card">

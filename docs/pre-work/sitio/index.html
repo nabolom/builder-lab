@@ -197,6 +197,11 @@
 
 <main class="wrap">
 
+  <div class="caja alerta" style="margin-bottom:18px"><b>Necesitas permisos de administrador en tu laptop.</b>
+    En Mac te va a pedir tu contraseña al instalar. En Windows necesitas la cuenta de administrador para los
+    <code>winget install</code>. Si es una laptop de Tecmilenio y no los tienes, pídelos hoy a TD
+    (Transformación Digital): sin eso no puedes instalar y el viernes no avanzas.</div>
+
   <!-- ============ 0 · CUENTA DE GITHUB ============ -->
   <section id="cuenta">
     <h2><span class="n">0</span>Crea tu cuenta de GitHub</h2>
@@ -259,6 +264,10 @@
         </select>
       </label>
     </div>
+    <p class="pista" style="margin:-2px 0 12px;">El mentor necesita plan de pago para trabajar el programa completo:
+      Claude Pro o superior para Claude Code, ChatGPT Plus o superior para Codex. Con el plan gratuito de ChatGPT,
+      Codex funciona con uso limitado y alcanza para el pre-work. Si eliges "Plan gratuito" o "No tengo cuenta",
+      no compres nada hoy: dilo en el campo de abajo y lo vemos el viernes.</p>
     <p class="pista" style="margin:-4px 0 12px;">El usuario va sin la arroba, tal como aparece en github.com. Si no lo tienes
       a la mano, es el del paso 0.</p>
   </section>
@@ -385,6 +394,11 @@ curl -fsSL https://chatgpt.com/codex/install.sh | sh</div>
 
     <!-- WINDOWS -->
     <div id="pasos-win" class="oculto">
+      <div class="caja alerta" style="margin-bottom:14px"><b>Vas a usar dos ventanas.</b> Abre una
+        <b>PowerShell como administrador</b> solo para los cuatro <code>winget install</code> (pasos 1 a 4).
+        Todo lo demás (pasos 5 a 7: tu nombre en Git, la cuenta de GitHub, el mentor y el clon) va en una
+        <b>PowerShell normal, sin admin</b>. Si tu cuenta de administrador es otra, lo que configures ahí se
+        guarda en el perfil equivocado y después Git no encuentra tu cuenta.</div>
       <div class="paso"><div class="cab">
         <input type="checkbox" id="w1" class="paso-chk"><label class="t" for="w1">Revisa que winget funcione</label></div>
         <div class="d">Abre PowerShell como administrador: tecla Windows, escribes <i>PowerShell</i>, clic derecho →
@@ -409,6 +423,8 @@ winget --version</div>
 winget install --id Microsoft.VisualStudioCode -e --source winget</div>
       </div>
       <div class="paso"><div class="cab">
+        <p class="pista" style="margin:0 0 8px"><b>A partir de aquí, cierra la ventana de administrador y abre
+          una PowerShell normal.</b></p>
         <input type="checkbox" id="w5" class="paso-chk"><label class="t" for="w5">Tu nombre en Git</label></div>
         <div class="cmd"><button onclick="copiar(this)">Copiar</button>git config --global user.name "Tu Nombre"
 git config --global user.email "tu@correo.com"</div>
@@ -432,52 +448,16 @@ powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1
     </div>
   </section>
 
-  <!-- ============ 3 · REPO Y MENTOR ============ -->
-  <section id="repo">
-    <h2><span class="n">4</span>Baja el repo y saluda al mentor</h2>
-    <p class="sub">Diez minutos. Es lo que vas a usar las cuatro sesiones.</p>
-
-    <h3>Clona el repositorio</h3>
-    <div class="cmd"><button onclick="copiar(this)">Copiar</button><span class="c"># Mac</span>
-cd ~/Documents
-git clone https://github.com/nabolom/builder-lab.git
-
-<span class="c"># Windows</span>
-cd $HOME\Documents
-git clone https://github.com/nabolom/builder-lab.git</div>
-    <p class="nota">Repo del programa: <a href="https://github.com/nabolom/builder-lab" target="_blank" rel="noopener">github.com/nabolom/builder-lab</a>.
-      Si pide contraseña, no es tu contraseña de GitHub: es un token, y se genera en github.com → Settings →
-      Developer settings → Personal access tokens.</p>
-    <div class="paso" style="margin-top:14px"><div class="cab">
-      <input type="checkbox" id="r1" class="paso-chk"><label class="t" for="r1">Repo clonado en mi laptop</label></div>
-    </div>
-
-    <h3>Abre el mentor y escribe <code>/arranque</code></h3>
-    <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/Documents/builder-lab
-claude      <span class="c"># o: codex</span></div>
-    <p class="nota">Dentro, escribe <code>/arranque</code>. En Codex se escribe <code>$arranque</code>. Te revisa
-      la instalación y te dice qué falta.</p>
-    <div class="paso"><div class="cab">
-      <input type="checkbox" id="r2" class="paso-chk"><label class="t" for="r2">Abrí el mentor y corrí /arranque</label></div>
-    </div>
-
-    <div class="caja info" style="margin-top:16px">Los comandos que vas a usar todo el programa:
-      <b>/arranque</b> revisa tu instalación · <b>/idea</b> aterriza una idea · <b>/problematiza</b> cuestiona el
-      problema · <b>/prd</b> escribe el documento de producto · <b>/reto</b> te da práctica corta ·
-      <b>/explica</b> recorre el código contigo · <b>/revisa-pr</b> revisa antes de subir ·
-      <b>/cierre-semana</b> cierra tu bitácora.</div>
-  </section>
-
   <!-- ============ 4 · VERIFICACIÓN ============ -->
   <section id="verificar">
-    <h2><span class="n">5</span>Verifica y pega el reporte</h2>
+    <h2><span class="n">4</span>Verifica y pega el reporte</h2>
     <p class="sub">Un comando revisa las seis piezas. Tarda un minuto y no instala nada.</p>
     <div class="fila">
       <div><h3>Mac</h3>
-        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/Documents/builder-lab
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/dev/builder-lab
 bash scripts/arranque.sh</div></div>
       <div><h3>Windows</h3>
-        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd $HOME\Documents\builder-lab
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd $HOME\dev\builder-lab
 powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
     </div>
     <p class="nota">Copia todo el texto que aparece, desde <b>ARRANQUE BUILDER-LAB</b> hasta la última línea,
@@ -490,11 +470,48 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
     </div>
   </section>
 
+  <!-- ============ 5 · REPO Y MENTOR ============ -->
+  <section id="repo">
+    <h2><span class="n">5</span>Baja el repo y saluda al mentor</h2>
+    <p class="sub">Diez minutos. Es lo que vas a usar las cuatro sesiones.</p>
+
+    <h3>Clona el repositorio</h3>
+    <div class="cmd"><button onclick="copiar(this)">Copiar</button><span class="c"># Mac</span>
+mkdir -p ~/dev && cd ~/dev
+git clone https://github.com/nabolom/builder-lab.git
+
+<span class="c"># Windows (PowerShell)</span>
+New-Item -ItemType Directory -Force "$HOME\dev" ; cd "$HOME\dev"
+git clone https://github.com/nabolom/builder-lab.git</div>
+    <p class="nota">Repo del programa: <a href="https://github.com/nabolom/builder-lab" target="_blank" rel="noopener">github.com/nabolom/builder-lab</a>.
+      Trabaja en <code>~/dev</code> (<code>$HOME\dev</code> en Windows), no en Documents: iCloud y OneDrive
+      sincronizan la carpeta y rompen Git.<br>Si el clon pide usuario y contraseña, corre
+      <code>gh auth setup-git</code> y vuelve a clonar.</p>
+    <div class="paso" style="margin-top:14px"><div class="cab">
+      <input type="checkbox" id="r1" class="paso-chk"><label class="t" for="r1">Repo clonado en mi laptop</label></div>
+    </div>
+
+    <h3>Abre el mentor y escribe <code>/arranque</code></h3>
+    <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/dev/builder-lab
+claude      <span class="c"># o: codex</span></div>
+    <p class="nota">Dentro, escribe <code>/arranque</code>. En Codex se escribe <code>$arranque</code>. Te revisa
+      la instalación y te dice qué falta.</p>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="r2" class="paso-chk"><label class="t" for="r2">Abrí el mentor y corrí /arranque</label></div>
+    </div>
+
+    <div class="caja info" style="margin-top:16px">Los comandos que vas a usar todo el programa:
+      <b>/arranque</b> revisa tu instalación · <b>/idea</b> aterriza un problema · <b>/problematiza</b> cuestiona el
+      problema · <b>/ia-o-regla</b> decide qué parte es IA y qué parte es regla · <b>/prd</b> escribe el documento de producto · <b>/reto</b> te da práctica corta ·
+      <b>/explica</b> recorre el código contigo · <b>/revisa-pr</b> revisa antes de subir ·
+      <b>/cierre-semana</b> cierra tu bitácora.</div>
+  </section>
+
   <!-- ============ 5 · IDEAS ============ -->
   <section id="ideas">
     <h2><span class="n">6</span>Trae tres problemas reales</h2>
-    <p class="sub">El programa no usa casos inventados: vas a construir sobre un problema que ya tienes en tu
-      proyecto. Trae tres candidatos y el viernes eliges uno.</p>
+    <p class="sub">Vas a construir sobre un problema real de tu proyecto. Trae tres candidatos y el viernes eliges
+      uno. Descríbelo por puesto o área, sin nombres de personas.</p>
     <div class="caja info" style="margin-bottom:14px">En cada problema escribe cuatro datos: <b>para quién</b>
       (una persona o un área concreta), <b>qué pasa hoy</b> (el proceso manual, el Excel, la dependencia de un
       proveedor), <b>qué cuesta</b> (horas al mes, errores, retrabajo) y <b>qué haría</b> tu producto.
@@ -529,7 +546,7 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
       <summary style="cursor:pointer;font-weight:700;font-size:14px">Errores que aparecen casi siempre</summary>
       <div style="margin-top:10px">
         <p class="chico"><b>command not found</b> · el programa está instalado pero la Terminal no lo ve. Cierra y abre la Terminal; si sigue, reinicia la laptop.</p>
-        <p class="chico"><b>Permission denied</b> · Mac: antepón <code>sudo</code> y escribe tu contraseña. Windows: abre PowerShell como administrador.</p>
+        <p class="chico"><b>Permission denied</b> · No uses <code>sudo</code>: crea archivos que después no puedes tocar. Copia el error completo en la sección 7 y te ayudo. Windows: cierra PowerShell y ábrelo otra vez; si el error es al instalar con <code>winget</code>, usa la ventana de administrador.</p>
         <p class="chico"><b>brew: command not found</b> · corre las dos líneas con <code>eval</code> que imprimió el instalador de Homebrew.</p>
         <p class="chico"><b>winget no se reconoce</b> · Microsoft Store → App Installer → Actualizar.</p>
         <p class="chico"><b>gh: not logged in</b> · vuelve a correr <code>gh auth login</code> y termina en el navegador.</p>

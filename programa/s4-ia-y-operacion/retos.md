@@ -5,7 +5,16 @@
 
 ---
 
-### R0 · ¿Tu producto usa IA, regla o las dos? `[a]`
+### R0 · Reactiva tu proyecto en Supabase `[a]`
+**Practicas:** que el producto vuelva a estar en línea antes de la sesión.
+1. Entra al panel de Supabase y mira si el proyecto dice "Paused".
+2. Si está pausado, presiona Restore y espera a que termine.
+3. Abre tu URL de Vercel y confirma que el login funciona.
+
+**Evidencia:** captura del proyecto activo y de la URL abierta.
+**Aprendes:** el plan gratuito duerme los proyectos a los 7 días sin actividad.
+
+### R0b · ¿Tu producto usa IA, regla o las dos? `[a]`
 **Practicas:** confirmar la decisión antes de escribir código.
 1. Abre tu PRD y busca la sección 8.
 2. Si dice regla: escribe los pasos de la regla como una lista numerada y prueba tres casos a mano.
