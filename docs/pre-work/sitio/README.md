@@ -53,4 +53,4 @@ Copia la carpeta, cambia el `<title>`, el texto de las secciones y el `name` del
 
 ## Privacidad
 
-Los datos quedan en tu cuenta de Netlify. Lo que se pide es nombre, equipo, usuario de GitHub, sistema operativo, el reporte de instalación y las ideas de producto. No se piden contraseñas ni datos personales de terceros, y la regla de datos ficticios del programa aplica a las ideas igual que en el repo.
+Los datos quedan en tu cuenta de Netlify. Lo que se pide es nombre, equipo, usuario de GitHub, sistema operativo, el reporte de instalación y las ideas de producto. No se piden contraseñas ni datos personales de terceros, y las ideas se describen por puesto o área, sin nombres de personas.
