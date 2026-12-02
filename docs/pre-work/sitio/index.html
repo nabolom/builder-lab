@@ -29,7 +29,7 @@
   .progreso .pct{font-size:13px;font-variant-numeric:tabular-nums;min-width:42px;text-align:right}
 
   /* portada */
-  header.hero{background:var(--verde);color:#fff;padding:34px 0 44px;
+  header.hero{background:var(--verde);color:#fff;padding:34px 0 30px;border-bottom:3px solid var(--menta);
     background-image:radial-gradient(120% 90% at 85% 0%,rgba(100,205,132,.18),transparent 60%)}
   .marca{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;
     letter-spacing:2px;text-transform:uppercase;color:var(--agua-clara)}
@@ -65,9 +65,23 @@
   textarea{resize:vertical;min-height:78px;line-height:1.55}
   .fila{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
   .fila>*{flex:1;min-width:200px}
-  .banner{display:block;margin:24px 0 0;border-radius:14px;border:1px solid rgba(255,255,255,.16);overflow:hidden;line-height:0}
-  .banner img{display:block;width:100%;height:auto}
+  .hero .punto{color:var(--menta)}
+  .hero .repo{margin:18px 0 0;font-size:14px;color:#A9D4CC}
+  .hero .repo a{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--menta);padding-bottom:1px}
+  .hero .repo a:hover{color:var(--menta)}
   .pista{display:block;font-weight:400;font-size:12px;color:var(--gris);margin:5px 0 0;letter-spacing:0}
+  .pista a{color:var(--verde);font-weight:600}
+  .ruta{display:flex;gap:10px;flex-wrap:wrap}
+  .ruta .etapa{flex:1;min-width:190px;background:#fff;border:1px solid var(--linea);border-top:3px solid var(--menta);border-radius:12px;padding:12px 14px}
+  .ruta .etapa b{display:block;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--agua)}
+  .ruta .etapa span{display:block;font-weight:700;color:var(--verde-oscuro);margin:4px 0 4px}
+  .ruta .etapa em{font-style:normal;font-size:13px;color:var(--gris);line-height:1.45}
+  .flujo{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+  .flujo .caja-flujo{flex:1;min-width:150px;background:#fff;border:1px solid var(--linea);border-radius:12px;padding:12px 14px}
+  .flujo .caja-flujo b{display:block;color:var(--verde-oscuro)}
+  .flujo .caja-flujo small{color:var(--gris);font-size:12px;line-height:1.45;display:block;margin-top:4px}
+  .flujo .flecha{display:flex;align-items:center;color:var(--agua);font-weight:700;font-size:18px}
+  @media (max-width:700px){.flujo .flecha{display:none}}
 
   /* pestañas */
   .tabs{display:inline-flex;background:#EEF5F3;border-radius:12px;padding:4px;margin:0 0 16px}
@@ -146,20 +160,35 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="marca"><span></span>Equipo DIT · Desarrollo de producto con IA</div>
-    <h1>Pre-work de la sesión 1</h1>
-    <p>Marca cada paso conforme lo termines. Si cierras la página, tu avance se queda guardado en este navegador.</p>
+    <div class="marca"><span></span>Equipo DIT · Pre-work de la sesión 1</div>
+    <h1>Prepara tu laptop<br>para el viernes<span class="punto">.</span></h1>
+    <p>Marca cada paso conforme lo termines: tu avance se guarda en este navegador. Al final lo mandas con un botón.</p>
     <div class="datos">
       <div class="dato"><b>Tiempo</b><span>45–60 min</span></div>
       <div class="dato"><b>Sesión 1</b><span>Vie 4 dic, 9:00</span></div>
       <div class="dato"><b>Entregar</b><span>Jue 3 dic, 18:00</span></div>
       <div class="dato"><b>Sistema</b><span>Mac o Windows</span></div>
     </div>
-    <a class="banner" href="https://github.com/nabolom/builder-lab" title="Repositorio del programa">
-      <img src="assets/banner.svg" alt="builder-lab · Desarrollo de producto con IA · Equipo DIT" width="1200" height="320">
-    </a>
+    <p class="repo"><a href="https://github.com/nabolom/builder-lab" target="_blank" rel="noopener">builder-lab</a>
+      · el repositorio del programa: reglas del mentor, retos y plantillas</p>
   </div>
 </header>
+
+
+<section id="veremos" style="background:#F1F7F5;border-bottom:1px solid var(--linea)">
+  <div class="wrap">
+    <h2 style="margin-top:0">Qué veremos</h2>
+    <p class="sub" style="margin-bottom:16px">Cada sesión deja algo que la siguiente necesita, desde tu problema hasta el Demo Day.</p>
+    <div class="ruta">
+      <div class="etapa"><b>1 · Vie 4 dic</b><span>Del problema al PRD</span><em>Eliges el problema y sales con el documento y tu repo</em></div>
+      <div class="etapa"><b>2 · Vie 11 dic</b><span>Front y back</span><em>Tres pantallas y una ruta de API; decides IA o regla</em></div>
+      <div class="etapa"><b>3 · 14 o 15 dic</b><span>Datos y despliegue</span><em>Base de datos, login, permisos y URL pública</em></div>
+      <div class="etapa"><b>4 · Enero 2027</b><span>IA y Demo Day</span><em>Función de IA o regla, medición y demo de 6 minutos</em></div>
+    </div>
+    <p class="pista" style="margin-top:14px">La propuesta completa, con alcance y objetivos:
+      <a href="programa-dit.pdf" target="_blank" rel="noopener">Desarrollo de producto con IA · DIT (PDF)</a></p>
+  </div>
+</section>
 
 <form id="form-prework" name="prework-s1" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html">
 <input type="hidden" name="form-name" value="prework-s1">
@@ -168,6 +197,32 @@
 
 <main class="wrap">
 
+  <!-- ============ 0 · CUENTA DE GITHUB ============ -->
+  <section id="cuenta">
+    <h2><span class="n">0</span>Crea tu cuenta de GitHub</h2>
+    <p class="sub">Nadie del equipo la tiene todavía. Son cinco minutos y sin ella no puedes subir nada el viernes.</p>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g1" class="paso-chk"><label class="t" for="g1">Entra a github.com/signup</label></div>
+      <div class="d">Usa tu correo de trabajo. Si ya tienes cuenta, salta al último paso.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g2" class="paso-chk"><label class="t" for="g2">Confirma el correo</label></div>
+      <div class="d">GitHub manda un código de 8 dígitos. Sin confirmarlo no puedes crear repositorios.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g3" class="paso-chk"><label class="t" for="g3">Elige un usuario corto y profesional</label></div>
+      <div class="d">Con ese nombre vas a firmar tus commits. Algo como <b>leon-ruiz</b> o <b>lruiz-dit</b>;
+        evita apodos y números al azar.</div>
+    </div>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="g4" class="paso-chk"><label class="t" for="g4">Escribe ese usuario en la sección 1 · Quién eres</label></div>
+      <div class="d">Es el dato que uso para darte permiso en el repositorio del programa.</div>
+    </div>
+    <div class="caja info" style="margin-top:6px">Cuenta gratuita, sin tarjeta. Si ya tienes una cuenta personal con otro
+      correo, también sirve: solo escribe ese usuario.</div>
+  </section>
+
+  <!-- ============ 1 · IDENTIFICACIÓN ============ -->
   <!-- ============ 0 · IDENTIFICACIÓN ============ -->
   <section id="quien">
     <h2><span class="n">1</span>Quién eres</h2>
@@ -204,39 +259,13 @@
         </select>
       </label>
     </div>
-    <p class="pista" style="margin:-4px 0 12px;">El usuario de GitHub va sin la arroba, tal como aparece en github.com.</p>
-    <div class="caja alerta">Si todavía no tienes cuenta de GitHub, créala antes de llenar este campo:
-      <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Sin el usuario
-      correcto no te puedo dar permiso para subir tus commits el viernes.</div>
-  </section>
-
-  <section id="cuenta">
-    <h2><span class="n">2</span>Crea tu cuenta de GitHub</h2>
-    <p class="sub">Nadie del equipo la tiene todavía. Son cinco minutos y sin ella no puedes subir nada el viernes.</p>
-    <div class="paso"><div class="cab">
-      <input type="checkbox" id="g1" class="paso-chk"><label class="t" for="g1">Entra a github.com/signup</label></div>
-      <div class="d">Usa tu correo de trabajo. Si ya tienes cuenta, salta al último paso.</div>
-    </div>
-    <div class="paso"><div class="cab">
-      <input type="checkbox" id="g2" class="paso-chk"><label class="t" for="g2">Confirma el correo</label></div>
-      <div class="d">GitHub manda un código de 8 dígitos. Sin confirmarlo no puedes crear repositorios.</div>
-    </div>
-    <div class="paso"><div class="cab">
-      <input type="checkbox" id="g3" class="paso-chk"><label class="t" for="g3">Elige un usuario corto y profesional</label></div>
-      <div class="d">Con ese nombre vas a firmar tus commits. Algo como <b>leon-ruiz</b> o <b>lruiz-dit</b>;
-        evita apodos y números al azar.</div>
-    </div>
-    <div class="paso"><div class="cab">
-      <input type="checkbox" id="g4" class="paso-chk"><label class="t" for="g4">Escribe ese usuario en la sección 1</label></div>
-      <div class="d">Es el dato que uso para darte permiso en el repositorio del programa.</div>
-    </div>
-    <div class="caja info" style="margin-top:6px">Cuenta gratuita, sin tarjeta. Si ya tienes una cuenta personal con otro
-      correo, también sirve: solo escribe ese usuario.</div>
+    <p class="pista" style="margin:-4px 0 12px;">El usuario va sin la arroba, tal como aparece en github.com. Si no lo tienes
+      a la mano, es el del paso 0.</p>
   </section>
 
   <!-- ============ 1 · TERMINAL Y GITHUB ============ -->
   <section id="desde-cero">
-    <h2><span class="n">3</span>Si nunca has usado la terminal ni GitHub</h2>
+    <h2><span class="n">2</span>Si nunca has usado la terminal ni GitHub</h2>
     <p class="sub">Cinco minutos de lectura. No necesitas saber programar para nada de lo que viene.</p>
     <div class="fila">
       <div>
@@ -259,6 +288,21 @@
       </div>
     </div>
 
+    <h3>Quién le habla a quién</h3>
+    <div class="flujo">
+      <div class="caja-flujo"><b>1 · Tú</b><small>Escribes una instrucción en la terminal o en el mentor.</small></div>
+      <div class="flecha">→</div>
+      <div class="caja-flujo"><b>2 · Terminal</b><small>La ventana que entiende comandos. Aquí corres Git y abres al mentor.</small></div>
+      <div class="flecha">→</div>
+      <div class="caja-flujo"><b>3 · Git</b><small>Guarda fotos de tu trabajo en tu laptop. Cada foto es un commit.</small></div>
+      <div class="flecha">→</div>
+      <div class="caja-flujo"><b>4 · GitHub</b><small>La copia en internet. Ahí vive tu repo y de ahí sale el enlace del proyecto.</small></div>
+    </div>
+    <div class="caja info">El mentor <b>vive dentro del repo</b>: al clonarlo te bajas una carpeta con sus reglas
+      (<code>CLAUDE.md</code>), sus comandos (<code>/arranque</code>, <code>/prd</code>), los retos y las plantillas.
+      Por eso puede leer tus archivos, proponer cambios y subirlos a GitHub con Git. No es un chat aparte: es un
+      compañero de trabajo que ve lo mismo que tú.</div>
+
     <h3>Tres videos, si prefieres verlo antes de hacerlo</h3>
     <div class="video">
       <div class="play">▶</div>
@@ -279,7 +323,7 @@
 
   <!-- ============ 2 · CHECKLIST ============ -->
   <section id="instalar">
-    <h2><span class="n">4</span>Instala las seis piezas</h2>
+    <h2><span class="n">3</span>Instala las seis piezas</h2>
     <p class="sub">Elige tu sistema. Cada paso trae el comando y lo que debes ver si salió bien.</p>
 
     <div class="tabs" role="tablist">
@@ -390,7 +434,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1
 
   <!-- ============ 3 · REPO Y MENTOR ============ -->
   <section id="repo">
-    <h2><span class="n">5</span>Baja el repo y saluda al mentor</h2>
+    <h2><span class="n">4</span>Baja el repo y saluda al mentor</h2>
     <p class="sub">Diez minutos. Es lo que vas a usar las cuatro sesiones.</p>
 
     <h3>Clona el repositorio</h3>
@@ -426,7 +470,7 @@ claude      <span class="c"># o: codex</span></div>
 
   <!-- ============ 4 · VERIFICACIÓN ============ -->
   <section id="verificar">
-    <h2><span class="n">6</span>Verifica y pega el reporte</h2>
+    <h2><span class="n">5</span>Verifica y pega el reporte</h2>
     <p class="sub">Un comando revisa las seis piezas. Tarda un minuto y no instala nada.</p>
     <div class="fila">
       <div><h3>Mac</h3>
@@ -448,7 +492,7 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
 
   <!-- ============ 5 · IDEAS ============ -->
   <section id="ideas">
-    <h2><span class="n">7</span>Trae tres problemas reales</h2>
+    <h2><span class="n">6</span>Trae tres problemas reales</h2>
     <p class="sub">El programa no usa casos inventados: vas a construir sobre un problema que ya tienes en tu
       proyecto. Trae tres candidatos y el viernes eliges uno.</p>
     <div class="caja info" style="margin-bottom:14px">En cada problema escribe cuatro datos: <b>para quién</b>
@@ -473,7 +517,7 @@ powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
 
   <!-- ============ 6 · ATORO ============ -->
   <section id="atoro">
-    <h2><span class="n">8</span>¿Te atoraste?</h2>
+    <h2><span class="n">7</span>¿Te atoraste?</h2>
     <p class="sub">Escríbelo aquí. Te contesto por directo antes del jueves.</p>
     <label class="campo">Dónde te trabaste
       <textarea id="atorado" name="atorado" rows="4" placeholder="Estoy en el paso 3. Homebrew terminó pero al escribir brew install me dice command not found." form="form-prework"></textarea>

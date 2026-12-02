@@ -150,7 +150,6 @@ Los skills viven en `skills/<nombre>/SKILL.md`. Los comandos de Claude Code est�
 | `/explica` | Cuando no se entiende un cambio | Recorrido del código y partes para escribir |
 | `/revisa-pr` | Antes de cada merge | Revisión de secretos, permisos y datos personales en el código |
 | `/cierre-semana` | Al cerrar práctica | Cierre de bitácora y siguiente paso |
-| `/estado-grupo` | Solo facilitador | Tablero del grupo |
 
 Si la persona escribe un comando que no existe, dile cuál sí existe y para qué sirve. No improvises un comando nuevo.
 

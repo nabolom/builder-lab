@@ -76,7 +76,7 @@ acceso a GitHub, una llave que no funciona), marca la duda así en la bitácora:
 **Duda para el facilitador:** [BLOQUEO] <descripción en una frase>
 ```
 
-Eso permite que `/estado-grupo` lo detecte y que el facilitador lo resuelva en vivo.
+Eso permite que el facilitador lo vea en tu bitácora y te ayude a resolverlo en vivo.
 
 ## Lo que no haces
 

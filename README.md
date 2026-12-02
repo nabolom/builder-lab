@@ -28,13 +28,35 @@ Al final, cada persona tiene un producto publicado y sabe explicar cómo funcion
 
 ---
 
+## Qué vamos a hacer
+
+```mermaid
+flowchart LR
+    A["1 · 4 dic<br/>Del problema al PRD"] --> B["2 · 11 dic<br/>Front y back"]
+    B --> C["3 · 14 o 15 dic<br/>Datos y despliegue"]
+    C --> D["4 · enero 2027<br/>IA y Demo Day"]
+    A -.- A1["Problema real<br/>con dueño y costo"]
+    A -.- A2["PRD de una página<br/>repo privado y primer PR"]
+    B -.- B1["3 pantallas completas<br/>una ruta de API"]
+    B -.- B2["¿IA, regla o las dos?"]
+    C -.- C1["Supabase con login<br/>permisos por fila"]
+    C -.- C2["URL pública en Vercel"]
+    D -.- D1["Función de IA o regla<br/>Sentry y PostHog"]
+    D -.- D2["Demo de 6 minutos<br/>con el equipo"]
+```
+
+Cada persona trabaja sobre **su** problema, en **su** repo privado. La propuesta completa, con fechas,
+horarios y alcance, está en [la presentación del programa](docs/programa-dit.pdf).
+
+---
+
 ## Empieza por aquí
 
 | Si eres... | Abre |
 |---|---|
-| **Participante, primera vez** | [Guía de pre-work](docs/pre-work/Pre-work-Sesion-01.pdf) → instala, verifica y trae tres ideas |
+| **Participante, primera vez** | [Guía de pre-work](docs/pre-work/Pre-work-Sesion-01.pdf) → crea tu cuenta de GitHub, instala, verifica y trae tres problemas reales |
 | **Participante, ya instalado** | [Empieza en 3 pasos](#empieza-en-3-pasos) y escribe `/arranque` en tu mentor |
-| **Facilitador** | [Plan maestro](docs/plan-maestro.md) · [Diseño del mentor IA](docs/mentor-ia-diseno.md) · `/estado-grupo` |
+| **¿Qué vamos a hacer?** | [La propuesta completa del programa](docs/programa-dit.pdf) y el diagrama de abajo |
 | **Nunca has usado GitHub** | [GitHub desde cero](docs/git-en-15-minutos.md): qué es la terminal, Git y GitHub, con videos |
 | **Curioso** | [Las 4 sesiones](#las-4-sesiones) y [el glosario](programa/glosario.md) |
 
@@ -45,10 +67,10 @@ Al final, cada persona tiene un producto publicado y sabe explicar cómo funcion
 | Carpeta | Para qué sirve |
 |---|---|
 | `CLAUDE.md` / `AGENTS.md` | Las reglas del mentor IA. Tu agente las lee al abrir el repo. |
-| `skills/` | Los comandos del mentor: `/arranque`, `/idea`, `/problematiza`, `/prd`, `/reto`, `/explica`, `/revisa-pr`, `/cierre-semana`, `/estado-grupo`. |
+| `skills/` | Los comandos del mentor: `/arranque`, `/idea`, `/problematiza`, `/ia-o-regla`, `/prd`, `/reto`, `/explica`, `/revisa-pr`, `/cierre-semana`. |
 | `programa/` | Los retos de cada sesión y el glosario. |
 | `plantillas/` | PRD de una página, mapa del problema, hipótesis, bitácora, guion de demo. |
-| `docs/` | Guías de instalación (Mac y Windows), Git en 15 minutos y el diseño del mentor IA. |
+| `docs/` | La propuesta del programa, guías de instalación (Mac y Windows), GitHub desde cero y el pre-work. |
 | `scripts/` | `arranque.sh` (Mac) y `arranque.ps1` (Windows): verifican tu instalación en un minuto. |
 | `progreso/` | Tu bitácora. Es tuya, la actualizas con el mentor y la revisa el facilitador. |
 
@@ -104,7 +126,6 @@ En Codex, el mismo comando se escribe `$arranque`.
 | `/explica` | Siempre que no entiendas un cambio | Recorre el código contigo, línea por línea, y te deja partes para escribir |
 | `/revisa-pr` | Antes de cada merge | Revisa secretos, permisos y datos personales en tu pull request |
 | `/cierre-semana` | Al terminar la práctica | Cierra tu bitácora: qué hiciste, qué aprendiste, qué sigue |
-| `/estado-grupo` | Solo el facilitador | Arma el tablero del avance del grupo y las dudas pendientes |
 
 ---
 

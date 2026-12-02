@@ -5,6 +5,21 @@
 
 ---
 
+## Quién le habla a quién
+
+```mermaid
+flowchart LR
+    T["Tú<br/>escribes una instrucción"] --> V["Terminal<br/>entiende comandos"]
+    V --> G["Git<br/>guarda fotos de tu trabajo"]
+    G --> H["GitHub<br/>la copia en internet"]
+    V --> M["Mentor IA<br/>lee tus archivos y propone cambios"]
+    M --> G
+    H -.-> L["El enlace de tu producto<br/>para compartirlo"]
+```
+
+El mentor vive dentro del repo: al clonarlo te bajas sus reglas (`CLAUDE.md`), sus comandos y las plantillas.
+Por eso puede leer lo mismo que tú y subir cambios con Git.
+
 ## 1. La terminal
 
 Una ventana donde escribes instrucciones en lugar de dar clic.

@@ -24,7 +24,6 @@ En Codex los comandos se escriben con `$`. Son los mismos nueve y viven en `skil
 | `$explica` | `skills/explica/SKILL.md` |
 | `$revisa-pr` | `skills/revisa-pr/SKILL.md` |
 | `$cierre-semana` | `skills/cierre-semana/SKILL.md` |
-| `$estado-grupo` | `skills/estado-grupo/SKILL.md` |
 
 Si la persona escribe el comando con `/` en lugar de `$`, trátalo igual: es la misma persona,
 solo está acostumbrada a otra herramienta. No la corrijas más de una vez.
