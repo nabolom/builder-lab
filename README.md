@@ -11,19 +11,19 @@
 ## Objetivo
 
 Que cada persona del equipo DIT **construya, publique y explique** su propio producto digital,
-usando un mentor IA que enseña en lugar de reemplazar.
+usando un mentor IA que explica lo que hace y por qué.
 
 Cuatro sesiones en vivo de 3 horas + 8 horas de práctica con un mentor IA en tu laptop.
 Al final, cada persona tiene un producto publicado y sabe explicar cómo funciona cada parte.
 
-> Este repositorio no es un curso que se lee. Es un taller donde se construye.
-> Cada quien construye **su** producto de punta a punta. Siempre con datos ficticios.
+> Cada quien construye **su** producto de punta a punta, con datos ficticios.
+> El repo tiene las reglas, los retos, las plantillas y la bitácora de cada sesión.
 
 **Lo que el programa busca dejar instalado:**
 
-1. **Criterio de producto**: elegir una idea por problema, métrica y supuesto riesgoso, no por gusto.
+1. **Criterio de producto**: elegir la idea con el problema más caro, la métrica más clara y el supuesto más riesgoso a la vista.
 2. **Capacidad de construir**: del PRD al producto publicado, pasando por pantallas, API, datos y despliegue.
-3. **Comprensión real**: poder explicar cada parte del producto, no solo mostrarlo.
+3. **Comprensión real**: poder explicar cada parte del producto y por qué quedó así.
 4. **Autonomía con el mentor**: saber pedirle, revisarlo y corregirlo.
 
 ---
@@ -35,7 +35,8 @@ Al final, cada persona tiene un producto publicado y sabe explicar cómo funcion
 | **Participante, primera vez** | [Guía de pre-work](docs/pre-work/Pre-work-Sesion-01.pdf) → instala, verifica y trae tres ideas |
 | **Participante, ya instalado** | [Empieza en 3 pasos](#empieza-en-3-pasos) y escribe `/arranque` en tu mentor |
 | **Facilitador** | [Plan maestro](docs/plan-maestro.md) · [Diseño del mentor IA](docs/mentor-ia-diseno.md) · `/estado-grupo` |
-| **Curioso** | [El ciclo de 8 capas](#las-4-sesiones) y [el glosario](programa/glosario.md) |
+| **Nunca has usado GitHub** | [GitHub desde cero](docs/git-en-15-minutos.md): qué es la terminal, Git y GitHub, con videos |
+| **Curioso** | [Las 4 sesiones](#las-4-sesiones) y [el glosario](programa/glosario.md) |
 
 ---
 
@@ -116,7 +117,7 @@ En Codex, el mismo comando se escribe `$arranque`.
 | 03 | Lun 14 o mar 15 dic | Supabase y Vercel | Login, datos protegidos y URL pública |
 | 04 | Enero 2027 | IA, operación y demo | Función de IA, un rollback ejecutado y tu demo |
 
-El orden no es arbitrario: cada sesión usa lo que dejó lista la anterior. Front y back van antes que datos; la base de datos se conecta a una ruta que ya funciona. La función de IA va al final, cuando el producto ya está publicado, protegido y con métricas.
+Cada sesión usa lo que dejó lista la anterior. Front y back van antes que datos, porque la base de datos se conecta a una ruta que ya funciona. La función de IA va al final, cuando el producto ya está publicado y protegido.
 
 ---
 
@@ -125,8 +126,8 @@ El orden no es arbitrario: cada sesión usa lo que dejó lista la anterior. Fron
 1. **Datos ficticios, siempre.** Nada de datos reales de alumnos, clientes o colaboradores.
 2. **Ninguna llave en el código.** Las llaves van en `.env`, que está bloqueado en `.gitignore`.
 3. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
-4. **Si no lo puedes explicar, no está terminado.** El mentor te va a preguntar.
-5. **Preguntar no es molestar.** El mentor existe para eso: pregunta una y otra vez.
+4. **Explica lo que construyes.** El mentor te va a preguntar por qué cada parte está así.
+5. **Pregunta las veces que haga falta.** El mentor está para responder, a cualquier hora.
 
 ---
 

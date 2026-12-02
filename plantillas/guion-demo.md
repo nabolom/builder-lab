@@ -2,7 +2,7 @@
 
 **Duración:** 5 minutos · **Sesión 4**
 
-> La demo no es un recorrido de pantallas. Es la prueba de una decisión.
+> La demo prueba una decisión de producto. Lleva cinco minutos y responde: qué cambiaste, para quién y qué dato lo justifica.
 
 ## 1. El problema (45 s)
 

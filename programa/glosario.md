@@ -68,7 +68,7 @@
 | **Prompt de sistema** | Las reglas permanentes del modelo: quién es y cómo debe responder. |
 | **Token** | Un pedazo de texto (más o menos ¾ de palabra). Se paga por token. |
 | **Costo por token** | Lo que cuesta cada llamada. Mil llamadas dejan de ser gratis. |
-| **Agente** | Un modelo que no solo responde: usa herramientas, corre comandos y revisa archivos. |
+| **Agente** | Un modelo que responde y además usa herramientas: corre comandos, lee archivos y revisa el resultado. |
 
 ## Operación
 

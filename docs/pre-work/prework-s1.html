@@ -9,7 +9,7 @@
   html, body { margin: 0; padding: 0; }
   body {
     font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: #1B3B37; font-size: 9.2pt; line-height: 1.42;
+    color: #1B3B37; font-size: 9.6pt; line-height: 1.45;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   .page {
@@ -24,11 +24,11 @@
   p { margin: 0 0 2.2mm; }
   .lead { font-size: 10.2pt; line-height: 1.48; color: #21524C; }
   .muted { color: #6B8580; }
-  .small { font-size: 8.1pt; line-height: 1.4; }
+  .small { font-size: 8.5pt; line-height: 1.42; }
   .mono, code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.1pt;
     background: #EEF5F3; color: #0F4B44; padding: .4mm 1.4mm; border-radius: 1mm; }
-  .cmd { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 7.9pt;
-    background: #1B3B37; color: #D9F2E5; padding: 1.9mm 2.6mm; border-radius: 1.4mm;
+  .cmd { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.2pt;
+    background: #1B3B37; color: #D9F2E5; padding: 2mm 2.6mm; border-radius: 1.4mm;
     margin: .8mm 0 1.6mm; display: block; line-height: 1.45; white-space: pre-wrap; }
   .cmd .c { color: #83C8BA; }
   /* portada */
@@ -38,24 +38,26 @@
   .cover .band .prog { margin-top: 6mm;
     font-size: 7.6pt; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; color: #83C8BA; }
   .cover .body { padding: 14mm 0 0 0; }
-  .cover h1 { font-size: 33pt; line-height: .98; text-transform: uppercase; letter-spacing: .4px; }
-  .cover h1 .alt { color: #64CD84; font-family: Georgia, "Times New Roman", serif; font-style: italic; text-transform: none; }
-  .cover .sub { font-size: 10.6pt; color: #CDE7E2; margin-top: 6mm; max-width: 152mm; line-height: 1.5; }
-  .facts { display: flex; margin-top: 12mm; border-top: 1px solid rgba(255,255,255,.25); padding-top: 5mm; }
+  .cover h1 { font-size: 32pt; line-height: 1.02; text-transform: uppercase; letter-spacing: .4px; }
+  .cover h1 .alt { color: #64CD84; }
+  .cover .sub { font-size: 10.6pt; color: #CDE7E2; margin-top: 6mm; max-width: 150mm; line-height: 1.5; }
+  .facts { display: flex; margin-top: 10mm; border-top: 1px solid rgba(255,255,255,.25); padding-top: 5mm; }
   .facts div { flex: 1; border-right: 1px solid rgba(255,255,255,.25); padding-right: 3mm; margin-right: 3mm; }
   .facts div:last-child { border: 0; }
   .facts .k { font-size: 7pt; letter-spacing: 1.5px; text-transform: uppercase; color: #83C8BA; font-weight: 700; }
   .facts .v { font-size: 10.6pt; font-weight: 700; margin-top: 1.5mm; white-space: nowrap; }
-  .cover .quote { margin-top: 16mm; font-family: Georgia, "Times New Roman", serif; font-style: italic;
-    font-size: 20pt; line-height: 1.3; color: #83C8BA; max-width: 158mm; }
-  .cover .quote b { font-style: normal; color: #64CD84; font-weight: 700; }
+  .cover .note { margin-top: 13mm; background: rgba(100,205,132,.12); border-left: 3px solid #64CD84;
+    padding: 4mm 4.5mm; max-width: 158mm; font-size: 9.4pt; line-height: 1.5; color: #E6F6EC; }
+  .cover .note b { color: #fff; }
   .cover .three { margin-top: auto; margin-bottom: 31mm; display: flex; gap: 4mm; }
   .cover .three > div { flex: 1; background: rgba(255,255,255,.06); border-top: 2px solid #64CD84; padding: 4.5mm 4.5mm 5mm; }
   .cover .three .n { font-size: 8pt; font-weight: 700; color: #64CD84; letter-spacing: 1.4px; }
   .cover .three .t { font-size: 11pt; font-weight: 700; margin-top: 1.5mm; }
   .cover .three .d { font-size: 8pt; color: #CDE7E2; margin-top: 1.2mm; line-height: 1.4; }
   .cover .foot { position: absolute; bottom: 0; left: 0; right: 0; height: 25mm; display: flex; }
-  .cover .foot > div { flex: 1; padding: 5mm; font-size: 8.4pt; }
+  .cover .foot > div { flex: 1; padding: 5mm 3mm; font-size: 8.4pt; text-align: center;
+    border-right: 1px solid rgba(255,255,255,.18); }
+  .cover .foot > div:last-child { border-right: 0; }
   .cover .foot .k { font-size: 6.6pt; letter-spacing: 1.3px; text-transform: uppercase; font-weight: 700; opacity: .85; }
   .cover .foot .v { font-weight: 700; font-size: 9.4pt; margin-top: 1mm; }
   /* componentes */
@@ -67,12 +69,12 @@
   table { width: 100%; border-collapse: collapse; margin: 1.8mm 0 2.6mm; }
   th { text-align: left; font-size: 7.2pt; letter-spacing: 1.1px; text-transform: uppercase;
        color: #49A199; border-bottom: 1.4px solid #21524C; padding: 1.4mm 1.8mm; font-weight: 700; }
-  td { padding: 1.6mm 1.8mm; border-bottom: .5px solid #DCE8E5; vertical-align: top; font-size: 8.6pt; }
+  td { padding: 1.6mm 1.8mm; border-bottom: .5px solid #DCE8E5; vertical-align: top; font-size: 8.9pt; }
   tr:nth-child(even) td { background: #FAFCFB; }
   .chk { width: 4.6mm; height: 4.6mm; border: 1.2px solid #49A199; border-radius: 1mm; display: inline-block; }
   .num { display: inline-block; width: 6mm; height: 6mm; border-radius: 50%; background: #21524C;
     color: #fff; text-align: center; font-size: 8.2pt; font-weight: 700; line-height: 6mm; margin-right: 1.8mm; }
-  .step { display: flex; gap: 1.8mm; margin-bottom: 2.6mm; }
+  .step { display: flex; gap: 1.8mm; margin-bottom: 2.4mm; }
   .step .txt { flex: 1; }
   .step .txt b { font-size: 9.4pt; }
   .pill { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: .8px;
@@ -88,6 +90,13 @@
   .kpi > div { flex: 1; background: #F1F7F5; border-radius: 2mm; padding: 2.8mm; }
   .kpi .n { font-size: 17pt; font-weight: 700; color: #21524C; line-height: 1; }
   .kpi .l { font-size: 7.4pt; color: #6B8580; margin-top: 1mm; line-height: 1.3; }
+  /* videos */
+  .vid { display: flex; gap: 3mm; background: #F1F7F5; border-radius: 2mm; padding: 3mm 3.6mm; margin-bottom: 2.4mm; }
+  .vid .play { width: 9mm; height: 9mm; border-radius: 50%; background: #21524C; color: #64CD84;
+    text-align: center; line-height: 9mm; font-size: 9pt; flex: none; }
+  .vid .t { font-weight: 700; font-size: 9pt; }
+  .vid .m { font-size: 7.8pt; color: #6B8580; line-height: 1.35; margin-top: .6mm; }
+  .vid .u { font-size: 7.2pt; color: #337665; font-family: "SF Mono", Menlo, monospace; margin-top: .8mm; word-break: break-all; }
 </style>
 </head>
 <body>
@@ -102,9 +111,9 @@
     <div style="font-size:7.4pt; letter-spacing:2.2px; text-transform:uppercase; color:#83C8BA; font-weight:700;">
       Pre-work · Sesión 01 · Del problema al PRD
     </div>
-    <h1 style="margin-top:5mm;">Llega listo<br>a la sesión 1<span class="alt">.</span></h1>
-    <div class="sub">Una hora de preparación para que el viernes construyamos producto y no instalemos
-      software. Trae tu laptop configurada, tu cuenta conectada y tres ideas.</div>
+    <h1 style="margin-top:5mm;">Prepara tu laptop<br>para el viernes<span class="alt">.</span></h1>
+    <div class="sub">Tres tareas y 45 a 60 minutos. El viernes empezamos a las 9:00 con la laptop
+      configurada, tu cuenta conectada y tres ideas de producto para elegir.</div>
 
     <div class="facts">
       <div><div class="k">Tiempo</div><div class="v">45–60 min</div></div>
@@ -112,21 +121,26 @@
       <div><div class="k">Entregar</div><div class="v">Jue 3 dic, 18:00</div></div>
       <div><div class="k">Sistema</div><div class="v">Mac o Windows</div></div>
     </div>
-    <div class="quote">No necesitas saber programar.<br>Necesitas traer <b>una pregunta que te importe</b>.</div>
+
+    <div class="note">Nadie del equipo ha usado GitHub antes, y no hace falta. <b>La página 3 explica
+      qué es la terminal, qué es Git y qué es GitHub</b>, con tres videos de 20 minutos para ver
+      antes de tocar nada.</div>
   </div>
+
   <div class="three">
     <div><div class="n">01</div><div class="t">Instalar</div>
-      <div class="d">Terminal, Git, Node, GitHub, VS Code y el mentor. Cuarenta y cinco minutos y ya está.</div></div>
+      <div class="d">Git, Node, GitHub CLI, VS Code y el mentor IA. Los comandos exactos están en la guía de tu sistema.</div></div>
     <div><div class="n">02</div><div class="t">Verificar</div>
-      <div class="d">Un comando revisa todo y te dice qué falta. Pega el resultado en el formulario.</div></div>
+      <div class="d">Un script revisa las seis piezas y te dice qué falta. Pega el resultado en tu respuesta al correo.</div></div>
     <div><div class="n">03</div><div class="t">Idear</div>
-      <div class="d">Tres ideas de producto con problema real. El viernes eliges una y arrancas.</div></div>
+      <div class="d">Tres ideas de producto con un problema real detrás. El viernes eliges una y sales con el PRD escrito.</div></div>
   </div>
+
   <div class="foot">
-    <div style="background:#337665;color:#fff;"><div class="k">Sesión 01</div><div class="v">Viernes 4 dic</div></div>
-    <div style="background:#49A199;color:#fff;"><div class="k">Sesión 02</div><div class="v">Viernes 11 dic</div></div>
-    <div style="background:#83C8BA;color:#1B3B37;"><div class="k">Sesión 03</div><div class="v">Lun 14 o mar 15 dic</div></div>
-    <div style="background:#F8F1E7;color:#1B3B37;"><div class="k">Sesión 04</div><div class="v">Enero 2027</div></div>
+    <div><div class="k">Sesión 1</div><div class="v">Vie 4 dic</div><div class="small" style="opacity:.8;">9:00–12:00</div></div>
+    <div><div class="k">Sesión 2</div><div class="v">Vie 11 dic</div><div class="small" style="opacity:.8;">9:00–12:00</div></div>
+    <div><div class="k">Sesión 3</div><div class="v">Lun 14 o mar 15 dic</div><div class="small" style="opacity:.8;">por confirmar</div></div>
+    <div><div class="k">Sesión 4</div><div class="v">Enero 2027</div><div class="small" style="opacity:.8;">fecha por definir</div></div>
   </div>
 </div>
 
@@ -134,480 +148,507 @@
 <div class="page">
   <div class="kicker">Antes de empezar</div>
   <h2>Qué vas a tener listo</h2>
-  <p class="lead">Al terminar este pre-work tu laptop va a poder construir producto: terminal, Git,
-    cuenta de GitHub conectada y un mentor IA que te acompaña. Y vas a traer tres ideas de producto
-    que ya pasaron por el filtro más difícil: “¿esto le pasa a alguien de verdad?”</p>
+  <p class="lead">Al terminar este pre-work vas a poder abrir la terminal, guardar cambios en Git,
+    subirlos a GitHub y pedirle ayuda al mentor IA. También vas a traer tres ideas de producto.</p>
 
   <div class="kpi">
-    <div><div class="n">9</div><div class="l">pasos de instalación<br>45–60 minutos</div></div>
-    <div><div class="n">1</div><div class="l">comando de verificación<br>2 minutos</div></div>
-    <div><div class="n">3</div><div class="l">ideas de producto<br>20 minutos</div></div>
-    <div><div class="n">0</div><div class="l">código que necesites<br>saber escribir</div></div>
+    <div><div class="n">6</div><div class="l">piezas instaladas y verificadas</div></div>
+    <div><div class="n">45–60</div><div class="l">minutos en total</div></div>
+    <div><div class="n">3</div><div class="l">ideas de producto</div></div>
+    <div><div class="n">1</div><div class="l">comando de verificación</div></div>
   </div>
 
-  <div class="rule"></div>
-  <h3>La ruta, en orden</h3>
+  <h3 style="margin-top:4mm;">Las seis piezas</h3>
   <table>
-    <tr><th style="width:8mm;"></th><th style="width:7mm;">#</th><th>Paso</th><th style="width:15mm;">Tiempo</th><th style="width:64mm;">Cómo sabes que quedó</th></tr>
-    <tr><td><span class="chk"></span></td><td>1</td><td>Abrir la terminal</td><td>2 min</td><td><code>whoami</code> responde tu nombre</td></tr>
-    <tr><td><span class="chk"></span></td><td>2</td><td>Instalar Git y firmarlo</td><td>5 min</td><td><code>git --version</code> responde 2.x</td></tr>
-    <tr><td><span class="chk"></span></td><td>3</td><td>Instalar Node.js LTS</td><td>10 min</td><td><code>node -v</code> responde v20 o más</td></tr>
-    <tr><td><span class="chk"></span></td><td>4</td><td>Instalar GitHub CLI y entrar</td><td>10 min</td><td><code>gh auth status</code> dice tu usuario</td></tr>
-    <tr><td><span class="chk"></span></td><td>5</td><td>Instalar VS Code</td><td>5 min</td><td><code>code --version</code> responde</td></tr>
-    <tr><td><span class="chk"></span></td><td>6</td><td>Instalar el mentor (Claude Code o Codex)</td><td>10 min</td><td><code>claude</code> o <code>codex</code> abre y te deja entrar</td></tr>
-    <tr><td><span class="chk"></span></td><td>7</td><td>Traer el repositorio del taller</td><td>5 min</td><td><code>ls</code> muestra <code>skills/</code></td></tr>
-    <tr><td><span class="chk"></span></td><td>8</td><td>Correr la verificación</td><td>2 min</td><td>Dice <b>TODO LISTO</b> o te dice qué falta</td></tr>
-    <tr><td><span class="chk"></span></td><td>9</td><td>Mandarme la evidencia</td><td>3 min</td><td>Formulario enviado</td></tr>
-    <tr><td><span class="chk"></span></td><td>B</td><td><b>Traer tres ideas de producto</b> (página 8)</td><td>20 min</td><td>Tres fichas, una con problema en una frase</td></tr>
+    <tr><th style="width:24%">Pieza</th><th style="width:38%">Qué es</th><th>Para qué la usas</th></tr>
+    <tr><td><b>Git</b></td><td>Programa que guarda versiones de tus archivos</td><td>Guardar cada avance de tu producto</td></tr>
+    <tr><td><b>Node.js</b></td><td>Entorno para correr JavaScript fuera del navegador</td><td>Correr el proyecto y las herramientas</td></tr>
+    <tr><td><b>Cuenta de GitHub</b></td><td>Sitio donde vive una copia de tu trabajo</td><td>Publicar el proyecto y compartirlo</td></tr>
+    <tr><td><b>GitHub CLI (gh)</b></td><td>GitHub dentro de la terminal</td><td>Crear el repo y entrar a tu cuenta sin navegador</td></tr>
+    <tr><td><b>VS Code</b></td><td>Editor de texto para código</td><td>Leer y editar los archivos del proyecto</td></tr>
+    <tr><td><b>Mentor IA</b></td><td>Claude Code o Codex, instalado en tu laptop</td><td>Resolver dudas y construir contigo</td></tr>
   </table>
 
-  <div class="grid2">
+  <div class="grid2" style="margin-top:2mm;">
     <div class="card green">
-      <h3>Por qué te lo pido antes</h3>
-      <p class="small" style="margin:0;">La sesión 1 tiene tres horas y un entregable: un PRD y tu
-      primer pull request. Si instalas el viernes, ese tiempo se va en descargas y permisos.
-      Instalando antes, el viernes se construye.</p>
+      <h3>Lo que sí necesitas</h3>
+      <ul class="small" style="margin-bottom:0;">
+        <li>Tu laptop, la misma que vas a usar en las cuatro sesiones.</li>
+        <li>Conexión a internet estable.</li>
+        <li>Poder instalar programas: en Mac te va a pedir tu contraseña; en Windows puede pedir permisos de administrador.</li>
+        <li>Una cuenta de correo para GitHub (la de Tecmilenio o tu Gmail).</li>
+        <li>Cuenta de Anthropic o de OpenAI para el mentor, si tu equipo ya la tiene.</li>
+      </ul>
     </div>
     <div class="card">
-      <h3>Si algo se atora</h3>
-      <p class="small" style="margin:0;">No lo resuelvas a la fuerza ni lo dejes en silencio. Pega el error
-      en el formulario: el jueves de 17:00 a 18:30 hay un bloque de rescate en vivo donde lo desbloqueamos
-      juntos. Y el mentor IA te guía paso a paso.</p>
-    </div>
-  </div>
-
-  <div class="warnbox" style="margin-top:4mm;">
-    <b>Antes de empezar, comprueba una cosa:</b> que tengas permisos de administrador en tu laptop.
-    En Mac, escribe <code>sudo -v</code>; si te pide tu contraseña y la acepta, los tienes.
-    Si no, solicítalos a TD <b>hoy</b>: sin ellos no se puede instalar Node ni el mentor.
-  </div>
-
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 2</span></div>
-</div>
-
-<!-- ============ 3 · MAC ============ -->
-<div class="page">
-  <div class="kicker">Ruta A · si usas Mac</div>
-  <h2>Instalación en Mac</h2>
-  <p class="lead">Seis pasos, en este orden. Si un punto de control no se cumple, no avances:
-    escribe el error en el formulario y lo vemos.</p>
-
-  <div class="step"><span class="num">1</span><div class="txt">
-    <b>Abrir la Terminal</b> · <span class="muted">2 min</span><br>
-    <span class="small"><code>Cmd + Espacio</code>, escribe <b>Terminal</b> y Enter. Para pegar: <code>Cmd + V</code>. Para cancelar algo que se está corriendo: <code>Ctrl + C</code>.</span>
-    <span class="cmd"><span class="c"># punto de control</span>
-whoami</span>
-  </div></div>
-
-  <div class="step"><span class="num">2</span><div class="txt">
-    <b>Git y tu firma</b> · <span class="muted">5 min</span><br>
-    <span class="small">Casi todas las Mac ya lo traen. Si no, el comando abre un instalador: dale <b>Instalar</b>. Al final, firma tus commits con tus datos.</span>
-    <span class="cmd">git --version
-<span class="c"># si dice "command not found":</span>
-xcode-select --install
-
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu@correo.com"</span>
-  </div></div>
-
-  <div class="step"><span class="num">3</span><div class="txt">
-    <b>Node.js</b> · <span class="muted">10 min</span><br>
-    <span class="small">Descarga el botón <b>LTS</b> (no “Current”) en <b>nodejs.org</b>, abre el <code>.pkg</code> y dale Continuar. Al final <b>cierra y vuelve a abrir la Terminal</b>.</span>
-    <span class="cmd">node -v     <span class="c"># v20 o superior</span>
-npm -v      <span class="c"># 10 o superior</span></span>
-  </div></div>
-
-  <div class="step"><span class="num">4</span><div class="txt">
-    <b>GitHub CLI y tu sesión</b> · <span class="muted">10 min</span><br>
-    <span class="small">Si tienes Homebrew: <code>brew install gh</code>. Si no, descarga el <code>.pkg</code> en github.com/cli/cli/releases/latest. Después entra a tu cuenta: elige <b>GitHub.com → HTTPS → Yes → Login with a web browser</b>, copia el código y pégalo en el navegador.</span>
-    <span class="cmd">brew install gh
-gh auth login
-gh auth status   <span class="c"># debe decir: Logged in to github.com</span></span>
-  </div></div>
-
-  <div class="step"><span class="num">5</span><div class="txt">
-    <b>VS Code</b> · <span class="muted">5 min</span><br>
-    <span class="small">Descárgalo de <b>code.visualstudio.com</b>, arrástralo a Aplicaciones y ábrelo una vez. Para tener el comando: <code>Cmd + Shift + P</code> → “Shell Command: Install 'code' command in PATH”.</span>
-    <span class="cmd">code --version</span>
-  </div></div>
-
-  <div class="step"><span class="num">6</span><div class="txt">
-    <b>El mentor: Claude Code o Codex</b> · <span class="muted">10 min</span><br>
-    <span class="small">Elige uno, el que corresponda a tu plan. Al abrirlo, inicia sesión en el navegador.</span>
-    <span class="cmd"><span class="c"># Opción A · Claude Code</span>
-curl -fsSL https://claude.ai/install.sh | bash
-claude
-
-<span class="c"># Opción B · Codex</span>
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-codex</span>
-  </div></div>
-
-  <div class="okbox" style="margin-top:3mm;">
-    <b>Guía completa, con la solución a cada error:</b> <code>docs/instalacion-mac.md</code> dentro del repo.
-    El paso 7 (traer el repositorio) y el paso 8 (verificar) están en la página siguiente, y son iguales para Mac y Windows.
-  </div>
-
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 3</span></div>
-</div>
-
-<!-- ============ 4 · WINDOWS ============ -->
-<div class="page">
-  <div class="kicker">Ruta B · si usas Windows</div>
-  <h2>Instalación en Windows</h2>
-  <p class="lead">En Windows todo se hace en <b>PowerShell</b>. Si copias un comando de Mac, no va a funcionar:
-    aquí están todos los de Windows, en orden.</p>
-
-  <div class="step"><span class="num">1</span><div class="txt">
-    <b>Abrir PowerShell como administrador</b> · <span class="muted">2 min</span><br>
-    <span class="small">Tecla Windows → escribe <b>PowerShell</b> → clic derecho → <b>Ejecutar como administrador</b>. Para pegar: clic derecho dentro de la ventana.</span>
-    <span class="cmd">$PSVersionTable.PSVersion   <span class="c"># 5.1 o 7.x</span>
-winget --version            <span class="c"># si falla: actualiza App Installer</span></span>
-  </div></div>
-
-  <div class="step"><span class="num">2</span><div class="txt">
-    <b>Git y tu firma</b> · <span class="muted">10 min</span><br>
-    <span class="small">Después de instalar, <b>cierra y vuelve a abrir PowerShell como administrador</b>.</span>
-    <span class="cmd">winget install --id Git.Git -e --source winget
-git --version
-
-git config --global user.name "Tu Nombre"
-git config --global user.email "tu@correo.com"</span>
-  </div></div>
-
-  <div class="step"><span class="num">3</span><div class="txt">
-    <b>Node.js LTS</b> · <span class="muted">10 min</span><br>
-    <span class="small">Cierra y vuelve a abrir PowerShell cuando termine.</span>
-    <span class="cmd">winget install --id OpenJS.NodeJS.LTS -e --source winget
-node -v     <span class="c"># v20 o superior</span>
-npm -v</span>
-  </div></div>
-
-  <div class="step"><span class="num">4</span><div class="txt">
-    <b>GitHub CLI y tu sesión</b> · <span class="muted">10 min</span><br>
-    <span class="small">Cierra y abre PowerShell otra vez. Luego elige <b>GitHub.com → HTTPS → Yes → Login with a web browser</b>, copia el código y pégalo en el navegador.</span>
-    <span class="cmd">winget install --id GitHub.cli -e --source winget
-gh auth login
-gh auth status   <span class="c"># debe decir: Logged in to github.com</span></span>
-  </div></div>
-
-  <div class="step"><span class="num">5</span><div class="txt">
-    <b>VS Code</b> · <span class="muted">5 min</span><br>
-    <span class="small">Ábrelo una vez desde el menú Inicio para que quede registrado.</span>
-    <span class="cmd">winget install --id Microsoft.VisualStudioCode -e --source winget
-code --version</span>
-  </div></div>
-
-  <div class="step"><span class="num">6</span><div class="txt">
-    <b>El mentor: Claude Code o Codex</b> · <span class="muted">10 min</span><br>
-    <span class="small">Elige uno. Al abrirlo, inicia sesión en el navegador.</span>
-    <span class="cmd"><span class="c"># Opción A · Claude Code</span>
-irm https://claude.ai/install.ps1 | iex
-claude
-
-<span class="c"># Opción B · Codex</span>
-powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"
-codex</span>
-  </div></div>
-
-  <div class="warnbox" style="margin-top:3mm;">
-    <b>Si PowerShell dice “la ejecución de scripts está deshabilitada”:</b> corre una sola vez
-    <code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code> y responde <b>S</b>.
-    Es normal y necesario para que corra el script de verificación.
-  </div>
-
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 4</span></div>
-</div>
-
-<!-- ============ 5 · REPO + MENTOR ============ -->
-<div class="page">
-  <div class="kicker">Paso 7 · igual en Mac y Windows</div>
-  <h2>Trae el repo y abre al mentor</h2>
-
-  <div class="grid2">
-    <div class="card">
-      <h3>Si usas Mac</h3>
-      <span class="cmd" style="margin-bottom:0;font-size:6.5pt;">cd ~/Documents
-git clone https://github.com/nabolom/builder-lab.git
-cd builder-lab
-ls    <span class="c"># README.md · CLAUDE.md · skills/</span></span>
-    </div>
-    <div class="card">
-      <h3>Si usas Windows</h3>
-      <span class="cmd" style="margin-bottom:0;font-size:6.5pt;">cd $HOME\Documents
-git clone https://github.com/nabolom/builder-lab.git
-cd builder-lab
-dir   <span class="c"># README.md · CLAUDE.md · skills\</span></span>
-    </div>
-  </div>
-  <p class="small muted" style="margin-top:2mm;">Acabas de copiar la carpeta del taller a tus Documentos.
-    Dentro están las reglas del mentor, los retos y tu bitácora.</p>
-
-  <div class="rule"></div>
-  <h3>Tu mentor vive en el repo</h3>
-  <p class="small">No es un chat aparte: es un agente que abre la carpeta del taller, lee las reglas y te acompaña.
-    Sabe en qué nivel estás, qué te falta y qué sigue. Te explica, te pregunta y no te deja avanzar sin entender.</p>
-
-  <div class="grid2" style="margin-top:2.5mm;">
-    <div class="card teal">
-      <h3>Cómo se abre</h3>
-      <p class="small" style="margin:0;">Dentro de la carpeta <code>builder-lab</code>:</p>
-      <span class="cmd" style="margin:1.4mm 0;">claude      <span class="c"># o: codex</span></span>
-      <p class="small" style="margin:0;">Y escribes tu primer comando: <code>/arranque</code>.
-      En Codex se escribe <code>$arranque</code>.</p>
-    </div>
-    <div class="card green">
-      <h3>Qué hace distinto</h3>
-      <ul class="small" style="margin:0;">
-        <li><b>Enseña:</b> explica antes de ejecutar y comprueba que entendiste.</li>
-        <li><b>Desbloquea:</b> lee el error, señala archivo y línea, da dos caminos.</li>
-        <li><b>Pregunta:</b> te pide el problema y la métrica antes del primer commit.</li>
-        <li><b>No aprueba por educación:</b> si hay una llave en el código, te lo dice.</li>
+      <h3>Lo que no necesitas</h3>
+      <ul class="small" style="margin-bottom:0;">
+        <li>Saber programar.</li>
+        <li>Haber usado la terminal antes.</li>
+        <li>Saber qué es GitHub: la página siguiente lo explica.</li>
+        <li>Comprar nada. Todo lo del programa es gratuito.</li>
+        <li>Entender todo a la primera. El jueves hay una hora de rescate.</li>
       </ul>
     </div>
   </div>
 
-  <div class="rule"></div>
-  <h3>Los comandos que vas a usar</h3>
-  <table>
-    <tr><th style="width:31mm;">Comando</th><th>Qué hace</th><th style="width:30mm;">Cuándo</th></tr>
-    <tr><td><code>/arranque</code></td><td>Revisa tu instalación y te ubica en el programa</td><td>Ahora y cada viernes</td></tr>
-    <tr><td><code>/idea</code></td><td>Te lleva de “no sé qué hacer” a tres ideas con problema real</td><td>Antes del viernes</td></tr>
-    <tr><td><code>/problematiza</code></td><td>Te pregunta hasta que tu problema sea comprobable</td><td>Sesión 1</td></tr>
-    <tr><td><code>/prd</code></td><td>Convierte tu idea en el PRD de una página</td><td>Sesión 1</td></tr>
-    <tr><td><code>/reto</code></td><td>Te da un ejercicio corto de tu nivel</td><td>Entre sesiones</td></tr>
-    <tr><td><code>/explica</code></td><td>Recorre el código contigo y te deja una parte para escribir</td><td>Cuando algo no se entienda</td></tr>
-    <tr><td><code>/revisa-pr</code></td><td>Revisa secretos y permisos antes de unir tu cambio</td><td>Antes de cada merge</td></tr>
-    <tr><td><code>/cierre-semana</code></td><td>Cierra tu bitácora: qué hiciste y qué sigue</td><td>Al terminar</td></tr>
-  </table>
+  <div class="warnbox" style="margin-top:3mm;">Si tu laptop es de la empresa y no te deja instalar programas,
+    escríbeme antes del jueves a mediodía. Lo resolvemos con permisos temporales o con una máquina virtual.</div>
 
-  <div class="okbox" style="margin-top:4mm;">
-    <b>Si tu plan es gratuito, el mentor no va a rendir.</b> El programa necesita un plan de pago de Claude
-    (Pro o superior) o de ChatGPT (Plus o superior). Si no lo tienes, avísale al facilitador hoy:
-    hay dos opciones, gestionarlo con TD o compartir la práctica en parejas.
+  <h3 style="margin-top:3.5mm;">Las cuatro sesiones</h3>
+  <div style="display:flex; gap:2.6mm;">
+    <div style="flex:1; background:#F1F7F5; border-radius:2mm; padding:2.6mm 3mm; border-top:2px solid #64CD84;">
+      <div style="font-size:7pt; font-weight:700; letter-spacing:1px; color:#49A199;">01 · VIE 4 DIC</div>
+      <div style="font-weight:700; margin-top:.8mm;">Del problema al PRD</div>
+      <div class="small" style="color:#6B8580; margin-top:.6mm;">Una idea elegida y el PRD de una página</div>
+    </div>
+    <div style="flex:1; background:#F1F7F5; border-radius:2mm; padding:2.6mm 3mm; border-top:2px solid #64CD84;">
+      <div style="font-size:7pt; font-weight:700; letter-spacing:1px; color:#49A199;">02 · VIE 11 DIC</div>
+      <div style="font-weight:700; margin-top:.8mm;">Front y back</div>
+      <div class="small" style="color:#6B8580; margin-top:.6mm;">Tres pantallas navegables y una ruta de API</div>
+    </div>
+    <div style="flex:1; background:#F1F7F5; border-radius:2mm; padding:2.6mm 3mm; border-top:2px solid #64CD84;">
+      <div style="font-size:7pt; font-weight:700; letter-spacing:1px; color:#49A199;">03 · 14 O 15 DIC</div>
+      <div style="font-weight:700; margin-top:.8mm;">Datos y despliegue</div>
+      <div class="small" style="color:#6B8580; margin-top:.6mm;">Login, datos protegidos y URL pública</div>
+    </div>
+    <div style="flex:1; background:#F1F7F5; border-radius:2mm; padding:2.6mm 3mm; border-top:2px solid #64CD84;">
+      <div style="font-size:7pt; font-weight:700; letter-spacing:1px; color:#49A199;">04 · ENERO 2027</div>
+      <div style="font-weight:700; margin-top:.8mm;">IA y operación</div>
+      <div class="small" style="color:#6B8580; margin-top:.6mm;">Una función de IA y tu demo de 5 minutos</div>
+    </div>
   </div>
 
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 5</span></div>
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>2</span></div>
 </div>
 
-<!-- ============ 6 · VERIFICAR Y MANDAR ============ -->
+<!-- ============ 3 · DESDE CERO ============ -->
 <div class="page">
-  <div class="kicker">Paso 8 y 9 · cierre del pre-work</div>
-  <h2>Verifica y mándame la evidencia</h2>
-  <p class="lead">La verificación no instala nada: solo revisa que todo esté en su lugar.
-    Tarda dos minutos y es lo que me dice el jueves a quién tengo que ayudar antes del viernes.</p>
+  <div class="kicker">Desde cero</div>
+  <h2>Terminal, Git y GitHub</h2>
+  <p class="lead">Si nunca has abierto una terminal ni sabes qué es GitHub, esta página es para ti.
+    Son cinco minutos de lectura.</p>
 
   <div class="grid2">
+    <div>
+      <h3>La terminal</h3>
+      <p class="small">Es una ventana donde escribes instrucciones en lugar de dar clic. En Mac se llama
+        <b>Terminal</b> y está en Aplicaciones → Utilidades. En Windows se llama <b>PowerShell</b> y está en el
+        menú de inicio. Escribes un comando, presionas Enter y aparece el resultado.</p>
+      <p class="small">Vas a usar cuatro comandos en todo el programa: <code>cd</code> para cambiar de carpeta,
+        <code>ls</code> para ver qué hay dentro, <code>pwd</code> para saber dónde estás y <code>clear</code>
+        para limpiar la pantalla.</p>
+      <h3 style="margin-top:3mm;">Git</h3>
+      <p class="small">Es un programa que guarda versiones de tu trabajo. Cuando terminas un avance,
+        guardas una foto del proyecto y le pones un mensaje: <i>"agrega la pantalla de registro"</i>.
+        Esa foto se llama <b>commit</b>. Si algo se rompe, regresas a la foto anterior.</p>
+    </div>
+    <div>
+      <h3>GitHub</h3>
+      <p class="small">Es un sitio web donde vive una copia de tu proyecto, con todas sus fotos y mensajes.
+        Sirve para tres cosas: tener respaldo, mostrarle el avance a otras personas y trabajar varias
+        personas sobre los mismos archivos sin pisarse.</p>
+      <p class="small">Tu cuenta es gratuita. El repo del programa, <code>builder-lab</code>, ya está publicado:
+        lo vas a copiar a tu laptop y trabajar dentro de él las cuatro sesiones.</p>
+      <h3 style="margin-top:3mm;">El mentor IA</h3>
+      <p class="small">Es un programa que se instala en tu laptop (Claude Code o Codex) y trabaja sobre tus
+        archivos. Le escribes en español lo que necesitas y te responde con instrucciones o con cambios
+        en el proyecto. No necesita que sepas programar.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <h3>Las siete palabras que vas a escuchar el viernes</h3>
+  <table>
+    <tr><th style="width:22%">Palabra</th><th>Qué significa en la práctica</th></tr>
+    <tr><td><b>Repositorio</b> (repo)</td><td>La carpeta del proyecto que Git vigila. Tiene historia: quién cambió qué y cuándo.</td></tr>
+    <tr><td><b>Clonar</b></td><td>Bajar una copia del repo a tu laptop. Lo haces una vez, el primer día.</td></tr>
+    <tr><td><b>Commit</b></td><td>Guardar una foto de tus cambios con un mensaje que los describe.</td></tr>
+    <tr><td><b>Push</b></td><td>Subir tus commits a GitHub para que queden respaldados y los vea el equipo.</td></tr>
+    <tr><td><b>Rama</b></td><td>Una copia paralela del proyecto para probar algo sin tocar la versión principal.</td></tr>
+    <tr><td><b>Pull request</b></td><td>Una solicitud para que alguien revise tu rama antes de unirla a la principal.</td></tr>
+    <tr><td><b>Issue</b></td><td>Una nota en GitHub con una tarea, una duda o un error. Se puede asignar a una persona.</td></tr>
+  </table>
+
+  <h3 style="margin-top:3mm;">Tres videos, si prefieres verlo antes de hacerlo</h3>
+  <div class="vid">
+    <div class="play">▶</div>
+    <div>
+      <div class="t">La terminal, en español</div>
+      <div class="m">jonmircha · curso de desarrollo web. Mira del minuto 16:15 al 36:00: <b>pwd</b>, <b>whoami</b>, <b>ls</b> y <b>cd</b> explicados uno por uno. Son 20 minutos.</div>
+      <div class="u">youtube.com/watch?v=Pi0KVD4xTbc&amp;t=975s</div>
+    </div>
+  </div>
+  <div class="vid">
+    <div class="play">▶</div>
+    <div>
+      <div class="t">Git desde cero, con la terminal abierta</div>
+      <div class="m">Fazt · curso práctico. Instala Git, crea un repo, guarda el primer commit y revisa el historial. Es el video que más se parece a lo que haremos el viernes.</div>
+      <div class="u">youtube.com/watch?v=HiXLkL42tMU</div>
+    </div>
+  </div>
+  <div class="vid" style="margin-bottom:0;">
+    <div class="play">▶</div>
+    <div>
+      <div class="t">GitHub para quien nunca lo ha usado</div>
+      <div class="m">Qué es un repo, cómo se crea una cuenta y cómo se sube un archivo. Opcional: si ya entendiste lo anterior, sáltalo.</div>
+      <div class="u">youtube.com/watch?v=_UfQaa7KWZ8</div>
+    </div>
+  </div>
+
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>3</span></div>
+</div>
+
+<!-- ============ 4 · MAC ============ -->
+<div class="page">
+  <div class="kicker">Ruta Mac</div>
+  <h2>Instalación en Mac</h2>
+  <p class="lead">Siete pasos, entre 25 y 35 minutos. Abre la Terminal: <b>Cmd + Espacio</b>, escribes
+    <i>Terminal</i> y presionas Enter. Todo lo demás se hace escribiendo ahí.</p>
+
+  <div class="step"><span class="num">1</span><div class="txt">
+    <b>Herramientas de línea de comandos de Apple</b>
+    <span class="cmd">xcode-select --install</span>
+    <span class="small">Si ya está instalado, aparece "command line tools are already installed". Significa que está listo.</span>
+  </div></div>
+
+  <div class="step"><span class="num">2</span><div class="txt">
+    <b>Homebrew</b> (instalador de programas para Mac)
+    <span class="cmd">/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</span>
+    <span class="small">Pide tu contraseña y tarda 5 a 10 minutos. Al final imprime dos líneas con
+      <code>eval</code>: cópialas y ejecútalas, o cierra y vuelve a abrir la Terminal.</span>
+  </div></div>
+
+  <div class="step"><span class="num">3</span><div class="txt">
+    <b>Git, Node.js y GitHub CLI</b>
+    <span class="cmd">brew install git node gh</span>
+    <span class="small">Son tres programas en un comando. Tarda 3 a 5 minutos.</span>
+  </div></div>
+
+  <div class="step"><span class="num">4</span><div class="txt">
+    <b>Tu nombre en Git</b> (para que tus commits lleven tu nombre)
+    <span class="cmd">git config --global user.name "Tu Nombre"
+git config --global user.email "tu@correo.com"</span>
+  </div></div>
+
+  <div class="step"><span class="num">5</span><div class="txt">
+    <b>Entra a tu cuenta de GitHub</b> (créala antes en github.com si no la tienes)
+    <span class="cmd">gh auth login</span>
+    <span class="small">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> (autenticar Git) →
+      <b>Login with a web browser</b>. Copia el código de 8 caracteres, pégalo en el navegador y autoriza.</span>
+  </div></div>
+
+  <div class="step"><span class="num">6</span><div class="txt">
+    <b>VS Code</b>
+    <span class="cmd">brew install --cask visual-studio-code</span>
+    <span class="small">Después abre VS Code, presiona <b>Cmd + Shift + P</b>, escribe
+      <i>Shell Command: Install 'code' command in PATH</i> y presiona Enter. Con eso el comando
+      <code>code</code> funciona en la Terminal.</span>
+  </div></div>
+
+  <div class="step" style="margin-bottom:0;"><span class="num">7</span><div class="txt">
+    <b>El mentor IA</b> (elige uno; Claude Code es el que usaremos en las sesiones)
+    <span class="cmd"><span class="c"># Claude Code</span>
+curl -fsSL https://claude.ai/install.sh | bash
+
+<span class="c"># o Codex</span>
+curl -fsSL https://chatgpt.com/codex/install.sh | sh</span>
+    <span class="small">Al terminar, cierra y abre la Terminal. Escribe <code>claude</code> (o <code>codex</code>)
+      para entrar por primera vez y autorizar tu cuenta.</span>
+  </div></div>
+
+  <div class="okbox" style="margin-top:3mm;">Al final de los siete pasos, pasa a la página 7 y corre el script
+    de verificación. Te va a decir en un minuto si algo quedó pendiente.</div>
+
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>4</span></div>
+</div>
+
+<!-- ============ 5 · WINDOWS ============ -->
+<div class="page">
+  <div class="kicker">Ruta Windows</div>
+  <h2>Instalación en Windows</h2>
+  <p class="lead">Siete pasos, entre 25 y 35 minutos. Abre PowerShell: tecla Windows, escribes
+    <i>PowerShell</i>, clic derecho → <b>Ejecutar como administrador</b>. Si te pide permisos, acepta.</p>
+
+  <div class="step"><span class="num">1</span><div class="txt">
+    <b>Revisa que winget funcione</b> (es el instalador de programas de Windows)
+    <span class="cmd">$PSVersionTable.PSVersion
+winget --version</span>
+    <span class="small">La versión de PowerShell debe ser 5.1 o superior. Si <code>winget</code> falla,
+      abre Microsoft Store, busca <i>App Installer</i> y actualízalo.</span>
+  </div></div>
+
+  <div class="step"><span class="num">2</span><div class="txt">
+    <b>Git</b>
+    <span class="cmd">winget install --id Git.Git -e --source winget</span>
+    <span class="small">Cierra y vuelve a abrir PowerShell cuando termine, para que reconozca el comando.</span>
+  </div></div>
+
+  <div class="step"><span class="num">3</span><div class="txt">
+    <b>Node.js</b>
+    <span class="cmd">winget install --id OpenJS.NodeJS.LTS -e --source winget</span>
+  </div></div>
+
+  <div class="step"><span class="num">4</span><div class="txt">
+    <b>GitHub CLI y VS Code</b>
+    <span class="cmd">winget install --id GitHub.cli -e --source winget
+winget install --id Microsoft.VisualStudioCode -e --source winget</span>
+  </div></div>
+
+  <div class="step"><span class="num">5</span><div class="txt">
+    <b>Tu nombre en Git</b>
+    <span class="cmd">git config --global user.name "Tu Nombre"
+git config --global user.email "tu@correo.com"</span>
+  </div></div>
+
+  <div class="step"><span class="num">6</span><div class="txt">
+    <b>Entra a tu cuenta de GitHub</b> (créala antes en github.com si no la tienes)
+    <span class="cmd">gh auth login</span>
+    <span class="small">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> → <b>Login with a web browser</b>.
+      Copia el código, pégalo en el navegador y autoriza.</span>
+  </div></div>
+
+  <div class="step" style="margin-bottom:0;"><span class="num">7</span><div class="txt">
+    <b>El mentor IA</b> (elige uno; Claude Code es el que usaremos en las sesiones)
+    <span class="cmd"><span class="c"># Claude Code</span>
+irm https://claude.ai/install.ps1 | iex
+
+<span class="c"># o Codex</span>
+powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"</span>
+    <span class="small">Si PowerShell bloquea el script, ejecuta primero
+      <code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code> y responde <b>Sí</b>.</span>
+  </div></div>
+
+  <div class="okbox" style="margin-top:3mm;">Al final de los siete pasos, pasa a la página 7 y corre el script
+    de verificación. Te va a decir en un minuto si algo quedó pendiente.</div>
+
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>5</span></div>
+</div>
+
+<!-- ============ 6 · REPO Y MENTOR ============ -->
+<div class="page">
+  <div class="kicker">Paso final</div>
+  <h2>El repo y tu primer mentor</h2>
+  <p class="lead">Este paso toma 10 minutos y es el que más se usa durante el programa: bajar el repo del
+    equipo a tu laptop y saludar al mentor IA por primera vez.</p>
+
+  <div class="grid2">
+    <div class="card teal">
+      <h3>Bajar el repo</h3>
+      <p class="small">En la Terminal, entra a tu carpeta de Documentos y clona el repositorio:</p>
+      <span class="cmd" style="margin-bottom:1.6mm;font-size:6.9pt;">cd ~/Documents
+git clone https://github.com/nabolom/builder-lab.git</span>
+      <p class="small" style="margin:0;">En Windows el primer comando es
+        <code>cd $HOME\Documents</code>. Si pide usuario y contraseña, el usuario es tu nombre de GitHub y
+        la contraseña es un <i>token</i>: lo generas en github.com → Settings → Developer settings →
+        Personal access tokens.</p>
+    </div>
+    <div class="card green">
+      <h3>Saludar al mentor</h3>
+      <p class="small">Entra a la carpeta del repo y abre el mentor:</p>
+      <span class="cmd" style="margin-bottom:1.6mm;">cd ~/Documents/builder-lab
+claude      <span class="c"># o: codex</span></span>
+      <p class="small" style="margin:0;">Escribe tu primer comando: <code>/arranque</code>.
+        En Codex se escribe <code>$arranque</code>. El mentor revisa tu instalación y te dice en qué paso del
+        programa estás.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:4mm;">Los comandos del mentor</h3>
+  <table>
+    <tr><th style="width:22%">Comando</th><th>Qué hace</th><th style="width:26%">Cuándo usarlo</th></tr>
+    <tr><td><code>/arranque</code></td><td>Revisa tu instalación y te ubica en el programa</td><td>Ahora y cada viernes</td></tr>
+    <tr><td><code>/idea</code></td><td>Te hace preguntas para aterrizar una idea de producto</td><td>Antes de la sesión 1</td></tr>
+    <tr><td><code>/problematiza</code></td><td>Cuestiona si el problema que planteas es real</td><td>Sesión 1</td></tr>
+    <tr><td><code>/prd</code></td><td>Te ayuda a escribir el documento de producto</td><td>Sesión 1 y 2</td></tr>
+    <tr><td><code>/revisa-pr</code></td><td>Revisa tu rama antes de pedir revisión</td><td>Sesiones 2 a 4</td></tr>
+    <tr><td><code>/estado-grupo</code></td><td>Muestra cómo va cada persona del equipo</td><td>Cierre de cada sesión</td></tr>
+  </table>
+
+  <h3>Cómo pedirle ayuda</h3>
+  <div class="grid2">
     <div class="card">
-      <h3>Si usas Mac</h3>
-      <span class="cmd" style="margin-bottom:0;font-size:6.5pt;">cd ~/Documents/builder-lab
-bash scripts/arranque.sh</span>
+      <p class="small" style="margin:0;"><b>Así se pide bien:</b><br>
+      "Soy diseñadora, nunca usé la terminal. Quiero un producto para que los alumnos de primer
+      semestre encuentren sus materias. Ayúdame a escribir el problema antes de la solución."</p>
     </div>
     <div class="card">
-      <h3>Si usas Windows</h3>
-      <span class="cmd" style="margin-bottom:0;font-size:6.5pt;">cd $HOME\Documents\builder-lab
+      <p class="small" style="margin:0;"><b>Así se pide mal:</b><br>
+      "Hazme una app."<br>
+      El mentor va a preguntar para qué, para quién y qué problema resuelve. Si ya lo tienes pensado,
+      dilo desde el principio y avanzas más rápido.</p>
+    </div>
+  </div>
+
+  <div class="warnbox" style="margin-top:3mm;">El mentor trabaja sobre los archivos de tu laptop.
+    Cuando te proponga cambiar algo, léelo antes de aceptar. Si no entiendes un cambio, pídele que te lo
+    explique en español antes de aprobarlo.</div>
+
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>6</span></div>
+</div>
+
+<!-- ============ 7 · VERIFICACIÓN ============ -->
+<div class="page">
+  <div class="kicker">Comprobación</div>
+  <h2>Verifica y reporta</h2>
+  <p class="lead">Un comando revisa las seis piezas y escribe un reporte. Tarda menos de un minuto.
+    Pega ese reporte en tu respuesta al correo antes del jueves a las 18:00.</p>
+
+  <div class="grid2">
+    <div>
+      <h3>Mac</h3>
+      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd ~/Documents/builder-lab
+bash scripts/arranque.sh</span>
+    </div>
+    <div>
+      <h3>Windows</h3>
+      <span class="cmd" style="font-size:6.9pt;margin-bottom:1mm;">cd $HOME\Documents\builder-lab
 powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</span>
     </div>
   </div>
 
-  <p class="small" style="margin-top:2.5mm;">Vas a ver una lista de <b>[ OK ]</b> y, quizá, algún <b>[ FALTA ]</b>
-    con la instrucción para resolverlo en la misma línea. Si todo está bien, termina con <b>RESULTADO: TODO LISTO</b>.</p>
+  <p class="small">El script revisa: Git, Node, GitHub CLI y tu sesión iniciada, VS Code, el mentor IA y tu
+    nombre configurado en Git. Al final escribe un bloque de texto como este. Cópialo completo, aunque
+    tenga errores: los errores son la parte útil.</p>
 
-  <div class="rule"></div>
-  <h3>Qué mandar en el formulario</h3>
-  <table>
-    <tr><th style="width:7mm;">#</th><th>Qué</th><th style="width:58mm;">Cómo</th></tr>
-    <tr><td>1</td><td>Tu nombre y tu área</td><td>Texto corto</td></tr>
-    <tr><td>2</td><td>Sistema que usas</td><td>Mac o Windows</td></tr>
-    <tr><td>3</td><td>Tu nivel con la terminal</td><td>Nunca / alguna vez / de vez en cuando</td></tr>
-    <tr><td>4</td><td>¿El mentor abrió y te dejó entrar?</td><td>Sí / No / No lo intenté</td></tr>
-    <tr><td>5</td><td><b>Toda la salida del script</b>, pegada tal cual</td><td>Párrafo largo</td></tr>
-    <tr><td>6</td><td>¿Qué te costó más y dónde te atoraste?</td><td>Texto corto</td></tr>
-    <tr><td>7</td><td>Tus tres ideas (o “aún no”)</td><td>Párrafo</td></tr>
-  </table>
-  <p class="small muted">Si el script dice FALTA en algo, <b>mándalo igual</b>:
-    el reporte es justo lo que necesito para prepararte el rescate.</p>
-
-  <div class="warnbox" style="margin-top:3mm;">
-    <b>Bloque de rescate · jueves 3 de diciembre, 17:00 a 18:30.</b>
-    En vivo, por videollamada. Si algo falló y no supiste resolverlo, entra con tu laptop y lo desbloqueamos
-    en menos de 20 minutos. No necesitas llegar con todo listo: necesitas llegar.
-  </div>
-
-  <div class="rule"></div>
-  <h3>Antes de cerrar el pre-work</h3>
-  <div class="grid2">
-    <div>
-      <p class="small" style="margin-bottom:1.6mm;"><span class="chk" style="vertical-align:-1mm;margin-right:2mm;"></span>El reporte del script está pegado en el formulario</p>
-      <p class="small" style="margin:0;"><span class="chk" style="vertical-align:-1mm;margin-right:2mm;"></span>Escribí mis tres ideas (o marqué “aún no”)</p>
-    </div>
-    <div>
-      <p class="small" style="margin-bottom:1.6mm;"><span class="chk" style="vertical-align:-1mm;margin-right:2mm;"></span>Sé abrir el mentor y qué escribirle</p>
-      <p class="small" style="margin:0;"><span class="chk" style="vertical-align:-1mm;margin-right:2mm;"></span>Tengo en el calendario el rescate del jueves y la sesión del viernes</p>
-    </div>
-  </div>
-
-  <div class="rule"></div>
-  <h3>Cómo se ve un reporte sano</h3>
-  <span class="cmd" style="font-size:7.4pt;margin-bottom:0;">ARRANQUE BUILDER-LAB · macOS · 2026-12-03
-[ OK ]    git            git version 2.50.1
+  <span class="cmd" style="font-size:7.4pt;margin-bottom:3mm;">  ARRANQUE BUILDER-LAB
+  Fecha: 2026-12-03 17:20
+  Sistema: Darwin 23.6.0
+  Carpeta: /Users/leonruiz/Documents/builder-lab
+------------------------------------------------------------
+[ OK ]    git            2.47.1
 [ OK ]    node           v22.11.0
-[ OK ]    gh auth        sesión iniciada como tu-usuario
-[ OK ]    mentor         Claude Code 2.x
-[ OK ]    repo           estás dentro de builder-lab
-[ OK ]    secretos       .env está bloqueado por .gitignore
-RESULTADO: TODO LISTO (10 revisiones)</span>
+[ OK ]    gh             2.63.2 · sesión: leonruiz
+[ OK ]    code           1.95.3
+[ OK ]    claude         2.0.4
+[ FALTA ] user.name      git config --global user.name "Tu Nombre"
+------------------------------------------------------------
+  RESULTADO: FALTAN 1 COSAS</span>
 
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 6</span></div>
-</div>
+  <div class="rule"></div>
 
-<!-- ============ 7 · ERRORES + BITÁCORA ============ -->
-<div class="page">
-  <div class="kicker">Si algo no sale</div>
-  <h2>Los cinco errores más comunes</h2>
-  <p class="lead">Casi todo lo que falla en este pre-work cae en uno de estos cinco casos. Antes de escribir,
-    busca el tuyo aquí: puede ser un minuto de solución.</p>
-
+  <h3>Qué responder al correo</h3>
+  <p class="small">Responde en el mismo hilo con cuatro datos:</p>
   <table>
-    <tr><th style="width:72mm;">Mensaje</th><th>Qué hacer</th></tr>
-    <tr><td><code>command not found: node</code></td><td>Instalaste Node pero no reiniciaste la terminal. Ciérrala, ábrela y prueba otra vez.</td></tr>
-    <tr><td><code>gh: To get started...</code></td><td>No has iniciado sesión en GitHub. Corre <code>gh auth login</code>.</td></tr>
-    <tr><td><code>token inválido</code> / <code>keyring</code> en <code>gh</code></td><td>Corre <code>gh auth logout</code> y luego <code>gh auth login</code> otra vez.</td></tr>
-    <tr><td><code>repository not found</code></td><td>La URL está mal escrita. Cópiala exacta de este documento.</td></tr>
-    <tr><td>Windows: “ejecución de scripts deshabilitada”</td><td><code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code> y responde S.</td></tr>
+    <tr><td style="width:7mm;"><span class="chk"></span></td><td><b>Tu nombre y tu equipo</b></td></tr>
+    <tr><td><span class="chk"></span></td><td><b>Mac o Windows</b>, y la versión del sistema</td></tr>
+    <tr><td><span class="chk"></span></td><td><b>El bloque del script</b>, copiado tal cual</td></tr>
+    <tr><td><span class="chk"></span></td><td><b>Tus tres ideas</b>, una línea cada una: para quién, qué problema y qué haría tu producto</td></tr>
   </table>
 
-  <div class="rule"></div>
-  <h3>Tu bitácora: el registro de tu avance</h3>
-  <p class="small">El mentor guarda tu avance en <code>progreso/tu-nombre.md</code>. Ahí quedan tus ideas,
-    tu hipótesis y tus dudas. El facilitador la lee antes de cada sesión para llegar sabiendo cómo vas.
-    No se califica, no se comparte fuera del equipo facilitador y no se borra: es la memoria de tu producto.</p>
-
-  <div class="grid2" style="margin-top:2mm;">
+  <div class="grid2" style="margin-top:1mm;">
     <div class="card green">
-      <h3>Qué se escribe</h3>
-      <ul class="small" style="margin:0;">
-        <li>Tu nivel con la terminal</li>
-        <li>Tus tres ideas y la elegida</li>
-        <li>Tu hipótesis y el supuesto riesgoso</li>
-        <li>Qué hiciste, qué aprendiste, qué sigue</li>
-      </ul>
-    </div>
-    <div class="card teal">
-      <h3>Para qué sirve</h3>
-      <ul class="small" style="margin:0;">
-        <li>Que el facilitador sepa a quién ayudar primero</li>
-        <li>Que no pierdas el hilo entre sesiones</li>
-        <li>Que en la sesión 4 puedas contar tu proceso, no solo tu demo</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="rule"></div>
-  <h3>Las reglas de la casa</h3>
-  <div class="grid2">
-    <div>
-      <p class="small" style="margin-bottom:1.2mm;"><b>1. Datos ficticios, siempre.</b> Ni un nombre, correo o matrícula real.</p>
-      <p class="small" style="margin-bottom:1.2mm;"><b>2. Ninguna llave en el código.</b> Van en <code>.env</code>, que está bloqueado.</p>
-      <p class="small" style="margin:0;"><b>3. Todo entra por pull request.</b> Aunque sea tuyo.</p>
-    </div>
-    <div>
-      <p class="small" style="margin-bottom:1.2mm;"><b>4. Si no lo puedes explicar, no está terminado.</b> El mentor te lo va a preguntar.</p>
-      <p class="small" style="margin-bottom:1.2mm;"><b>5. Preguntar no es molestar.</b> El mentor existe para eso.</p>
-      <p class="small" style="margin:0;"><b>6. Un problema a la vez.</b> Resuelve, verifica, sigue.</p>
-    </div>
-  </div>
-
-  <div class="rule"></div>
-  <h3>Qué pasa si no llegas al viernes con todo</h3>
-  <p class="small">No pasa nada grave, pero cambia tu experiencia. Si llegas sin el mentor instalado,
-    la sesión 1 se te va en soporte y no alcanzas a abrir tu primer pull request, que es el entregable.
-    Si llegas sin ideas, ese bloque se va en lluvia de ideas y el PRD se queda corto. Si llegas con todo
-    y una idea clara, sales del viernes con un PRD y tu primer PR mergeado: el 25% del programa hecho el primer día.</p>
-
-  <div class="okbox" style="margin-top:3mm;">
-    <b>¿Y si mi laptop es de la empresa y no me dejan instalar?</b> Avísale al facilitador hoy mismo.
-    Hay dos caminos: pedir los permisos a TD o usar una laptop personal con datos ficticios.
-    No lo dejes para el viernes: ese día ya no hay tiempo.
-  </div>
-
-  <div class="rule"></div>
-  <h3>Dónde preguntar, en orden</h3>
-  <div class="grid2">
-    <div class="card green" style="padding:3.2mm 3.8mm;">
-      <div style="font-size:7pt;letter-spacing:1.4px;text-transform:uppercase;color:#2FA85E;font-weight:700;">1 · Al mentor</div>
-      <p class="small" style="margin:1mm 0 0;">Ábrelo y escribe <code>/arranque</code>. Te lee el error y te dice qué hacer. A cualquier hora.</p>
-    </div>
-    <div class="card" style="padding:3.2mm 3.8mm;">
-      <div style="font-size:7pt;letter-spacing:1.4px;text-transform:uppercase;color:#8A6D1F;font-weight:700;">2 · Al grupo</div>
-      <p class="small" style="margin:1mm 0 0;">En el canal del programa o con un issue en el repo. Alguien del equipo ya pasó por lo mismo.</p>
-    </div>
-    <div class="card teal" style="padding:3.2mm 3.8mm;">
-      <div style="font-size:7pt;letter-spacing:1.4px;text-transform:uppercase;color:#2E7E76;font-weight:700;">3 · En vivo</div>
-      <p class="small" style="margin:1mm 0 0;">Rescate del jueves 17:00 a 18:30, con tu laptop. Lo desbloqueamos juntos.</p>
-    </div>
-  </div>
-
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 7</span></div>
-</div>
-
-<!-- ============ 8 · IDEAS ============ -->
-<div class="page">
-  <div class="kicker">Parte B · 20 minutos</div>
-  <h2>Trae tres ideas de producto</h2>
-  <p class="lead">El viernes cada quien construye <b>su</b> producto. No tiene que ser grande ni
-    “startupero”: puede ser una herramienta para tu trabajo, un experimento de growth o una idea que
-    quieras probar. Lo que sí tiene que tener es un problema real detrás. Siempre con datos ficticios.</p>
-
-  <div class="grid2">
-    <div class="card green">
-      <h3>Las tres preguntas que filtran</h3>
-      <p class="small" style="margin-bottom:1.2mm;"><b>1. ¿Quién la sufre?</b> Una persona con nombre y puesto, no “los usuarios”.</p>
-      <p class="small" style="margin-bottom:1.2mm;"><b>2. ¿Qué hace hoy sin la app?</b> Un Excel, un WhatsApp, “le pregunto a alguien”. Si hoy no pasa nada, nadie la va a usar.</p>
-      <p class="small" style="margin:0;"><b>3. ¿Qué cambia si funciona?</b> Un número: “de 3 días a 3 horas”, “de 40 correos a 1”.</p>
+      <h3>Si algo falla</h3>
+      <p class="small" style="margin:0;">Abre el mentor en la carpeta del repo, escribe
+        <code>/arranque</code> y pega el error. Te dice qué comando correr. Si sigue sin resolverse,
+        escribe al canal del equipo y lo vemos el jueves de 17:00 a 18:30.</p>
     </div>
     <div class="card">
-      <h3>De dónde salen buenas ideas</h3>
-      <p class="small" style="margin-bottom:1.2mm;"><b>Fricción repetida:</b> lo que haces cada semana y sientes que podrías hacer en la mitad del tiempo.</p>
-      <p class="small" style="margin-bottom:1.2mm;"><b>Dato que ya existe:</b> información que tienes en hojas de cálculo o correos y nadie mira junta.</p>
-      <p class="small" style="margin:0;"><b>Decisión que se atora:</b> algo que tarda semanas porque nadie tiene el contexto a la mano.</p>
+      <h3>Si no alcanzas</h3>
+      <p class="small" style="margin:0;">Manda lo que tengas, aunque sea parcial, antes del jueves a las 18:00.
+        Con eso preparo la sesión. Lo que falte lo terminamos juntos el viernes antes de empezar.</p>
     </div>
   </div>
 
-  <div class="rule"></div>
-  <h3>La ficha que quiero el viernes (tres veces)</h3>
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>7</span></div>
+</div>
+
+<!-- ============ 8 · ERRORES ============ -->
+<div class="page">
+  <div class="kicker">Cuando algo falla</div>
+  <h2>Errores frecuentes</h2>
+  <p class="lead">Los ocho errores que aparecen casi siempre. Si el tuyo no está aquí, pregúntale al mentor
+    o al canal del equipo.</p>
+
   <table>
-    <tr><td style="width:50mm;"><b>Nombre corto</b></td><td>Como se llamaría, sin “plataforma” ni “ecosistema”.</td></tr>
-    <tr><td><b>Problema en una frase</b></td><td>“<i>Quién</i> pierde <i>qué</i> porque <i>por qué</i>, cada <i>frecuencia</i>.”</td></tr>
-    <tr><td><b>Quién lo sufre</b></td><td>Puesto, nombre ficticio y en qué momento del día.</td></tr>
-    <tr><td><b>Hoy lo resuelve con</b></td><td>El Excel, el WhatsApp, la llamada. Lo que tu producto va a reemplazar.</td></tr>
-    <tr><td><b>Si funciona, cambia</b></td><td>De X a Y, medido en qué.</td></tr>
-    <tr><td><b>La versión mínima</b></td><td>Qué entra en cuatro sesiones y qué queda fuera.</td></tr>
+    <tr><th style="width:31%">Mensaje que ves</th><th style="width:33%">Por qué pasa</th><th>Qué haces</th></tr>
+    <tr><td><code>command not found</code></td><td>El programa quedó instalado pero la Terminal no lo ve</td><td>Cierra y abre la Terminal. Si sigue, reinicia la laptop.</td></tr>
+    <tr><td><code>Permission denied</code></td><td>Falta el permiso del sistema</td><td>Mac: antepon <code>sudo</code> y escribe tu contraseña. Windows: abre PowerShell como administrador.</td></tr>
+    <tr><td><code>brew: command not found</code></td><td>Homebrew quedó instalado fuera del PATH</td><td>Corre las dos líneas con <code>eval</code> que imprimió el instalador.</td></tr>
+    <tr><td><code>winget no se reconoce</code></td><td>App Installer está desactualizado</td><td>Microsoft Store → App Installer → Actualizar.</td></tr>
+    <tr><td><code>gh: not logged in</code></td><td>No completaste la autenticación</td><td>Corre <code>gh auth login</code> otra vez y termina en el navegador.</td></tr>
+    <tr><td><code>remote: Permission denied</code></td><td>Estás en otra cuenta de GitHub</td><td><code>gh auth status</code> para ver cuál, y <code>gh auth switch</code> para cambiar.</td></tr>
+    <tr><td><code>error: pathspec did not match</code></td><td>El nombre del archivo está mal escrito</td><td><code>ls</code> para ver los nombres exactos y cópialos.</td></tr>
+    <tr><td>El mentor no responde</td><td>La sesión expiró o no hay internet</td><td>Sal con <code>/exit</code>, vuelve a entrar con <code>claude</code> y autoriza si lo pide.</td></tr>
   </table>
 
-  <div class="okbox">
-    <b>¿No se te ocurre nada?</b> Ábrele el mentor y escribe <code>/idea</code>. Te va a hacer las preguntas
-    que destraban: no te va a dar la idea, te va a ayudar a encontrarla. Veinte minutos y sales con tres.
+  <h3 style="margin-top:4mm;">Tu bitácora</h3>
+  <p class="small">Durante el programa vas a anotar lo que te bloquea y cómo lo resolviste. Sirve para dos
+    cosas: no repetir el mismo error y mostrarle al equipo lo que ya sabes. Cinco líneas por sesión.</p>
+
+  <table>
+    <tr><th style="width:16%">Fecha</th><th style="width:34%">Qué intenté</th><th>Qué pasó</th></tr>
+    <tr><td style="height:8mm;">&nbsp;</td><td></td><td></td></tr>
+    <tr><td style="height:8mm;">&nbsp;</td><td></td><td></td></tr>
+    <tr><td style="height:8mm;">&nbsp;</td><td></td><td></td></tr>
+    <tr><td style="height:8mm;">&nbsp;</td><td></td><td></td></tr>
+    <tr><td style="height:8mm;">&nbsp;</td><td></td><td></td></tr>
+  </table>
+
+  <div class="okbox">El jueves de 17:00 a 18:30 hay una sesión abierta en línea para resolver bloqueos en vivo.
+    Trae la pantalla compartida y el error a la mano. El enlace llega al canal del equipo el jueves por la mañana.</div>
+
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>8</span></div>
+</div>
+
+<!-- ============ 9 · IDEAS ============ -->
+<div class="page">
+  <div class="kicker">La parte de producto</div>
+  <h2>Trae tres ideas</h2>
+  <p class="lead">El viernes vas a elegir una idea y escribir el PRD. Llega con tres opciones para comparar:
+    con una sola no hay con qué contrastar.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>De dónde salen buenas ideas</h3>
+      <ul class="small" style="margin-bottom:0;">
+        <li>Un trabajo que haces cada semana y que te toma horas.</li>
+        <li>Un correo o un archivo que alguien te pide siempre.</li>
+        <li>Un alumno, un docente o un área que pide lo mismo cada semestre.</li>
+        <li>Un proceso que hoy vive en tres Excels y un grupo de WhatsApp.</li>
+        <li>Un reporte que alguien arma a mano el último día del mes.</li>
+      </ul>
+    </div>
+    <div class="card green">
+      <h3>Cómo la vas a describir</h3>
+      <p class="small" style="margin:0;">Una línea por idea, con tres datos:</p>
+      <p class="small" style="margin:1.5mm 0 0;"><b>Para quién</b> · una persona concreta, no "los usuarios".<br>
+        <b>Qué problema</b> · qué le cuesta hoy, en tiempo o en errores.<br>
+        <b>Qué haría</b> · la acción principal de tu producto.</p>
+      <p class="small" style="margin:1.5mm 0 0;"><i>Ejemplo: para los coordinadores de carrera, que arman a mano
+        el horario cada semestre y se equivocan en choques de aula. Un tablero que arma el horario y marca
+        los choques antes de publicarlo.</i></p>
+    </div>
   </div>
+
+  <h3 style="margin-top:4mm;">Qué pasa el viernes</h3>
+  <table>
+    <tr><th style="width:20%">Hora</th><th>Qué hacemos</th></tr>
+    <tr><td><b>9:00</b></td><td>Revisamos los reportes del script y resolvemos lo que falte. 20 minutos, en grupos de dos.</td></tr>
+    <tr><td><b>9:20</b></td><td>Cada persona presenta sus tres ideas en 90 segundos. El grupo pregunta.</td></tr>
+    <tr><td><b>10:00</b></td><td>Eliges una idea y la problematizas con el mentor: para quién es, qué tan caro es el problema hoy.</td></tr>
+    <tr><td><b>10:45</b></td><td>Escribes el PRD: problema, usuario, alcance de la primera versión y qué dejas fuera.</td></tr>
+    <tr><td><b>11:40</b></td><td>Revisión en parejas y primer commit al repo con tu PRD.</td></tr>
+  </table>
+
+  <h3 style="margin-top:4mm;">Tu ficha, para llenar a mano o en el mentor</h3>
+  <table>
+    <tr><th style="width:6%">#</th><th style="width:24%">Idea</th><th style="width:24%">Para quién</th><th style="width:23%">Qué problema</th><th>Qué haría</th></tr>
+    <tr><td><b>1</b></td><td style="height:9mm;">&nbsp;</td><td></td><td></td><td></td></tr>
+    <tr><td><b>2</b></td><td style="height:9mm;">&nbsp;</td><td></td><td></td><td></td></tr>
+    <tr><td><b>3</b></td><td style="height:9mm;">&nbsp;</td><td></td><td></td><td></td></tr>
+  </table>
+
+  <div class="warnbox">La primera versión de tu producto debe caber en una pantalla y resolver una sola
+    cosa. Si tu idea necesita seis módulos para funcionar, elige otra para el programa y guarda esa
+    para después.</div>
 
   <div class="rule"></div>
-  <h3>Qué pasa el viernes con tus tres ideas</h3>
-  <div class="kpi">
-    <div><div class="n" style="font-size:12pt;">9:00</div><div class="l">Abrimos con las ideas del grupo y eliges una</div></div>
-    <div><div class="n" style="font-size:12pt;">10:00</div><div class="l">Mapa del problema y supuesto más riesgoso</div></div>
-    <div><div class="n" style="font-size:12pt;">11:00</div><div class="l">PRD de una página, en parejas</div></div>
-    <div><div class="n" style="font-size:12pt;">11:40</div><div class="l">Terminal, Git y tu primer pull request</div></div>
-  </div>
-  <p class="small muted" style="margin-top:2mm;">Entre sesiones, dos o tres horas con el mentor IA a la hora que elijas:
-    retos cortos de Git y revisión de tu PRD con preguntas hasta que tu hipótesis sea comprobable.</p>
+  <p class="small muted" style="margin-bottom:0;">Dudas antes del jueves: responde a este correo o escribe al canal
+    del equipo. Contesta una persona del equipo, no un bot.</p>
 
-  <div style="position:absolute; bottom:24mm; left:17mm; right:17mm; background:#21524C; color:#fff; border-radius:2mm; padding:5mm 6mm;">
-    <div style="font-size:7.2pt; letter-spacing:1.8px; text-transform:uppercase; color:#83C8BA; font-weight:700;">Para el viernes</div>
-    <div style="font-size:11pt; font-weight:700; margin-top:1.5mm;">Tu laptop configurada, tu reporte pegado en el formulario y tres ideas con problema real.</div>
-    <div style="font-size:8.4pt; color:#CDE7E2; margin-top:1.5mm;">Si algo no salió: entra al rescate del jueves a las 17:00. Llegar con un error es llegar bien.</div>
-  </div>
-
-  <div class="pagefoot"><span>Desarrollo de producto con IA · DIT</span><span>Pre-work · Sesión 01 · 8</span></div>
+  <div class="pagefoot"><span>Pre-work · Sesión 01</span><span>Desarrollo de producto con IA · DIT</span><span>9</span></div>
 </div>
 
 </body>
