@@ -1,0 +1,25 @@
+# Secretos: nunca entran al repositorio
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencias y builds
+node_modules/
+.next/
+dist/
+build/
+out/
+.vercel/
+coverage/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+*.swp
+
+# Configuración local del agente (cada quien la suya)
+.claude/settings.local.json

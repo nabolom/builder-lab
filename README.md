@@ -1,0 +1,111 @@
+# builder-lab
+
+**Programa: Desarrollo de producto con IA · Equipo DIT**
+Cuatro sesiones en vivo de 3 horas + 8 horas de práctica con un mentor IA en tu laptop.
+Al final, cada persona tiene un producto publicado y sabe explicar cómo funciona cada parte.
+
+> Este repositorio no es un curso que se lee. Es un taller donde se construye.
+> Cada quien construye **su** producto de punta a punta. Siempre con datos ficticios.
+
+---
+
+## ¿Qué hay aquí?
+
+| Carpeta | Para qué sirve |
+|---|---|
+| `CLAUDE.md` / `AGENTS.md` | Las reglas del mentor IA. Tu agente las lee al abrir el repo. |
+| `skills/` | Los comandos del mentor: `/arranque`, `/idea`, `/problematiza`, `/prd`, `/reto`, `/explica`, `/revisa-pr`, `/cierre-semana`, `/estado-grupo`. |
+| `programa/` | Los retos de cada sesión y el glosario. |
+| `plantillas/` | PRD de una página, mapa del problema, hipótesis, bitácora, guion de demo. |
+| `docs/` | Guías de instalación (Mac y Windows), Git en 15 minutos y el diseño del mentor IA. |
+| `scripts/` | `arranque.sh` (Mac) y `arranque.ps1` (Windows): verifican tu instalación en un minuto. |
+| `progreso/` | Tu bitácora. Es tuya, la actualizas con el mentor y la revisa el facilitador. |
+
+---
+
+## Empieza en 3 pasos
+
+**1. Clona el repo** (necesitas Git instalado; está en la guía de pre-work):
+
+```bash
+cd ~/Documents
+git clone https://github.com/nabolom/builder-lab.git
+cd builder-lab
+```
+
+En Windows, usa `cd %USERPROFILE%\Documents` antes del `clone`.
+
+**2. Crea tu bitácora** (una sola vez):
+
+```bash
+cp progreso/_plantilla/bitacora.md progreso/tu-nombre.md
+```
+
+Después edita `progreso/tu-nombre.md` y pon tu nombre, tu nivel y tu idea de producto.
+
+**3. Abre el mentor IA** en la carpeta del repo:
+
+```bash
+claude          # Claude Code
+# o
+codex           # Codex
+```
+
+Y escribe tu primer comando:
+
+```
+/arranque
+```
+
+En Codex, el mismo comando se escribe `$arranque`.
+
+---
+
+## Los comandos del mentor
+
+| Comando | Cuándo usarlo | Qué hace |
+|---|---|---|
+| `/arranque` | Primera vez y al inicio de cada sesión | Revisa que todo esté instalado y te ubica en el programa |
+| `/idea` | Sesión 1 | Te ayuda a pasar de "no sé qué hacer" a 3 ideas de producto con problema real |
+| `/problematiza` | Sesión 1 | Te pregunta una cosa a la vez hasta que tu problema sea comprobable |
+| `/prd` | Sesión 1 y 4 | Convierte tu idea en un PRD de una página e historias de usuario |
+| `/reto` | Entre sesiones | Te da un reto corto de Git, terminal o producto, de tu nivel |
+| `/explica` | Siempre que no entiendas un cambio | Recorre el código contigo, línea por línea, y te deja partes para escribir |
+| `/revisa-pr` | Antes de cada merge | Revisa secretos, permisos y datos ficticios en tu pull request |
+| `/cierre-semana` | Al terminar la práctica | Cierra tu bitácora: qué hiciste, qué aprendiste, qué sigue |
+| `/estado-grupo` | Solo el facilitador | Arma el tablero del avance del grupo y las dudas pendientes |
+
+---
+
+## Las 4 sesiones
+
+| Sesión | Fecha | Tema | Entregable |
+|---|---|---|---|
+| 01 | Vie 4 dic | Del problema al PRD | PRD de una página + repo con 3 commits y un pull request |
+| 02 | Vie 11 dic | Principios de front y back | 3 pantallas navegables + una ruta de API con datos de ejemplo |
+| 03 | Lun 14 o mar 15 dic | Supabase y Vercel | Login, datos protegidos y URL pública |
+| 04 | Enero 2027 | IA, operación y demo | Función de IA, un rollback ejecutado y tu demo |
+
+El orden no es arbitrario: cada sesión usa lo que dejó lista la anterior. Front y back van antes que datos; la base de datos se conecta a una ruta que ya funciona. La función de IA va al final, cuando el producto ya está publicado, protegido y con métricas.
+
+---
+
+## Las reglas de la casa
+
+1. **Datos ficticios, siempre.** Nada de datos reales de alumnos, clientes o colaboradores.
+2. **Ninguna llave en el código.** Las llaves van en `.env`, que está bloqueado en `.gitignore`.
+3. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
+4. **Si no lo puedes explicar, no está terminado.** El mentor te va a preguntar.
+5. **Preguntar no es molestar.** El mentor existe para eso: pregunta una y otra vez.
+
+---
+
+## ¿Te atoraste?
+
+- Escribe `/arranque` y pega el error completo. El mentor lo lee contigo.
+- Abre un issue con la plantilla **Duda** (pestaña *Issues* → *New issue*).
+- El jueves previo a cada sesión hay un bloque de rescate en vivo para desbloquear instalaciones.
+
+---
+
+Programa interno del equipo DIT. Material de capacitación. Se puede copiar, adaptar y mejorar.
