@@ -1,6 +1,6 @@
 ---
 name: revisa-pr
-description: Revisa un pull request antes del merge buscando secretos expuestos, permisos por fila mal configurados, datos que no son ficticios y cambios que nadie pidió. Úsalo antes de cada merge, en la práctica entre sesiones y en la sesión 3 para probar que un usuario no ve los datos de otro. Da un veredicto claro (pasa, corrige, bloquea) y pregunta qué problema resuelve el cambio.
+description: Revisa un pull request antes del merge buscando secretos expuestos, permisos por fila mal configurados, datos de personas dentro del código y cambios que nadie pidió. Úsalo antes de cada merge, en la práctica entre sesiones y en la sesión 3 para probar que un usuario no ve los datos de otro. Da un veredicto claro (pasa, corrige, bloquea) y pregunta qué problema resuelve el cambio.
 ---
 
 # /revisa-pr — la última puerta antes del merge
@@ -23,8 +23,8 @@ Pregunta antes de mirar código:
 
 > "¿Qué problema resuelve este cambio?"
 
-Si la respuesta es "actualizar cosas" o "lo que me pediste", no es una respuesta. Pide el problema
-y el criterio: "¿cómo sabremos que funcionó?"
+Si la respuesta es "actualizar cosas" o "lo que me pediste", pide el problema y el criterio:
+"¿cómo sabremos que funcionó?"
 
 ## Paso 2 · Recoger la evidencia real
 
@@ -60,13 +60,14 @@ gh pr diff --name-only | grep -E "^\.env$"
 Si aparece una llave: **bloquea**. Explica que el historial de Git la guarda para siempre,
 que hay que rotarla en el servicio y sacarla del código, y ofrece el paso a paso.
 
-### Puerta 2 · Datos ficticios (bloqueante)
+### Puerta 2 · Datos personales en el código (bloqueante)
 
-Busca datos que parezcan reales: correos institucionales, nombres de aprendedores, matrículas,
-teléfonos, CURP, direcciones.
+El producto puede leer datos reales de su fuente (Supabase, una hoja, una API). El repositorio no los
+guarda. Busca en el diff, en los commits y en las capturas: correos institucionales, nombres de
+aprendedores, matrículas, teléfonos, CURP, direcciones.
 
-Si hay duda, pregunta: "¿este nombre y este correo son inventados? Si son de alguien real, los cambiamos
-por ficticios antes de seguir".
+Si encuentras uno, bloquea: "este dato es de una persona real. Se queda en la base de datos, no en el
+código. Lo cambio por un registro de prueba con la misma forma". Ofrece el cambio y hazlo con permiso.
 
 ### Puerta 3 · Permisos (bloqueante desde la sesión 3)
 
@@ -111,7 +112,7 @@ Siempre en este formato:
 | Puerta | Resultado | Nota |
 |---|---|---|
 | Secretos | ✅ / ❌ | ... |
-| Datos ficticios | ✅ / ❌ | ... |
+| Datos personales fuera del código | ✅ / ❌ | ... |
 | Permisos | ✅ / ❌ / n/a | ... |
 | Alcance | ✅ / ⚠️ | ... |
 | Funciona | ✅ / ⚠️ | ... |

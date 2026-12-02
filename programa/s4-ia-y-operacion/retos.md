@@ -1,4 +1,4 @@
-# Retos · Sesión 4 · IA, operación y demo
+# Retos · Sesión 4 · IA, operación y Demo Day
 
 **Capas del ciclo:** 6 · Función de IA · 8 · Operar y medir · 7 · Desplegar
 **Entregable de la sesión:** producto en producción, un rollback ejecutado y la demo del Demo Day

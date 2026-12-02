@@ -16,7 +16,7 @@ usando un mentor IA que explica lo que hace y por qué.
 Cuatro sesiones en vivo de 3 horas + 8 horas de práctica con un mentor IA en tu laptop.
 Al final, cada persona tiene un producto publicado y sabe explicar cómo funciona cada parte.
 
-> Cada quien construye **su** producto de punta a punta, con datos ficticios.
+> Cada quien construye **su** producto de punta a punta, sobre un problema real de su proyecto, y lo presenta en el Demo Day.
 > El repo tiene las reglas, los retos, las plantillas y la bitácora de cada sesión.
 
 **Lo que el programa busca dejar instalado:**
@@ -102,7 +102,7 @@ En Codex, el mismo comando se escribe `$arranque`.
 | `/prd` | Sesión 1 y 4 | Convierte tu idea en un PRD de una página e historias de usuario |
 | `/reto` | Entre sesiones | Te da un reto corto de Git, terminal o producto, de tu nivel |
 | `/explica` | Siempre que no entiendas un cambio | Recorre el código contigo, línea por línea, y te deja partes para escribir |
-| `/revisa-pr` | Antes de cada merge | Revisa secretos, permisos y datos ficticios en tu pull request |
+| `/revisa-pr` | Antes de cada merge | Revisa secretos, permisos y datos personales en tu pull request |
 | `/cierre-semana` | Al terminar la práctica | Cierra tu bitácora: qué hiciste, qué aprendiste, qué sigue |
 | `/estado-grupo` | Solo el facilitador | Arma el tablero del avance del grupo y las dudas pendientes |
 

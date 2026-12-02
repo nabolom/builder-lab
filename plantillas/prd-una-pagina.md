@@ -14,7 +14,7 @@ y eso le cuesta <horas / errores / dinero>.
 
 ## 2. Usuario
 
-**Primer usuario:** <puesto, nombre ficticio>
+**Primer usuario:** <puesto y área>
 **Momento del día:** <cuándo abre el producto y por qué en ese momento>
 **Qué sabe hacer:** <su nivel técnico real>
 

@@ -15,7 +15,7 @@ de comprobar que la persona llegó lista. La idea es que el tiempo en vivo se us
 | `../git-en-15-minutos.md` | GitHub desde cero: terminal, Git, GitHub, videos y primer ejercicio |
 
 **Cómo se comprueba que llegaron:** responden el correo con la salida de `scripts/arranque.sh`
-(o `arranque.ps1`), su sistema, su nivel y sus tres ideas. Quien no responde, recibe un mensaje directo.
+(o `arranque.ps1`), su sistema, su nivel y sus tres problemas reales. Quien no responde, recibe un mensaje directo.
 
 **Bloque de rescate:** jueves previo a cada sesión, 17:00–18:30, en vivo. Es soporte
 uno a uno para desbloquear instalaciones.

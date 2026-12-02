@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="builder-lab. Desarrollo de producto con IA. Equipo DIT.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B4340"/>
+      <stop offset="0.55" stop-color="#21524C"/>
+      <stop offset="1" stop-color="#173B38"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#64CD84"/>
+      <stop offset="1" stop-color="#49A199"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#64CD84" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#64CD84" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- retícula tenue -->
+  <g stroke="#83C8BA" stroke-opacity="0.10" stroke-width="1">
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="160" x2="1200" y2="160"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="940" y1="0" x2="940" y2="320"/>
+    <line x1="1164" y1="0" x2="1164" y2="320"/>
+  </g>
+
+  <!-- mosaico T -->
+  <g>
+    <rect x="940" y="48" width="108" height="72" rx="8" fill="#64CD84"/>
+    <rect x="1056" y="48" width="108" height="72" rx="8" fill="#49A199"/>
+    <rect x="1056" y="132" width="108" height="72" rx="8" fill="#83C8BA"/>
+    <rect x="1056" y="216" width="108" height="72" rx="8" fill="#337665"/>
+  </g>
+
+  <!-- texto -->
+  <text x="72" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" letter-spacing="3.4" fill="#83C8BA" font-weight="bold">EQUIPO DIT</text>
+    <rect x="72" y="92" width="56" height="3" fill="#64CD84"/>
+
+  <text x="70" y="176" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" fill="#FFFFFF" font-weight="bold" letter-spacing="-1">builder-lab</text>
+
+  <text x="72" y="216" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" fill="#CDE7E2">Desarrollo de producto con IA</text>
+
+  <text x="72" y="252" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#8FBDB6">Programa interno de capacitación · sesiones en vivo de 3 horas</text>
+
+  <!-- chips de fechas -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">
+    <rect x="72" y="270" width="86" height="28" rx="14" fill="#2B625B"/>
+    <text x="115" y="289" fill="#EAF6F1" text-anchor="middle">4 dic</text>
+    <rect x="166" y="270" width="86" height="28" rx="14" fill="#2B625B"/>
+    <text x="209" y="289" fill="#EAF6F1" text-anchor="middle">11 dic</text>
+    <rect x="260" y="270" width="112" height="28" rx="14" fill="#2B625B"/>
+    <text x="316" y="289" fill="#EAF6F1" text-anchor="middle">14/15 dic</text>
+    <rect x="380" y="270" width="128" height="28" rx="14" fill="#2B625B"/>
+    <text x="444" y="289" fill="#EAF6F1" text-anchor="middle">enero 2027</text>
+  </g>
+</svg>

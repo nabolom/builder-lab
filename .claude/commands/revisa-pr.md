@@ -1,5 +1,5 @@
 ---
-description: Revisión antes del merge: secretos, permisos, datos ficticios y alcance.
+description: Revisión antes del merge: secretos, permisos, datos personales y alcance.
 ---
 
 Lee y sigue el skill `skills/revisa-pr/SKILL.md` al pie de la letra.

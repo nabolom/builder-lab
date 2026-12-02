@@ -98,7 +98,7 @@ Si todo está en verde:
    ```
 
 3. Pídele que la abra y llene nombre, nivel y sesión actual.
-4. Dile el siguiente paso concreto: "escribe `/reto` para tu primer ejercicio, o `/idea` si todavía no tienes idea de producto".
+4. Dile el siguiente paso concreto y solo el de su sesión: "escribe `/reto` para tu primer ejercicio, o `/idea` si todavía no tienes problema elegido". No adelantes lo que viene en sesiones siguientes.
 
 Si algo sigue fallando después de dos intentos:
 

@@ -140,7 +140,7 @@ instalar + verificar    →     construir en parejas   →     retos con el ment
 
 ---
 
-## 9. Sesión 4 · IA, operación y demo · enero 2027 · 9:00–12:00
+## 9. Sesión 4 · IA, operación y Demo Day · enero 2027 · 9:00–12:00
 
 **Entregable:** producto en producción, un rollback ejecutado y la demo del Demo Day.
 **Capas del ciclo:** 6 · Función de IA · 8 · Operar y medir · 7 · Desplegar.
@@ -188,11 +188,11 @@ Se evalúan en tres niveles: **cumple** (2), **cumple parcial** (1), **no cumple
 | Criterio | Cumple |
 |---|---|
 | Tablas y migración | Versionada y aplicada |
-| Datos ficticios | Variados, sin datos reales |
+| Datos de prueba | Variados y realistas, sin personas reales |
 | RLS | Dos usuarios ven filas distintas, con captura |
 | URL pública | Login funciona en incógnito |
 
-### Sesión 4 · IA + operación + demo
+### Sesión 4 · IA + operación + Demo Day
 | Criterio | Cumple |
 |---|---|
 | Función de IA o regla | Tarea acotada, con prompt de sistema o lógica explícita, y costo calculado |

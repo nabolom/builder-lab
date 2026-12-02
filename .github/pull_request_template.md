@@ -14,7 +14,7 @@
 ## Checklist antes de pedir revisión
 
 - [ ] No hay llaves ni contraseñas en el código (van en `.env`)
-- [ ] Los datos son ficticios (ni un nombre, correo o matrícula real)
+- [ ] No hay nombres, correos ni matrículas de personas en el código, los commits ni las capturas
 - [ ] El cambio hace una sola cosa
 - [ ] Sé explicar cada archivo que toqué
 - [ ] Actualicé mi bitácora en `progreso/`

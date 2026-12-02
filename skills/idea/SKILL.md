@@ -3,7 +3,7 @@ name: idea
 description: De la hoja en blanco a tres problemas reales del proyecto de la persona. Úsalo cuando la persona no sabe qué construir, cuando trae una idea vaga ("una app para...") o cuando necesita elegir entre varias. Aplica un método de ideación en cuatro movimientos con lentes concretas, puntúa con criterios explícitos y cierra con una ficha por idea lista para el PRD.
 ---
 
-# /idea — de "no sé qué hacer" a tres ideas que se sostienen
+# /idea — de "no sé qué hacer" a tres problemas que se sostienen
 
 ## Para qué sirve
 
@@ -30,7 +30,7 @@ Si contesta con una solución ("quiero un dashboard"), no la aceptes ni la recha
 
 ## Movimiento 1 · Calentar con lentes (10 minutos)
 
-Propón **tres lentes**, una a la vez. Por cada lente pide **tres ideas en bruto**, sin juzgarlas:
+Propón **tres lentes**, una a la vez. Por cada lente pide **tres problemas en bruto**, sin juzgarlos:
 "no importa si son tontas, las vamos a filtrar después".
 
 | Lente | Pregunta exacta | Por qué funciona |
@@ -61,26 +61,26 @@ Puntúa cada superviviente de 1 a 5 en cuatro criterios y suma:
 |---|---|---|
 | **Dolor** | Molesta poco, se aguanta | Duele cada semana y ya se paga con horas |
 | **Alcance** | Necesita 3 integraciones y permisos | Se puede construir con formularios, tablas y un login |
-| **Dato** | No hay datos disponibles | Ya existen datos ficticios que se pueden cargar |
+| **Dato** | No hay datos disponibles | Ya existen datos de prueba que se pueden cargar |
 | **Demostrabilidad** | Difícil de ver en una demo | En 2 minutos se entiende el antes y el después |
 
 La idea con más puntos no es automáticamente la elegida: es la recomendada. La persona decide
 y dice por qué. Si elige la de menor puntaje, está bien, siempre que nombre el criterio que la compensa.
 
 **Ojo con el alcance.** Si la idea necesita conectar con el sistema de la universidad, con un ERP
-o con datos reales, no se descarta: se reduce a su versión mínima con datos ficticios.
+o con datos reales, no se descarta: se reduce a su versión mínima con datos de prueba.
 "¿Cuál es la versión de esta idea que se puede construir en cuatro sesiones?"
 
 ## Movimiento 4 · La ficha (5 minutos por idea)
 
-Por cada una de las tres ideas, llena esta ficha. La de la idea elegida se va a convertir en el PRD.
+Por cada uno de los tres problemas, llena esta ficha. La del problema elegido se va a convertir en el PRD.
 
 ```markdown
 ### Idea: <nombre corto>
 
 **Problema en una frase:** <quién> pierde <qué> porque <por qué>, cada <frecuencia>.
 
-**Quién:** <puesto, nombre ficticio, en qué momento del día la sufre>
+**Quién:** <puesto y área, y en qué momento del día la sufre>
 
 **Hoy lo resuelve con:** <Excel / WhatsApp / preguntando / a mano>
 

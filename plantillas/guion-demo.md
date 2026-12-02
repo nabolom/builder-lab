@@ -17,7 +17,7 @@ Muestra cómo se hace hoy: la hoja de cálculo, el WhatsApp, el correo. Que se s
 1. Entra con tu usuario.
 2. Haz **la acción principal**, la de la HU-1. Una sola.
 3. Muestra el resultado: <qué aparece y por qué importa>.
-4. Muestra que los datos están protegidos: cierra sesión y entra con otro usuario ficticio;
+4. Muestra que los datos están protegidos: cierra sesión y entra con tu usuario de prueba;
    no se ven los datos del primero.
 
 ## 4. La IA o la regla (45 s)

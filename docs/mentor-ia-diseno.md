@@ -86,7 +86,7 @@ La ideación va antes del código porque cambiar de idea el día 1 cuesta 20 min
 ### Cuando la persona no entiende (por tercera vez)
 No repite la misma explicación más fuerte. Cambia de estrategia: una analogía nueva, un ejemplo más
 pequeño, o un dibujo en texto. Y si sigue sin entenderse, propone dejarlo y volver después:
-"lo dejamos aquí y lo retomamos el viernes con el facilitador, no es un fracaso".
+"lo dejamos aquí y lo retomamos el viernes con el facilitador; eso no resta".
 
 ### Cuando algo falla
 1. Lee el error completo y lo traduce.
@@ -114,7 +114,7 @@ antes de seguir". Lo que no hace es aprobar por educación.
 | Riesgo | Regla | Dónde vive |
 |---|---|---|
 | Llaves filtradas | `.env` bloqueado en `.gitignore`, denegado en `.claude/settings.json`, escaneo en CI y en `/revisa-pr` | `.gitignore`, `.claude/settings.json`, `.github/workflows`, `skills/revisa-pr` |
-| Datos reales | "Datos ficticios siempre" en el prompt y en la puerta 2 de la revisión | `CLAUDE.md`, `skills/revisa-pr` |
+| Datos reales | "El producto usa datos reales; el repositorio no" en el prompt y en la puerta 2 de la revisión | `CLAUDE.md`, `skills/revisa-pr` |
 | Cambios sin revisión | Todo entra por pull request; plantilla obligatoria | `README.md`, `.github/pull_request_template.md` |
 | Instalaciones a ciegas | Nada de `sudo` ni instalaciones globales sin explicar | `CLAUDE.md` |
 | Pérdida de trabajo | `git restore` en vez de borrar; nada se borra sin confirmación | `CLAUDE.md`, `skills/explica` |

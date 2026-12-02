@@ -23,7 +23,7 @@
 
 **Evidencia:** el archivo de migración y la tabla visible en Supabase.
 
-### R3 · Datos ficticios con sentido `[b]`
+### R3 · Datos de prueba con sentido `[b]`
 **Practicas:** poblar sin datos reales.
 1. Genera 10 filas inventadas que representen casos distintos (uno normal, uno vacío, uno extremo).
 2. Cárgalas.
