@@ -123,7 +123,7 @@ Cada sesión usa lo que dejó lista la anterior. Front y back van antes que dato
 
 ## Las reglas de la casa
 
-1. **Datos ficticios, siempre.** Nada de datos reales de alumnos, clientes o colaboradores.
+1. **Datos ficticios, siempre.** Nada de datos reales de aprendedores, clientes o colaboradores.
 2. **Ninguna llave en el código.** Las llaves van en `.env`, que está bloqueado en `.gitignore`.
 3. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
 4. **Explica lo que construyes.** El mentor te va a preguntar por qué cada parte está así.

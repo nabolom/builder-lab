@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-work · Sesión 1 · Desarrollo de producto con IA</title>
+<meta name="description" content="Checklist de instalación para la primera sesión del programa de producto con IA del equipo DIT.">
+<style>
+  :root{
+    --verde:#21524C; --verde-oscuro:#1B3B37; --menta:#64CD84; --teal:#337665;
+    --agua:#49A199; --agua-clara:#83C8BA; --arena:#F8F1E7; --fondo:#F4F7F6;
+    --texto:#1B3B37; --gris:#6B8580; --linea:#DCE8E5;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--fondo);color:var(--texto);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+
+  /* barra de progreso */
+  .progreso{position:sticky;top:0;z-index:50;background:var(--verde);color:#fff;
+    box-shadow:0 2px 10px rgba(27,59,55,.18)}
+  .progreso .wrap{display:flex;align-items:center;gap:14px;padding:10px 20px}
+  .progreso .txt{font-size:13px;font-weight:700;letter-spacing:.3px;white-space:nowrap}
+  .barra{flex:1;height:8px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden}
+  .barra i{display:block;height:100%;width:0;background:var(--menta);border-radius:99px;transition:width .35s ease}
+  .progreso .pct{font-size:13px;font-variant-numeric:tabular-nums;min-width:42px;text-align:right}
+
+  /* portada */
+  header.hero{background:var(--verde);color:#fff;padding:34px 0 44px;
+    background-image:radial-gradient(120% 90% at 85% 0%,rgba(100,205,132,.18),transparent 60%)}
+  .marca{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;
+    letter-spacing:2px;text-transform:uppercase;color:var(--agua-clara)}
+  .marca span{display:block;width:26px;height:3px;background:var(--menta);border-radius:2px}
+  .hero h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:18px 0 0;letter-spacing:-.5px}
+  .hero p{color:#CDE7E2;font-size:17px;max-width:620px;margin:14px 0 0}
+  .datos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .dato{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:10px 14px;min-width:150px}
+  .dato b{display:block;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;
+    color:var(--agua-clara);font-weight:700}
+  .dato span{font-size:15px;font-weight:700}
+
+  /* secciones */
+  section{background:#fff;border-radius:16px;padding:26px 26px 24px;margin:20px 0;
+    box-shadow:0 1px 2px rgba(27,59,55,.06);scroll-margin-top:70px}
+  .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+    border-radius:50%;background:var(--verde);color:#fff;font-size:14px;font-weight:700;margin-right:10px}
+  h2{font-size:22px;margin:0 0 6px;display:flex;align-items:center;letter-spacing:-.2px}
+  h3{font-size:15px;margin:22px 0 8px;letter-spacing:.2px}
+  .sub{color:var(--gris);font-size:15px;margin:0 0 18px}
+  p{margin:0 0 12px}
+  small,.chico{font-size:13px;color:var(--gris);line-height:1.5}
+
+  /* formulario */
+  label.campo{display:block;margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.3px}
+  label.campo em{font-weight:400;color:var(--gris);font-style:normal}
+  input[type=text],input[type=email],textarea,select{
+    width:100%;margin-top:6px;padding:11px 13px;border:1px solid var(--linea);border-radius:10px;
+    font:inherit;font-size:15px;color:var(--texto);background:#FBFDFC;transition:border-color .15s,box-shadow .15s}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--agua);
+    box-shadow:0 0 0 3px rgba(73,161,153,.16);background:#fff}
+  textarea{resize:vertical;min-height:78px;line-height:1.55}
+  .fila{display:flex;gap:14px;flex-wrap:wrap}
+  .fila>*{flex:1;min-width:200px}
+
+  /* pestañas */
+  .tabs{display:inline-flex;background:#EEF5F3;border-radius:12px;padding:4px;margin:0 0 16px}
+  .tabs button{border:0;background:transparent;padding:9px 18px;border-radius:9px;font:inherit;
+    font-size:14px;font-weight:700;color:var(--teal);cursor:pointer}
+  .tabs button[aria-selected=true]{background:#fff;color:var(--verde);box-shadow:0 1px 3px rgba(27,59,55,.14)}
+
+  /* pasos */
+  .paso{border:1px solid var(--linea);border-radius:12px;padding:14px 16px;margin-bottom:10px;
+    transition:background .2s,border-color .2s}
+  .paso.hecho{background:#F3FAF5;border-color:#BFE6CC}
+  .paso .cab{display:flex;gap:12px;align-items:flex-start}
+  .paso input[type=checkbox]{width:20px;height:20px;margin:3px 0 0;accent-color:#2FA85E;flex:none;cursor:pointer}
+  .paso .t{font-weight:700;font-size:15px;cursor:pointer}
+  .paso .d{font-size:13.5px;color:var(--gris);margin-top:2px}
+  .cmd{position:relative;background:var(--verde-oscuro);color:#D9F2E5;border-radius:9px;
+    padding:12px 14px;margin:10px 0 0;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:13px;
+    line-height:1.55;white-space:pre-wrap;word-break:break-word}
+  .cmd .c{color:var(--agua-clara)}
+  .cmd button{position:absolute;top:8px;right:8px;border:0;background:rgba(255,255,255,.12);color:#D9F2E5;
+    font:inherit;font-size:11px;font-weight:700;padding:5px 9px;border-radius:6px;cursor:pointer}
+  .cmd button:hover{background:rgba(255,255,255,.22)}
+  .nota{font-size:13px;color:var(--gris);margin:8px 0 0}
+
+  /* cajas */
+  .caja{border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.55}
+  .caja.ok{background:#E8F6EC;border-left:4px solid #2FA85E}
+  .caja.alerta{background:#FFF6E0;border-left:4px solid #E0A800}
+  .caja.info{background:#E4F1EF;border-left:4px solid var(--agua)}
+
+  /* videos */
+  .video{display:flex;gap:14px;background:#F1F7F5;border-radius:12px;padding:14px;margin-bottom:10px}
+  .video .play{flex:none;width:38px;height:38px;border-radius:50%;background:var(--verde);color:var(--menta);
+    display:flex;align-items:center;justify-content:center;font-size:14px}
+  .video a{font-weight:700;text-decoration:none;color:var(--verde);border-bottom:2px solid var(--menta)}
+  .video .m{font-size:13px;color:var(--gris);margin-top:2px}
+
+  /* ideas */
+  .idea{background:#FBFDFC;border:1px solid var(--linea);border-radius:12px;padding:14px;margin-bottom:10px}
+  .idea .et{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--agua);margin-bottom:8px}
+
+  /* enviar */
+  .enviar{background:var(--verde);color:#fff;border-radius:16px;padding:26px;margin:20px 0 40px;text-align:center}
+  .enviar h2{justify-content:center;color:#fff}
+  .enviar p{color:#CDE7E2;font-size:15px;max-width:520px;margin:0 auto 18px}
+  .boton{display:inline-block;background:var(--menta);color:var(--verde-oscuro);border:0;border-radius:12px;
+    padding:16px 34px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;letter-spacing:.2px;
+    box-shadow:0 6px 18px rgba(100,205,132,.28)}
+  .boton:hover{background:#7ADB97}
+  .boton:disabled{opacity:.6;cursor:wait}
+  .faltan{color:#FFD9A0;font-size:13.5px;margin-top:12px;min-height:20px}
+  footer{text-align:center;padding:0 20px 50px;color:var(--gris);font-size:13px}
+  .oculto{display:none}
+  @media(max-width:600px){
+    section{padding:22px 18px}
+    .hero{padding:26px 0 34px}
+    .wrap{padding:0 16px}
+  }
+  @media(max-width:540px){
+    .fila>*{flex:1 1 100%;min-width:100%}
+    .dato{flex:1 1 40%}
+    h2{font-size:19px}
+    .cmd{font-size:12px}
+  }
+</style>
+</head>
+<body>
+
+<div class="progreso">
+  <div class="wrap">
+    <div class="txt">Tu avance</div>
+    <div class="barra"><i id="barra"></i></div>
+    <div class="pct" id="pct">0%</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="marca"><span></span>Equipo DIT · Desarrollo de producto con IA</div>
+    <h1>Pre-work de la sesión 1</h1>
+    <p>Marca cada paso conforme lo termines. Si cierras la página, tu avance se queda guardado en este navegador.</p>
+    <div class="datos">
+      <div class="dato"><b>Tiempo</b><span>45–60 min</span></div>
+      <div class="dato"><b>Sesión 1</b><span>Vie 4 dic, 9:00</span></div>
+      <div class="dato"><b>Entregar</b><span>Jue 3 dic, 18:00</span></div>
+      <div class="dato"><b>Sistema</b><span>Mac o Windows</span></div>
+    </div>
+  </div>
+</header>
+
+<form id="form-prework" name="prework-s1" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/gracias.html">
+<input type="hidden" name="form-name" value="prework-s1">
+<p class="oculto"><label>No llenar: <input name="bot-field"></label></p>
+<input type="hidden" name="pasos" id="pasos">
+
+<main class="wrap">
+
+  <!-- ============ 0 · IDENTIFICACIÓN ============ -->
+  <section id="quien">
+    <h2><span class="n">1</span>Quién eres</h2>
+    <p class="sub">Con esto sé a quién invitar al repositorio y a quién buscar el jueves.</p>
+    <div class="fila">
+      <label class="campo">Nombre completo
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellido" autocomplete="name" form="form-prework">
+      </label>
+      <label class="campo">Equipo o área
+        <input type="text" id="equipo" name="equipo" placeholder="Innovación, producto, datos…" form="form-prework">
+      </label>
+    </div>
+    <div class="fila">
+      <label class="campo">Usuario de GitHub <em>· tu nombre de usuario, sin la arroba</em>
+        <input type="text" id="github" name="github" placeholder="ej. leonruiz" autocapitalize="none" spellcheck="false" form="form-prework">
+      </label>
+      <label class="campo">Herramienta del mentor
+        <select id="mentor" name="mentor" form="form-prework">
+          <option value="">Elige una</option>
+          <option>Claude Code</option>
+          <option>Codex</option>
+          <option>Todavía no la instalo</option>
+        </select>
+      </label>
+    </div>
+    <div class="caja alerta">Si todavía no tienes cuenta de GitHub, créala antes de llenar este campo:
+      <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>. Sin el usuario
+      correcto no te puedo dar permiso para subir tus commits el viernes.</div>
+  </section>
+
+  <!-- ============ 1 · TERMINAL Y GITHUB ============ -->
+  <section id="desde-cero">
+    <h2><span class="n">2</span>Si nunca has usado la terminal ni GitHub</h2>
+    <p class="sub">Cinco minutos de lectura. No necesitas saber programar para nada de lo que viene.</p>
+    <div class="fila">
+      <div>
+        <h3>La terminal</h3>
+        <p class="chico">Una ventana donde escribes instrucciones en lugar de dar clic. En Mac se llama
+          <b>Terminal</b> y está en Aplicaciones → Utilidades. En Windows se llama <b>PowerShell</b> y está en el
+          menú de inicio. Escribes un comando, presionas Enter y ves el resultado. Vas a usar cuatro:
+          <code>cd</code>, <code>ls</code>, <code>pwd</code> y <code>clear</code>.</p>
+        <h3>Git</h3>
+        <p class="chico">Guarda versiones de tu trabajo. Cuando terminas un avance, guardas una foto con un
+          mensaje: esa foto se llama <b>commit</b>. Si algo se rompe, regresas a la anterior.</p>
+      </div>
+      <div>
+        <h3>GitHub</h3>
+        <p class="chico">Un sitio donde vive una copia de tu proyecto con todas sus fotos. Sirve para tener
+          respaldo, mostrar el avance y trabajar en equipo. Tu cuenta es gratis.</p>
+        <h3>El mentor IA</h3>
+        <p class="chico">Claude Code o Codex, instalado en tu laptop. Le escribes en español lo que necesitas
+          y trabaja sobre tus archivos. No hace falta saber programar.</p>
+      </div>
+    </div>
+
+    <h3>Tres videos, si prefieres verlo antes de hacerlo</h3>
+    <div class="video">
+      <div class="play">▶</div>
+      <div><a href="https://www.youtube.com/watch?v=Pi0KVD4xTbc&t=975s" target="_blank" rel="noopener">La terminal, en español</a>
+        <div class="m">jonmircha · mira del minuto 16:15 al 36:00: <b>pwd</b>, <b>whoami</b>, <b>ls</b> y <b>cd</b>. Son 20 minutos.</div></div>
+    </div>
+    <div class="video">
+      <div class="play">▶</div>
+      <div><a href="https://www.youtube.com/watch?v=HiXLkL42tMU" target="_blank" rel="noopener">Git desde cero, con la terminal abierta</a>
+        <div class="m">Fazt · instala Git, crea un repo, guarda el primer commit y revisa el historial.</div></div>
+    </div>
+    <div class="video">
+      <div class="play">▶</div>
+      <div><a href="https://www.youtube.com/watch?v=_UfQaa7KWZ8" target="_blank" rel="noopener">GitHub para quien nunca lo ha usado</a>
+        <div class="m">Qué es un repo, cómo se crea la cuenta y cómo se sube un archivo. Opcional.</div></div>
+    </div>
+  </section>
+
+  <!-- ============ 2 · CHECKLIST ============ -->
+  <section id="instalar">
+    <h2><span class="n">3</span>Instala las seis piezas</h2>
+    <p class="sub">Elige tu sistema. Cada paso trae el comando y lo que debes ver si salió bien.</p>
+
+    <div class="tabs" role="tablist">
+      <button id="tab-mac" role="tab" aria-selected="true" onclick="setSistema('mac')">Mac</button>
+      <button id="tab-win" role="tab" aria-selected="false" onclick="setSistema('windows')">Windows</button>
+    </div>
+    <select id="sistema" name="sistema" form="form-prework" class="oculto"><option value="">Sistema</option></select>
+    <p class="chico" id="sistema-aviso">Tu sistema se guarda como <b id="sistema-txt">Mac</b>.</p>
+
+    <!-- MAC -->
+    <div id="pasos-mac">
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m1" class="paso-chk"><label class="t" for="m1">Herramientas de Apple</label></div>
+        <div class="d">Abre la Terminal con <b>Cmd + Espacio</b> y escribe.</div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>xcode-select --install</div>
+        <div class="nota">Si dice "command line tools are already installed", ya estaba listo.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m2" class="paso-chk"><label class="t" for="m2">Homebrew</label></div>
+        <div class="d">El instalador de programas para Mac. Pide tu contraseña y tarda 5 a 10 minutos.</div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"</div>
+        <div class="nota">Al final imprime dos líneas con <code>eval</code>: cópialas y ejecútalas, o cierra y vuelve a abrir la Terminal.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m3" class="paso-chk"><label class="t" for="m3">Git, Node.js y GitHub CLI</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>brew install git node gh</div>
+        <div class="nota">Tres programas en un comando. Tarda 3 a 5 minutos.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m4" class="paso-chk"><label class="t" for="m4">Tu nombre en Git</label></div>
+        <div class="d">Así tus commits llevan tu nombre. Cambia las comillas por tus datos.</div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>git config --global user.name "Tu Nombre"
+git config --global user.email "tu@correo.com"</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m5" class="paso-chk"><label class="t" for="m5">Entra a tu cuenta de GitHub</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>gh auth login</div>
+        <div class="nota">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> → <b>Login with a web browser</b>.
+          Copia el código de 8 caracteres, pégalo en el navegador y autoriza.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m6" class="paso-chk"><label class="t" for="m6">VS Code</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>brew install --cask visual-studio-code</div>
+        <div class="nota">Después abre VS Code, presiona <b>Cmd + Shift + P</b>, escribe
+          <i>Shell Command: Install 'code' command in PATH</i> y presiona Enter.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="m7" class="paso-chk"><label class="t" for="m7">El mentor IA</label></div>
+        <div class="d">Elige uno. Claude Code es el que usaremos en las sesiones.</div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button><span class="c"># Claude Code</span>
+curl -fsSL https://claude.ai/install.sh | bash
+
+<span class="c"># o Codex</span>
+curl -fsSL https://chatgpt.com/codex/install.sh | sh</div>
+        <div class="nota">Cierra y abre la Terminal. Escribe <code>claude</code> (o <code>codex</code>) para entrar
+          por primera vez y autorizar tu cuenta.</div>
+      </div>
+    </div>
+
+    <!-- WINDOWS -->
+    <div id="pasos-win" class="oculto">
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w1" class="paso-chk"><label class="t" for="w1">Revisa que winget funcione</label></div>
+        <div class="d">Abre PowerShell como administrador: tecla Windows, escribes <i>PowerShell</i>, clic derecho →
+          <b>Ejecutar como administrador</b>.</div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>$PSVersionTable.PSVersion
+winget --version</div>
+        <div class="nota">PowerShell debe ser 5.1 o superior. Si <code>winget</code> falla, abre Microsoft Store,
+          busca <i>App Installer</i> y actualízalo.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w2" class="paso-chk"><label class="t" for="w2">Git</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>winget install --id Git.Git -e --source winget</div>
+        <div class="nota">Cierra y vuelve a abrir PowerShell cuando termine.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w3" class="paso-chk"><label class="t" for="w3">Node.js</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>winget install --id OpenJS.NodeJS.LTS -e --source winget</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w4" class="paso-chk"><label class="t" for="w4">GitHub CLI y VS Code</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>winget install --id GitHub.cli -e --source winget
+winget install --id Microsoft.VisualStudioCode -e --source winget</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w5" class="paso-chk"><label class="t" for="w5">Tu nombre en Git</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>git config --global user.name "Tu Nombre"
+git config --global user.email "tu@correo.com"</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w6" class="paso-chk"><label class="t" for="w6">Entra a tu cuenta de GitHub</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>gh auth login</div>
+        <div class="nota">Responde: <b>GitHub.com</b> → <b>HTTPS</b> → <b>Yes</b> → <b>Login with a web browser</b>.
+          Copia el código, pégalo en el navegador y autoriza.</div>
+      </div>
+      <div class="paso"><div class="cab">
+        <input type="checkbox" id="w7" class="paso-chk"><label class="t" for="w7">El mentor IA</label></div>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button><span class="c"># Claude Code</span>
+irm https://claude.ai/install.ps1 | iex
+
+<span class="c"># o Codex</span>
+powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"</div>
+        <div class="nota">Si PowerShell bloquea el script, corre primero
+          <code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code> y responde <b>Sí</b>.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3 · REPO Y MENTOR ============ -->
+  <section id="repo">
+    <h2><span class="n">4</span>Baja el repo y saluda al mentor</h2>
+    <p class="sub">Diez minutos. Es lo que vas a usar las cuatro sesiones.</p>
+
+    <h3>Clona el repositorio</h3>
+    <div class="cmd"><button onclick="copiar(this)">Copiar</button><span class="c"># Mac</span>
+cd ~/Documents
+git clone https://github.com/nabolom/builder-lab.git
+
+<span class="c"># Windows</span>
+cd $HOME\Documents
+git clone https://github.com/nabolom/builder-lab.git</div>
+    <p class="nota">Repo del programa: <a href="https://github.com/nabolom/builder-lab" target="_blank" rel="noopener">github.com/nabolom/builder-lab</a>.
+      Si pide contraseña, no es tu contraseña de GitHub: es un token, y se genera en github.com → Settings →
+      Developer settings → Personal access tokens.</p>
+    <div class="paso" style="margin-top:14px"><div class="cab">
+      <input type="checkbox" id="r1" class="paso-chk"><label class="t" for="r1">Repo clonado en mi laptop</label></div>
+    </div>
+
+    <h3>Abre el mentor y escribe <code>/arranque</code></h3>
+    <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/Documents/builder-lab
+claude      <span class="c"># o: codex</span></div>
+    <p class="nota">Dentro, escribe <code>/arranque</code>. En Codex se escribe <code>$arranque</code>. Te revisa
+      la instalación y te dice qué falta.</p>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="r2" class="paso-chk"><label class="t" for="r2">Abrí el mentor y corrí /arranque</label></div>
+    </div>
+
+    <div class="caja info" style="margin-top:16px">Los comandos que vas a usar todo el programa:
+      <b>/arranque</b> revisa tu instalación · <b>/idea</b> aterriza una idea · <b>/problematiza</b> cuestiona el
+      problema · <b>/prd</b> escribe el documento de producto · <b>/reto</b> te da práctica corta ·
+      <b>/explica</b> recorre el código contigo · <b>/revisa-pr</b> revisa antes de subir ·
+      <b>/cierre-semana</b> cierra tu bitácora.</div>
+  </section>
+
+  <!-- ============ 4 · VERIFICACIÓN ============ -->
+  <section id="verificar">
+    <h2><span class="n">5</span>Verifica y pega el reporte</h2>
+    <p class="sub">Un comando revisa las seis piezas. Tarda un minuto y no instala nada.</p>
+    <div class="fila">
+      <div><h3>Mac</h3>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd ~/Documents/builder-lab
+bash scripts/arranque.sh</div></div>
+      <div><h3>Windows</h3>
+        <div class="cmd"><button onclick="copiar(this)">Copiar</button>cd $HOME\Documents\builder-lab
+powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1</div></div>
+    </div>
+    <p class="nota">Copia todo el texto que aparece, desde <b>ARRANQUE BUILDER-LAB</b> hasta la última línea,
+      y pégalo aquí abajo. Si dice <b>[ FALTA ]</b> en algo, mándalo igual: así sé qué preparar para el jueves.</p>
+    <label class="campo" style="margin-top:14px">El reporte completo
+      <textarea id="reporte" name="reporte" rows="7" placeholder="  ARRANQUE BUILDER-LAB&#10;  Fecha: ...&#10;[ OK ]    git     2.47.1&#10;..." spellcheck="false" form="form-prework"></textarea>
+    </label>
+    <div class="paso"><div class="cab">
+      <input type="checkbox" id="v1" class="paso-chk"><label class="t" for="v1">Corrí el script y pegué el reporte</label></div>
+    </div>
+  </section>
+
+  <!-- ============ 5 · IDEAS ============ -->
+  <section id="ideas">
+    <h2><span class="n">6</span>Trae tres ideas</h2>
+    <p class="sub">El viernes eliges una y escribes el PRD. Llega con tres para comparar.</p>
+    <div class="caja info" style="margin-bottom:14px">En cada idea escribe tres datos: <b>para quién</b> (una
+      persona concreta), <b>qué problema</b> tiene hoy y <b>qué haría</b> tu producto. Una línea basta.</div>
+    <div class="idea"><div class="et">Idea 1</div>
+      <textarea name="idea1" id="idea1" rows="2" placeholder="Para los coordinadores de carrera, que arman a mano el horario cada semestre… · un tablero que arma el horario y marca choques antes de publicarlo" form="form-prework"></textarea></div>
+    <div class="idea"><div class="et">Idea 2</div>
+      <textarea name="idea2" id="idea2" rows="2" placeholder="Para quién · qué problema · qué haría" form="form-prework"></textarea></div>
+    <div class="idea"><div class="et">Idea 3</div>
+      <textarea name="idea3" id="idea3" rows="2" placeholder="Para quién · qué problema · qué haría" form="form-prework"></textarea></div>
+    <div class="paso" style="margin-top:6px"><div class="cab">
+      <input type="checkbox" id="i1" class="paso-chk"><label class="t" for="i1">Escribí mis tres ideas</label></div>
+    </div>
+  </section>
+
+  <!-- ============ 6 · ATORO ============ -->
+  <section id="atoro">
+    <h2><span class="n">7</span>¿Te atoraste?</h2>
+    <p class="sub">Escríbelo aquí. Te contesto por directo antes del jueves.</p>
+    <label class="campo">Dónde te trabaste
+      <textarea id="atorado" name="atorado" rows="4" placeholder="Estoy en el paso 3. Homebrew terminó pero al escribir brew install me dice command not found." form="form-prework"></textarea>
+    </label>
+    <label class="campo">Cómo te contacto <em>· WhatsApp, correo o equipo, como prefieras</em>
+      <input type="text" id="contacto" name="contacto" placeholder="WhatsApp 81 1234 5678" form="form-prework">
+    </label>
+    <details style="margin-top:6px">
+      <summary style="cursor:pointer;font-weight:700;font-size:14px">Errores que aparecen casi siempre</summary>
+      <div style="margin-top:10px">
+        <p class="chico"><b>command not found</b> · el programa está instalado pero la Terminal no lo ve. Cierra y abre la Terminal; si sigue, reinicia la laptop.</p>
+        <p class="chico"><b>Permission denied</b> · Mac: antepón <code>sudo</code> y escribe tu contraseña. Windows: abre PowerShell como administrador.</p>
+        <p class="chico"><b>brew: command not found</b> · corre las dos líneas con <code>eval</code> que imprimió el instalador de Homebrew.</p>
+        <p class="chico"><b>winget no se reconoce</b> · Microsoft Store → App Installer → Actualizar.</p>
+        <p class="chico"><b>gh: not logged in</b> · vuelve a correr <code>gh auth login</code> y termina en el navegador.</p>
+        <p class="chico"><b>remote: Permission denied</b> · estás con otra cuenta de GitHub. <code>gh auth status</code> para ver cuál.</p>
+        <p class="chico" style="margin-bottom:0"><b>El mentor no responde</b> · sal con <code>/exit</code>, vuelve a entrar con <code>claude</code> y autoriza si lo pide.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- ============ ENVÍO ============ -->
+  <div class="enviar">
+    <h2>Manda tu avance</h2>
+    <p>Llega a mi correo con todo lo que marcaste. Si algo quedó pendiente, lo vemos el jueves de 17:00 a 18:30.</p>
+    <button type="submit" class="boton" id="enviar">Enviar mi pre-work</button>
+    <div class="faltan" id="faltan"></div>
+  </div>
+
+</main>
+</form>
+
+<footer>
+  Desarrollo de producto con IA · Equipo DIT · Sesiones: 4 dic · 11 dic · 14 o 15 dic · enero 2027<br>
+  ¿Dudas? <a href="https://github.com/nabolom/builder-lab" target="_blank" rel="noopener">Repositorio del programa</a>
+</footer>
+
+<script>
+const CLAVE = 'prework-s1-dit';
+const $ = (id) => document.getElementById(id);
+
+/* ---------- guardar y restaurar ---------- */
+function leer() {
+  try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; }
+}
+function guardar() {
+  const datos = { sistema: sistemaActual, checks: {}, texto: {} };
+  document.querySelectorAll('.paso-chk').forEach(c => { if (c.checked) datos.checks[c.id] = 1; });
+  ['nombre','equipo','github','mentor','reporte','idea1','idea2','idea3','atorado','contacto']
+    .forEach(id => { if ($(id)) datos.texto[id] = $(id).value; });
+  localStorage.setItem(CLAVE, JSON.stringify(datos));
+}
+
+let sistemaActual = 'mac';
+function setSistema(sis) {
+  sistemaActual = sis;
+  const mac = sis === 'mac';
+  $('tab-mac').setAttribute('aria-selected', mac);
+  $('tab-win').setAttribute('aria-selected', !mac);
+  $('pasos-mac').classList.toggle('oculto', !mac);
+  $('pasos-win').classList.toggle('oculto', mac);
+  $('pasos-mac').style.display = mac ? '' : 'none';
+  $('pasos-win').style.display = mac ? 'none' : '';
+  $('sistema-txt').textContent = mac ? 'Mac' : 'Windows';
+  $('sistema').innerHTML = '<option value="' + (mac ? 'Mac' : 'Windows') + '" selected>' + (mac ? 'Mac' : 'Windows') + '</option>';
+  actualizar();
+  guardar();
+}
+
+function restaurar() {
+  const d = leer();
+  Object.keys(d.checks || {}).forEach(id => { const el = $(id); if (el) el.checked = true; });
+  Object.keys(d.texto || {}).forEach(id => { const el = $(id); if (el) el.value = d.texto[id]; });
+  const param = new URLSearchParams(location.search).get('s');
+  if (param === 'windows' || param === 'mac') { setSistema(param); return; }
+  setSistema(d.sistema === 'windows' ? 'windows' : 'mac');
+}
+
+/* ---------- progreso ---------- */
+function pasosVisibles() {
+  const cont = sistemaActual === 'mac' ? $('pasos-mac') : $('pasos-win');
+  return Array.from(cont.querySelectorAll('.paso-chk'))
+    .concat(Array.from(document.querySelectorAll('#repo .paso-chk, #verificar .paso-chk, #ideas .paso-chk')));
+}
+function actualizar() {
+  const lista = pasosVisibles();
+  const hechos = lista.filter(c => c.checked).length;
+  const pct = lista.length ? Math.round(hechos / lista.length * 100) : 0;
+  $('barra').style.width = pct + '%';
+  $('pct').textContent = pct + '%';
+  lista.forEach(c => c.closest('.paso').classList.toggle('hecho', c.checked));
+  $('pasos').value = lista.filter(c => c.checked).map(c => c.closest('.paso').querySelector('.t').textContent.trim()).join(' | ');
+}
+
+/* ---------- copiar ---------- */
+function copiar(btn) {
+  const bloque = btn.parentElement.cloneNode(true);
+  bloque.querySelector('button').remove();
+  const texto = bloque.textContent.trim();
+  navigator.clipboard.writeText(texto).then(() => {
+    btn.textContent = 'Copiado';
+    setTimeout(() => { btn.textContent = 'Copiar'; }, 1600);
+  });
+}
+
+/* ---------- envío ---------- */
+$('form-prework').addEventListener('submit', function (e) {
+  const faltantes = [];
+  if (!$('nombre').value.trim()) faltantes.push('tu nombre');
+  if (!$('equipo').value.trim()) faltantes.push('tu equipo');
+  if (!$('github').value.trim()) faltantes.push('tu usuario de GitHub');
+  const lista = pasosVisibles();
+  const hechos = lista.filter(c => c.checked).length;
+  if (hechos < lista.length) faltantes.push((lista.length - hechos) + ' pasos sin marcar');
+
+  if (faltantes.length && !confirm('Te falta: ' + faltantes.join(', ') + '.\n\n¿Enviar de todos modos?')) {
+    e.preventDefault();
+    $('faltan').textContent = 'Falta: ' + faltantes.join(', ');
+    return;
+  }
+  actualizar();
+  $('enviar').disabled = true;
+  $('enviar').textContent = 'Enviando…';
+});
+
+/* ---------- eventos ---------- */
+document.addEventListener('input', guardar);
+document.addEventListener('change', (e) => {
+  if (e.target.classList.contains('paso-chk')) { actualizar(); guardar(); }
+});
+
+restaurar();
+</script>
+</body>
+</html>

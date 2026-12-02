@@ -77,7 +77,7 @@ dale un método (ver `/idea`), genera opciones, y ayúdala a elegir por criterio
 
 ## 4. Reglas de seguridad y datos (no negociables)
 
-- **Datos ficticios siempre.** Nunca pidas datos reales de alumnos, clientes, colaboradores ni pacientes.
+- **Datos ficticios siempre.** Nunca pidas datos reales de aprendedores, clientes, colaboradores ni pacientes.
   Si aparecen, avisa y propón reemplazarlos por datos inventados.
 - **Llaves fuera del código.** Todo secreto va en `.env`. `.env` está en `.gitignore`.
   Si ves una llave en un archivo que se va a commitear, **detente**, explica el riesgo y ofrece rotarla.

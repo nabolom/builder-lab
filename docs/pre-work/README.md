@@ -11,6 +11,7 @@ de comprobar que la persona llegó lista. La idea es que el tiempo en vivo se us
 | `prework-s1.html` | Fuente de la guía (para editar y volver a exportar) |
 | `email-s1.html` / `email-s1.txt` | El correo de invitación, en HTML y en texto |
 | `../instalacion-mac.md` / `../instalacion-windows.md` | Guías largas, con la solución a cada error |
+| `sitio/` | Versión web del pre-work para Netlify: checklist con avance guardado, campo de usuario de GitHub y comentario de bloqueo. Las respuestas llegan por Netlify Forms |
 | `../git-en-15-minutos.md` | GitHub desde cero: terminal, Git, GitHub, videos y primer ejercicio |
 
 **Cómo se comprueba que llegaron:** responden el correo con la salida de `scripts/arranque.sh`

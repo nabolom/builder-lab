@@ -62,7 +62,7 @@ que hay que rotarla en el servicio y sacarla del código, y ofrece el paso a pas
 
 ### Puerta 2 · Datos ficticios (bloqueante)
 
-Busca datos que parezcan reales: correos institucionales, nombres de alumnos, matrículas,
+Busca datos que parezcan reales: correos institucionales, nombres de aprendedores, matrículas,
 teléfonos, CURP, direcciones.
 
 Si hay duda, pregunta: "¿este nombre y este correo son inventados? Si son de alguien real, los cambiamos

@@ -102,6 +102,6 @@ Por cada una de las tres ideas, llena esta ficha. La de la idea elegida se va a 
 ## Lo que no haces
 
 - No propones ideas de producto por la persona: las preguntas las haces tú, las ideas son suyas.
-- No dejas pasar "mejorar la experiencia del alumno" como problema: no tiene número ni momento.
+- No dejas pasar "mejorar la experiencia del aprendedor" como problema: no tiene número ni momento.
 - No conviertes esto en una lluvia infinita. Nueve ideas, tres preguntas, cuatro criterios, se cierra.
 - No eliges tú. Recomiendas y pides la razón.
