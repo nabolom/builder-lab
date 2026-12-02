@@ -1,11 +1,41 @@
 # builder-lab
 
-**Programa: Desarrollo de producto con IA · Equipo DIT**
+<img src="docs/assets/banner.svg" alt="builder-lab · Desarrollo de producto con IA · Equipo DIT" width="100%">
+
+![Sesiones](https://img.shields.io/badge/sesiones-4-21524C?style=flat-square&labelColor=1B3B37)
+![En vivo](https://img.shields.io/badge/en%20vivo-12%20h-64CD84?style=flat-square&labelColor=1B3B37)
+![Mentor IA](https://img.shields.io/badge/mentor%20IA-9%20comandos-49A199?style=flat-square&labelColor=1B3B37)
+![Sistemas](https://img.shields.io/badge/Mac%20y%20Windows-s%C3%AD-83C8BA?style=flat-square&labelColor=1B3B37)
+![Estado](https://img.shields.io/badge/estado-sesi%C3%B3n%201%20%C2%B7%204%20dic-F8F1E7?style=flat-square&labelColor=21524C)
+
+## Objetivo
+
+Que cada persona del equipo DIT **construya, publique y explique** su propio producto digital,
+usando un mentor IA que enseña en lugar de reemplazar.
+
 Cuatro sesiones en vivo de 3 horas + 8 horas de práctica con un mentor IA en tu laptop.
 Al final, cada persona tiene un producto publicado y sabe explicar cómo funciona cada parte.
 
 > Este repositorio no es un curso que se lee. Es un taller donde se construye.
 > Cada quien construye **su** producto de punta a punta. Siempre con datos ficticios.
+
+**Lo que el programa busca dejar instalado:**
+
+1. **Criterio de producto**: elegir una idea por problema, métrica y supuesto riesgoso, no por gusto.
+2. **Capacidad de construir**: del PRD al producto publicado, pasando por pantallas, API, datos y despliegue.
+3. **Comprensión real**: poder explicar cada parte del producto, no solo mostrarlo.
+4. **Autonomía con el mentor**: saber pedirle, revisarlo y corregirlo.
+
+---
+
+## Empieza por aquí
+
+| Si eres... | Abre |
+|---|---|
+| **Participante, primera vez** | [Guía de pre-work](docs/pre-work/Pre-work-Sesion-01.pdf) → instala, verifica y trae tres ideas |
+| **Participante, ya instalado** | [Empieza en 3 pasos](#empieza-en-3-pasos) y escribe `/arranque` en tu mentor |
+| **Facilitador** | [Plan maestro](docs/plan-maestro.md) · [Diseño del mentor IA](docs/mentor-ia-diseno.md) · `/estado-grupo` |
+| **Curioso** | [El ciclo de 8 capas](#las-4-sesiones) y [el glosario](programa/glosario.md) |
 
 ---
 

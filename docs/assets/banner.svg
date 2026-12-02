@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="builder-lab · Desarrollo de producto con IA · Equipo DIT">
+  <rect width="1200" height="340" fill="#21524C"/>
+  <g fill="#64CD84">
+    <rect x="880" y="40" width="80" height="80"/>
+    <rect x="960" y="40" width="80" height="80" fill="#49A199"/>
+    <rect x="1040" y="40" width="80" height="80" fill="#337665"/>
+    <rect x="960" y="120" width="80" height="80" fill="#83C8BA"/>
+    <rect x="960" y="200" width="80" height="80" fill="#49A199"/>
+    <rect x="960" y="280" width="80" height="60" fill="#337665"/>
+  </g>
+  <text x="72" y="96" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#83C8BA" font-weight="bold">EQUIPO DIT · PROGRAMA INTERNO</text>
+  <text x="72" y="176" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="64" fill="#FFFFFF" font-weight="bold">builder-lab</text>
+  <text x="72" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#CDE7E2">Desarrollo de producto con IA</text>
+  <text x="72" y="262" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#83C8BA">Cuatro sesiones en vivo · un mentor IA en tu laptop · un producto publicado por persona</text>
+  <rect x="72" y="290" width="640" height="4" fill="#64CD84"/>
+  <text x="72" y="322" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#9FC9C3">4 dic · 11 dic · 14 o 15 dic · enero 2027</text>
+</svg>
