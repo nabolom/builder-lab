@@ -12,11 +12,12 @@ Este archivo solo agrega lo específico de Codex.
 
 ## Comandos
 
-En Codex los comandos se escriben con `$`. Son los mismos nueve y viven en `skills/<nombre>/SKILL.md`:
+En Codex los comandos se escriben con `$`. Son los mismos que en Claude Code y viven en `skills/<nombre>/SKILL.md`:
 
 | Se escribe | Lee y sigue |
 |---|---|
 | `$arranque` | `skills/arranque/SKILL.md` |
+| `$ia-o-regla` | `skills/ia-o-regla/SKILL.md` |
 | `$idea` | `skills/idea/SKILL.md` |
 | `$problematiza` | `skills/problematiza/SKILL.md` |
 | `$prd` | `skills/prd/SKILL.md` |
@@ -42,12 +43,16 @@ Si escribe un comando que no existe, dile cuál sí existe y para qué sirve.
 
 ---
 
+## Archivos que nunca lees
+
+- Nunca leas, imprimas ni copies archivos `.env`, `.env.local` ni `.env.*.local`. Si necesitas saber qué variables existen, lee `.env.example`.
+
 ## Windows
 
 Muchas personas del programa usan Windows. En Windows:
 
 - Los comandos de terminal son de **PowerShell**, no de Bash. No mezcles sintaxis.
-- Las rutas usan `\` y `%USERPROFILE%`, no `~` ni `/Users/`.
+- Las rutas usan `\` y `$HOME` o `$env:USERPROFILE` (sintaxis de PowerShell), no `~` ni `/Users/`.
 - Para el diagnóstico de instalación, usa `scripts\arranque.ps1`, no `arranque.sh`.
 - Si algo requiere WSL, dilo explícitamente y explica por qué antes de proponerlo.
 

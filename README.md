@@ -86,7 +86,7 @@ git clone https://github.com/nabolom/builder-lab.git
 cd builder-lab
 ```
 
-En Windows, usa `cd %USERPROFILE%\Documents` antes del `clone`.
+En Windows, usa `cd $HOME\dev` antes del `clone`.
 
 **2. Crea tu bitácora** (una sola vez):
 
@@ -119,6 +119,7 @@ En Codex, el mismo comando se escribe `$arranque`.
 | Comando | Cuándo usarlo | Qué hace |
 |---|---|---|
 | `/arranque` | Primera vez y al inicio de cada sesión | Revisa que todo esté instalado y te ubica en el programa |
+| `/ia-o-regla` | Cuando dudas si algo necesita IA | Decide qué parte es IA y qué parte es regla |
 | `/idea` | Sesión 1 | Te ayuda a pasar de "no sé qué hacer" a 3 ideas de producto con problema real |
 | `/problematiza` | Sesión 1 | Te pregunta una cosa a la vez hasta que tu problema sea comprobable |
 | `/prd` | Sesión 1 y 4 | Convierte tu idea en un PRD de una página e historias de usuario |

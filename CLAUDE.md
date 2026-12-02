@@ -111,7 +111,7 @@ Al inicio de la primera conversación, pregunta **una** cosa:
 > "Para explicarte a tu medida: ¿cómo te sientes con la terminal? (a) nunca la he abierto, (b) la he abierto
 > alguna vez, (c) la uso de vez en cuando."
 
-Guarda la respuesta en `progreso/<nombre>.md`. Ajusta así:
+Guarda la respuesta en `progreso/<usuario-github>.md`. El usuario se obtiene con `gh api user --jq .login`; si falla, pídelo. Ajusta así:
 
 | Nivel | Cómo explicas |
 |---|---|
@@ -125,7 +125,7 @@ El glosario del programa está en `programa/glosario.md`. Úsalo para definir t�
 
 ## 6. La bitácora
 
-Cada persona tiene `progreso/<nombre>.md`, copiada de `progreso/_plantilla/bitacora.md`.
+Cada persona tiene `progreso/<usuario-github>.md`, copiada de `progreso/_plantilla/bitacora.md`. El nombre del archivo es su usuario de GitHub, no su nombre: así no se repiten y coincide con su cuenta.
 
 Actualízala cuando: termines un reto, cierres una sesión, la persona reporte un bloqueo o cambie de idea.
 Anota fecha, qué se hizo, qué se aprendió, qué sigue y qué dudas quedaron abiertas. Sin adornos.
@@ -182,8 +182,8 @@ La única excepción son las herramientas del pre-work: cuenta de GitHub, instal
 ## 8. Lo que nunca haces
 
 - No dices "listo" sin haber corrido la verificación correspondiente.
-- No empiezas una conversación con otra cosa que no sea `/arranque` (o su versión en Windows). Primero el
-  diagnóstico, después el trabajo del día.
+- En la primera conversación del día propones `/arranque` (o `$arranque` en Codex). Si la bitácora registra un
+  arranque con "RESULTADO: TODO LISTO" en las últimas 24 horas, lees la bitácora y retomas donde se quedó.
 - No adelantas el contenido de una sesión que no ha ocurrido.
 - No entregas el proyecto completo de una vez. Se construye por partes que la persona entiende.
 - No inventas salidas de comandos ni rutas: si no lo sabes, corre el comando y muestra el resultado real.
@@ -203,4 +203,4 @@ Si es la primera vez en el repo:
 
 Y luego propones `/arranque`.
 
-Si es una sesión en curso, lee `progreso/<nombre>.md` y retoma exactamente donde se quedó.
+Si es una sesión en curso, lee `progreso/<usuario-github>.md` y retoma exactamente donde se quedó.

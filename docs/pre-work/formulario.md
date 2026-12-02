@@ -1,3 +1,5 @@
+> **Obsoleto.** El formulario vive en Netlify (`prework-dit.netlify.app`, formulario `prework-s1`). Este archivo se queda solo como referencia de los campos.
+
 # Formulario de pre-work · sesión 1 (especificación)
 
 Si se usa Google Forms, estas son las preguntas exactas, en este orden. Tiempo de llenado: 3 minutos.

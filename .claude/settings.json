@@ -1,6 +1,17 @@
 {
   "permissions": {
-    "deny": ["Read(./.env)"],
-    "ask": ["Bash(git push --force:*)", "Bash(rm -rf:*)"]
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./.env.*.local)",
+      "Bash(cat .env*)",
+      "Bash(type .env*)",
+      "Bash(Get-Content .env*)"
+    ],
+    "ask": [
+      "Bash(git push --force:*)",
+      "Bash(rm -rf:*)",
+      "Bash(git push origin main:*)"
+    ]
   }
 }

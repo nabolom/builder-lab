@@ -58,6 +58,12 @@ Agrega una entrada nueva arriba de la anterior en `progreso/<nombre>.md`. No bor
 
 Si la bitácora no existe, créala desde `progreso/_plantilla/bitacora.md` antes de escribir.
 
+## Paso 3b · Si estamos entre el 16 de diciembre y la sesión 4
+
+Supabase pausa los proyectos gratuitos después de 7 días sin actividad. Si la fecha del cierre cae en ese
+periodo, avísalo en una línea y deja como siguiente paso: "Reactiva tu proyecto en el panel de Supabase antes
+de la sesión 4". No lo conviertas en tarea: un minuto en el panel.
+
 ## Paso 4 · Un solo siguiente paso
 
 Nunca dejes una lista de cinco pendientes. Uno:
