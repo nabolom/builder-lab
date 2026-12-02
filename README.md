@@ -147,7 +147,7 @@ Cada sesión usa lo que dejó lista la anterior. Front y back van antes que dato
 
 1. **El producto usa datos reales; el repositorio no.** Nada de nombres, correos o matrículas en el código ni en las capturas. Los datos de personas se conectan desde su fuente y se desarrolla con una copia de prueba.
 2. **Ninguna llave en el código.** Las llaves van en las variables de entorno de Vercel. En el repo solo `.env.example`.
-3. **Dos repos: tu producto y el programa.** El código vive en un repo privado creado desde la plantilla; `builder-lab` guarda tu PRD y tu bitácora.
+3. **Dos repos: tu producto y el programa.** El código vive en un repo privado creado desde [builder-producto](https://github.com/nabolom/builder-producto); `builder-lab` guarda tu PRD y tu bitácora.
 4. **Todo cambio entra por pull request.** Aunque sea tuyo. Así se revisa y se aprende.
 5. **IA solo donde hace falta.** Si una regla resuelve la tarea, va regla. El mentor te ayuda a decidir.
 6. **Explica lo que construyes.** El mentor te va a preguntar por qué cada parte está así.

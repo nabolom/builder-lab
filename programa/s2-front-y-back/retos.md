@@ -5,6 +5,25 @@
 
 ---
 
+### R0 · Crea el repo de tu producto `[a]`
+**Practicas:** arrancar tu producto desde la plantilla del programa.
+1. Abre https://github.com/nabolom/builder-producto y usa **Use this template → Create a new repository**.
+2. Ponle el nombre de tu producto y márcalo como privado.
+3. Clónalo dentro de `~/dev` e instala: `npm install` y `npm run dev`.
+4. Abre http://localhost:3000 y luego http://localhost:3000/api/saludo.
+
+**Evidencia:** captura de las dos direcciones abiertas y el enlace de tu repo en la bitácora.
+**Aprendes:** un repo nuevo nace de una plantilla y corre en tu máquina en dos comandos.
+
+### R0b · Las tres pantallas de tu producto `[a]`
+**Practicas:** bajar tu problema a pantallas antes de escribir código.
+1. Pide al mentor: "Vamos a definir las tres pantallas de mi producto".
+2. Escribe en `docs/pantallas.md` de tu repo qué ve la persona en cada una y qué hace.
+3. La primera pantalla debe funcionar en un teléfono sin hacer zoom.
+
+**Evidencia:** `docs/pantallas.md` en un pull request de tu repo.
+**Aprendes:** una pantalla se define por lo que la persona hace en ella.
+
 ### R1 · El recorrido de un clic `[a]`
 **Practicas:** saber qué pasa entre el clic y la respuesta.
 1. Abre las DevTools (F12 o Cmd+Option+I) en la pestaña **Network**.

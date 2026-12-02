@@ -5,6 +5,17 @@
 
 ---
 
+### R0 · Lee tu base de datos con el MCP de Supabase `[a]`
+**Practicas:** conectar el mentor a Supabase para consultar sin copiar y pegar.
+1. En Claude Code o Codex, agrega el servidor MCP de Supabase con la URL de tu proyecto y la llave pública (`anon`).
+2. Pide: "Muéstrame las tablas de mi proyecto y qué guarda cada una".
+3. Escribe en tu bitácora qué tablas viste y qué te sorprendió.
+
+**Evidencia:** la lista de tablas que devolvió el mentor.
+**Aprendes:** el mentor lee tu base con los mismos permisos que la página pública.
+
+No uses aquí la llave de servicio: da acceso total a la base y no hace falta para consultar.
+
 ### R1 · Diseñar las tablas en papel `[a]`
 **Practicas:** pensar en datos antes de crearlos.
 1. Dibuja las tablas de tu producto: nombre, columnas, tipos.
@@ -15,6 +26,9 @@
 **Evidencia:** la foto del dibujo y la lista de tablas.
 
 ### R2 · Tu primera migración `[b]`
+
+No uses `supabase start`: levanta contenedores y no hace falta aquí. El flujo es `supabase link`,
+`supabase migration new` y `supabase db push`.
 **Practicas:** cambiar la base de datos de forma versionada.
 1. Crea la migración con el CLI de Supabase (el mentor te da el comando exacto).
 2. Revisa el SQL generado: ¿qué crea?
