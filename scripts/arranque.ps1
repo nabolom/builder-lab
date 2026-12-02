@@ -1,4 +1,4 @@
-# ============================================================
+﻿# ============================================================
 #  builder-lab · arranque (Windows / PowerShell)
 #  Revisa tu instalación. No instala nada, no cambia nada.
 #  Uso:  powershell -ExecutionPolicy Bypass -File scripts\arranque.ps1

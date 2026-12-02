@@ -49,12 +49,13 @@
 **Practicas:** guardar una foto de tu trabajo.
 1. Crea un archivo `notas/problemas.md` con los tres problemas reales que trajiste del pre-work.
 2. `git status` — mira que aparece como "untracked" (sin seguimiento).
-3. `git add notas/ideas.md`
+3. `git add notas/problemas.md`
 4. `git status` otra vez — ahora está "staged" (preparado).
 5. `git commit -m "docs: mis tres problemas reales"`
 6. `git log --oneline -1`
 
 **Evidencia:** `git log --oneline -1` y el `git status` final ("working tree clean").
+**Ojo:** estos commits se quedan en tu laptop. No hagas `git push` a `main`; en R8 publicas en una rama.
 **Aprendes:** `add` elige qué guardar, `commit` lo guarda con un mensaje.
 
 ### R5 · Un cambio, un commit `[b]`

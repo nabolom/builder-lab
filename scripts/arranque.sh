@@ -124,7 +124,7 @@ if [ "$faltan" -eq 0 ]; then
 else
   printf '  RESULTADO: FALTAN %d COSAS\n' "$faltan"
   printf '  PENDIENTES:%s\n' "$pendientes"
-  printf '\n  Copia TODO este texto y pégalo en tu respuesta al correo del pre-work.\n'
+  printf '\n  Copia TODO este texto y pégalo en el formulario del pre-work.\n'
   printf '  Si no sabes cómo resolverlo, el mentor te guía: escribe /arranque.\n'
   linea
   exit 1
