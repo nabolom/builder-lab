@@ -5,11 +5,10 @@
 
 ---
 
-### R0 · Crea el repo de tu producto `[a]`
-**Practicas:** arrancar tu producto desde la plantilla del programa.
-1. Abre https://github.com/nabolom/builder-producto y usa **Use this template → Create a new repository**.
-2. Ponle el nombre de tu producto y márcalo como privado.
-3. Clónalo dentro de `~/dev` e instala: `npm install` y `npm run dev`.
+### R0 · Corre tu producto en tu máquina `[a]`
+**Practicas:** abrir el repo que creaste en la sesión 1 y verlo funcionando.
+1. Si todavía no tienes el repo, créalo desde https://github.com/nabolom/builder-producto con **Use this template** y márcalo como privado.
+2. Clónalo dentro de `~/dev`, entra a la carpeta e instala: `npm install` y `npm run dev`.
 4. Abre http://localhost:3000 y luego http://localhost:3000/api/saludo.
 
 **Evidencia:** captura de las dos direcciones abiertas y el enlace de tu repo en la bitácora.
