@@ -9,7 +9,7 @@
 <Quién> pierde <qué> porque <por qué>, cada <frecuencia>. Hoy lo resuelve con <alternativa>,
 y eso le cuesta <horas / errores / dinero>.
 
-**Dueño del problema:** <nombre y puesto de la persona real que lo sufre>
+**Dueño del problema:** <puesto y área de quien lo sufre, sin nombres de personas>
 **Evidencia:** <qué dato, captura o cifra demuestra que el problema existe y cuánto cuesta>
 
 ## 2. Usuario
