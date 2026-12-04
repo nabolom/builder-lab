@@ -39,7 +39,7 @@
 
 **La función de IA (propuesta de Irma, a validar en /ia-o-regla):** un asistente que recoge el compromiso de cada campus en conversación, interpreta respuestas ambiguas ("unos 8, depende de si abre la carrera") y las normaliza marcando qué tan seguras son, le muestra a cada campus la demanda de los demás y le da a central una vista viva de qué combinaciones ya alcanzan el cupo mínimo y a qué campus hay que ir a buscar.
 
-**El supuesto más riesgoso:** puede haber cambios hasta pocos días antes del arranque de clases. La herramienta no promete que todo salga bien: sirve para identificar los grupos y confirmarlos lo más posible. Supuesto a probar: que hacer visible la certeza de cada campus permite confirmar antes, aunque los cambios no desaparezcan.
+**El supuesto más riesgoso:** puede haber cambios hasta pocos días antes del arranque de clases. La herramienta no promete que todo salga bien: sirve para identificar los grupos y confirmarlos lo más posible. Supuesto a probar: que hacer visible la certeza de cada campus permite confirmar antes, aunque los cambios no desaparezcan. En palabras de Irma: sirve porque sabríamos qué nivel de seguimiento darle a cada campus para asegurar que la oferta se abra como debe.
 
 **Datos:** el Excel real y los correos no entran al repo. El producto se construye con datos de prueba con las mismas columnas.
 
@@ -94,6 +94,16 @@
 ---
 
 ## Entradas
+
+### 2026-12-04 · Sesión 1 · /idea y primer PR
+
+**Hice:** /arranque (12 de 12 en verde). /idea: tres ideas con ficha y puntuación; elegí Programación académica (19/20). Subí mi rama y abrí mi primer PR (#5). /revisa-pr: PASA.
+**Aprendí:** separar el problema de la solución; poner meta "de X a Y" a cada idea; que mi herramienta no elimina la incertidumbre, la hace visible. Diferencia entre push (subir a mi rama) y PR (pedir revisión antes de juntar con main).
+**Me costó:** se me cruzaron las metas de las ideas 2 y 3; las separamos.
+**Duda para el facilitador:** —
+**Commits:** rama bitacora/irmagzz, PR #5. Bloqueo de permisos de ayer resuelto (ya tengo escritura).
+**Siguiente paso:** /problematiza sobre Programación académica.
+**Retos completados:** —
 
 ### 2026-12-03 · Pre-work · Arranque
 
