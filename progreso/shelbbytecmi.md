@@ -85,7 +85,7 @@
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
-- `prds/shelbbytecmi.md` · v1.0 · 2026-12-03 · sin commit todavía (pendiente: rama, commit y PR).
+- `prds/shelbbytecmi.md` · v1.0 · 2026-12-03 · PR #2: https://github.com/nabolom/builder-lab/pull/2 (abierto, pendiente de revisión).
 - Alcance: lista + vista consolidada · registrar decisión (se suma al historial) · detalle con historial.
 - Fuera: actividades estilo Planner, avisos automáticos, exportar a PDF, permisos de edición por líder.
 - Métrica principal: preguntas sobre cosas ya decididas por junta → 0 en 4 semanas de uso.
@@ -107,6 +107,14 @@
 **Retos completados:** ...
 
 -->
+
+### 2026-12-03 · Subir el PRD
+
+**Hice:** el facilitador me dio acceso de escritura; commit de la bitácora (`2c3224e`), push de la rama y PR #2.
+**Aprendí:** el 403 era de permisos, no de mi comando; con acceso, el mismo `git push` funcionó. `-u` conecta la rama local con la de GitHub.
+**Duda para el facilitador:** ninguna (bloqueo del push resuelto).
+**Commits:** `718ce6a`, `2c3224e` · PR: https://github.com/nabolom/builder-lab/pull/2
+**Siguiente paso:** `/revisa-pr` sobre el PR #2 y pedir revisión.
 
 ### 2026-12-03 · Cierre de práctica (antes de la sesión 1)
 
