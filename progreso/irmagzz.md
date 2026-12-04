@@ -36,8 +36,8 @@
 **Hice:** /arranque. Script de verificación con 12 de 12 revisiones en verde. Creé la bitácora.
 **Aprendí:** —
 **Me costó:** —
-**Duda para el facilitador:** —
-**Commits:** pendiente (bitácora nueva)
+**Duda para el facilitador:** necesito acceso de escritura a nabolom/builder-lab (push dio 403) para abrir mi primer PR.
+**Commits:** bitácora en rama bitacora/irmagzz, sin subir (bloqueo: 403).
 **Siguiente paso:** llenar la ficha y correr /idea para elegir un problema real antes de la sesión 1 (vie 4 dic).
 **Retos completados:** —
 
