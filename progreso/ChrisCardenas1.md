@@ -157,6 +157,16 @@ Puntaje (/idea, 2026-12-04), de 1 a 5: Dolor · Alcance · Dato · Demostrabilid
 
 -->
 
+### 2026-12-04 · Sesión 1 · /revisa-pr
+
+**Hice:** revisé el PR #6 con las seis puertas. Veredicto: PASA (sin secretos ni datos personales; permisos no aplica).
+**Aprendí:** antes de cada merge se revisa qué resuelve el cambio y que no lleve llaves ni datos de personas. "Fuera de alcance" es la puerta que frena el "¿y si además...?".
+**Me costó:** —
+**Duda para el facilitador:** —
+**Commits:** —
+**Siguiente paso:** que alguien del equipo revise el PR #6; después, merge.
+**Retos completados:** —
+
 ### 2026-12-04 · Sesión 1 · /prd
 
 **Hice:** PRD de una página en `prds/ChrisCardenas1.md`, con 3 funciones, 3 cosas fuera de alcance, métrica, riesgos y 3 historias de usuario ordenadas por riesgo (docente primero).
