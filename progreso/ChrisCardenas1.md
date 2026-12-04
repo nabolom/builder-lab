@@ -137,7 +137,7 @@ Puntaje (/idea, 2026-12-04), de 1 a 5: Dolor · Alcance · Dato · Demostrabilid
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
-`prds/ChrisCardenas1.md` · versión 1.0 · 2026-12-04. Alcance: pedir la palabra (con texto opcional), ver la fila en orden, dar la palabra. Decisión: regla. Métrica: clase muestra en el piloto 5 (febrero 2027). PR: pendiente.
+`prds/ChrisCardenas1.md` · versión 1.0 · 2026-12-04. Alcance: pedir la palabra (con texto opcional), ver la fila en orden, dar la palabra. Decisión: regla. Métrica: clase muestra en el piloto 5 (febrero 2027). PR: https://github.com/nabolom/builder-lab/pull/6
 
 ---
 
@@ -163,7 +163,7 @@ Puntaje (/idea, 2026-12-04), de 1 a 5: Dolor · Alcance · Dato · Demostrabilid
 **Aprendí:** lo que queda fuera protege el producto; quise agregar interacción entre campus y preguntas escritas, y metí solo lo escrito dentro de "pedir la palabra". La tarea es una regla, no IA.
 **Me costó:** —
 **Duda para el facilitador:** —
-**Commits:** pendiente
+**Commits:** 96056f7 · PR #6
 **Siguiente paso:** rama, commit y primer pull request del PRD.
 **Retos completados:** —
 
