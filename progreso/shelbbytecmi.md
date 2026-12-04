@@ -85,7 +85,7 @@
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
-- `prds/shelbbytecmi.md` · v1.0 · 2026-12-03 · PR #2: https://github.com/nabolom/builder-lab/pull/2 (abierto, pendiente de revisión).
+- `prds/shelbbytecmi.md` · v1.0 · 2026-12-03 · PR #2: https://github.com/nabolom/builder-lab/pull/2 (fusionado a `main` el 2026-12-04).
 - Alcance: lista + vista consolidada · registrar decisión (se suma al historial) · detalle con historial.
 - Fuera: actividades estilo Planner, avisos automáticos, exportar a PDF, permisos de edición por líder.
 - Métrica principal: preguntas sobre cosas ya decididas por junta → 0 en 4 semanas de uso.
@@ -107,6 +107,18 @@
 **Retos completados:** ...
 
 -->
+
+### 2026-12-04 · Arranque (sesión 1)
+
+**Hice:** /arranque. RESULTADO: TODO LISTO. Mismas versiones que ayer (git 2.55.0 · node v26.14.0 · npm 11.21.3 · gh 2.106.0 con sesión · VS Code 1.149.0 · Claude Code 2.1.336 · firma de Git · remote builder-lab). El script `arranque.ps1` no corrió porque los permisos bloquearon `-ExecutionPolicy Bypass`; hice las revisiones una por una.
+**Siguiente paso:** subir la rama `bitacora/shelbbytecmi-1204` y abrir el PR de la bitácora.
+
+### 2026-12-04 · PR #2 fusionado
+
+**Hice:** el PR #2 (PRD) se fusionó a `main`. Actualicé mi copia local con `git checkout main` y `git pull` (fast-forward, 4 archivos). Rama nueva `bitacora/shelbbytecmi-1204` para esta entrada.
+**Aprendí:** "fast-forward" significa que Git solo adelanta mi copia, sin mezclar ni conflictos. Hasta la bitácora entra a `main` por pull request.
+**Pendiente:** línea base desde el lunes 7 de diciembre (contar en cada junta las preguntas sobre cosas ya decididas). Pregunta abierta: ¿los avisos los manda el producto o siguen a mano?
+**Siguiente paso:** subir esta rama y abrir un PR pequeño de la bitácora.
 
 ### 2026-12-03 · /revisa-pr del PR #2
 
