@@ -15,6 +15,40 @@
 
 ---
 
+## Problemas
+
+<!-- Lo llenas en la sesión 1, ejercicio 1. Tres problemas del pre-work y los cinco criterios.
+     Escribe sí o no en cada celda y marca con una X el que eliges. -->
+
+| Criterio | Problema 1 | Problema 2 | Problema 3 |
+|---|---|---|---|
+| Tiene dueño (puesto o área) | | | |
+| Ocurre seguido | | | |
+| Cuesta (horas, errores o dinero) | | | |
+| Se puede medir | | | |
+| Cabe en el programa | | | |
+
+**Elijo:** <problema>
+
+**Por qué, en una línea:** <razón>
+
+## Mapa del problema
+
+<!-- Lo llenas en la sesión 1, ejercicio 2. Las columnas son las de plantillas/mapa-del-problema.md.
+     Si un paso del "hoy" no existe, no se inventa. -->
+
+| # | Paso | Quién lo hace | Con qué herramienta | Cuánto tarda | Dónde se pierde información | Dónde se repite el trabajo |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+
+**Cuánto cuesta:** <minutos por caso> × <casos por semana> = <horas por semana>
+
+**Supuesto más riesgoso:** <supuesto>
+
+**Criterio de muerte:** <qué tendría que pasar para descartarlo>
+
 ## Ideas
 
 <!-- Lo llena /idea. Tres fichas, una marcada como ELEGIDA. -->

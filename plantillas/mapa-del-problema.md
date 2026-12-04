@@ -1,19 +1,22 @@
 # Mapa del problema · <nombre del producto>
 
-> Se llena a mano en la sesión 1, en 15 minutos, antes del PRD.
+> Se llena a mano en la sesión 1, en 25 minutos, antes del PRD.
 > La regla: si un paso del "hoy" no existe, no se inventa.
+> En el programa se copia dentro de `progreso/TU-USUARIO.md`, sección "Mapa del problema".
 
 ## El recorrido de hoy
 
 Escribe los pasos reales, tal como ocurren, con herramientas y personas.
 
-| # | Paso | Quién lo hace | Con qué herramienta | Cuánto tarda | Dónde se pierde información |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| # | Paso | Quién lo hace | Con qué herramienta | Cuánto tarda | Dónde se pierde información | Dónde se repite el trabajo |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+
+**Cuánto cuesta:** <minutos por caso> × <casos por semana> = <horas por semana>
 
 ## Los tres puntos de dolor
 
@@ -36,3 +39,9 @@ Marca en qué paso del recorrido interviene y qué reemplaza:
 **<supuesto>**
 
 **Cómo lo probaríamos sin construir nada:** <5 entrevistas / una hoja de cálculo compartida / un prototipo de 1 pantalla>
+
+## El criterio de muerte
+
+> Qué tendría que pasar para que decidas que este problema no vale la pena.
+
+**<criterio>**
