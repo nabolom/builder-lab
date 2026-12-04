@@ -97,7 +97,28 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-<!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
+**Estado:** en progreso (2026-12-04). Aún no existe el archivo `prds/angelabeltranc.md`; se crea al terminar las secciones. Nos quedamos en la **sección 5 · Fuera de alcance**.
+
+**Producto:** Pedidos Flex+
+
+**Ya decidido:**
+
+- **1. Problema:** el de la hipótesis (arriba).
+- **2. Usuario:** primer usuario, yo (Diseñadora Estratégica, coordinación de Producción de Contenidos). Momento: el lunes en la mañana, para ver qué está pendiente. Escuelas y Fábrica también lo usan; las historias se ordenan por riesgo, así que la de Escuelas probablemente va primero.
+- **3. Propuesta:** Pedidos Flex+ permite solicitar los insumos de un piloto y mostrar su progreso en un solo lugar, para que Escuelas vea cada solicitud en menos de 1 día hábil y Fábrica sepa en qué va y dónde entrar, sin la molestia de contactar personas por diversos medios.
+- **4. Alcance:**
+  1. Solicitar los insumos de un nuevo certificado.
+  2. Ver el progreso de cada solicitud: estatus, responsable, si ya la vieron y días que quedan.
+  3. Marcar si un certificado requiere actualización y no solo adaptación (lo marca Fábrica al revisar arquitectura y contenido original, con una nota). El producto no decide.
+- **6. Métrica:** de la hipótesis. De 3 Escuelas, al menos 2 ven la solicitud en menos de 1 día hábil; piloto completo de 15 a 10 días hábiles y de 4 persecuciones a 0.
+- **7. Supuesto riesgoso:** de la hipótesis (que Escuelas y las demás áreas lo usen).
+
+**Falta:**
+
+- **5. Fuera de alcance** (mínimo 3). Candidatas que salieron: Vo.Bo. y aviso a Evaluación (pasos 8 y 10); saber cuál es la versión buena de la arquitectura; conectarse a correo, Teams, WhatsApp, SharePoint o Canvas; decidir automáticamente si se requiere actualización; pilotos de programas completos.
+- **8. IA, regla o híbrido** (con /ia-o-regla).
+- **9. Riesgos** (técnico, de datos y de adopción).
+- Historias de usuario (3 a 5) y el primer encargo al agente en modo plan.
 
 ---
 
@@ -117,13 +138,23 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 -->
 
+### 2026-12-04 · Sesión 1 · PRD (en pausa)
+
+**Hice:** /prd hasta la sección 4. Nombre del producto: Pedidos Flex+. Primer commit local (01ef1ad) en la rama prd/angelabeltranc, sin push.
+**Aprendí:** un commit es un corte de mi trabajo que queda guardado para retomarlo; guardar (commit) no es publicar (push); trabajar en una rama para no tocar main.
+**Me costó:** recortar la propuesta a pocos verbos.
+**Duda para el facilitador:** ¿es correcto subir bitácora y PRD a builder-lab, que es público?
+**Commits:** 01ef1ad (local).
+**Siguiente paso:** retomar /prd en la sección 5 · Fuera de alcance (mínimo 3 cosas).
+**Retos completados:** —
+
 ### 2026-12-04 · Sesión 1 · Problematiza
 
 **Hice:** /problematiza. 13 preguntas en 4 tramos; la idea sobrevive. Hipótesis escrita con criterio de éxito y criterio de muerte.
 **Aprendí:** la diferencia entre tiempo de calendario y horas de trabajo; que un producto tiene que ganarle a su plan B (Excel + juntas); que un supuesto se prueba con algo que se puede ver y contar, no con opiniones.
 **Me costó:** entender cómo convertir "que la usen" en algo observable (lo resolvimos con la analogía de la cafetería).
-**Duda para el facilitador:** —
-**Commits:** —
+**Duda para el facilitador:** el repo builder-lab es público. ¿Es correcto subir la bitácora y el PRD (con detalles internos del proceso y el correo de trabajo en la firma de los commits)? Por eso hice el commit sin push.
+**Commits:** 01ef1ad (rama prd/angelabeltranc, solo local, sin push).
 **Siguiente paso:** /prd.
 **Retos completados:** —
 
