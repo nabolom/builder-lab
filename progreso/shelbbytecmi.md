@@ -108,6 +108,12 @@
 
 -->
 
+### 2026-12-03 · /revisa-pr del PR #2
+
+**Hice:** /revisa-pr del PR #2. Veredicto: PASA (secretos ✅, datos personales ✅, permisos n/a, alcance ✅, funciona ✅, se entiende ✅).
+**Aprendí:** "si existe el PDF, vuelve a ser la fuente de verdad". Decidí dejar mi nombre visible en el repositorio público.
+**Siguiente paso:** pedir revisión del PR #2 al facilitador o a mi pareja; tras el merge, `git checkout main && git pull`.
+
 ### 2026-12-03 · Subir el PRD
 
 **Hice:** el facilitador me dio acceso de escritura; commit de la bitácora (`2c3224e`), push de la rama y PR #2.
