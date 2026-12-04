@@ -108,6 +108,23 @@
 
 -->
 
+### 2026-12-03 · Cierre de práctica (antes de la sesión 1)
+
+**Hice:** terminar el PRD de mi producto (`/idea` → `/problematiza` → `/prd`), y mi primer commit en una rama.
+**Aprendí:** mi "tablero" era una solución; el problema real son las juntas que se van en re-explicar lo ya decidido. Rama, add, commit y que un `warning:` no es un error.
+**Me costó:** el push a GitHub, sigue trabado por los permisos.
+**Duda para el facilitador:** `git push` da 403: mi usuario `shelbbytecmi` tiene permiso de solo lectura en `nabolom/builder-lab`. Ya pedí acceso de escritura.
+**Commits:** `718ce6a` (rama `prd/shelbbytecmi`, sin subir). La bitácora tiene cambios sin commit.
+**Siguiente paso:** con el acceso aceptado, commit de la bitácora, subir el PRD y abrir el pull request (20 min).
+**Retos completados:** ninguno del banco todavía (add, commit y rama practicados con el PRD).
+
+### 2026-12-03 · /prd
+
+**Hice:** /prd. PRD v1.0 en `prds/shelbbytecmi.md` (3 funciones, 4 fuera de alcance, 5 historias). Agregué a los líderes de los líderes como usuarios de consulta. Primer commit `718ce6a` en la rama `prd/shelbbytecmi`.
+**Aprendí:** rama, add, commit; un `warning:` no es un error. "Actividades" estilo Planner era repetir lo que fracasó; lo que quiero es un historial de lo hecho.
+**Bloqueo:** `git push` denegado (403): mi usuario tiene permiso de solo lectura en `nabolom/builder-lab`. Pedí al facilitador acceso de escritura.
+**Siguiente paso:** cuando tenga acceso, `git push -u origin prd/shelbbytecmi` y `gh pr create`.
+
 ### 2026-12-03 · /problematiza
 
 **Hice:** /problematiza con el caso real de hoy. Hipótesis escrita, supuesto riesgoso y criterio de muerte. Veredicto: sobrevive con ajuste.
