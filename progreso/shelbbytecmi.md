@@ -108,6 +108,11 @@
 
 -->
 
+### 2026-12-04 · Arranque (sesión 1)
+
+**Hice:** /arranque. RESULTADO: TODO LISTO. Mismas versiones que ayer (git 2.55.0 · node v26.14.0 · npm 11.21.3 · gh 2.106.0 con sesión · VS Code 1.149.0 · Claude Code 2.1.336 · firma de Git · remote builder-lab). El script `arranque.ps1` no corrió porque los permisos bloquearon `-ExecutionPolicy Bypass`; hice las revisiones una por una.
+**Siguiente paso:** subir la rama `bitacora/shelbbytecmi-1204` y abrir el PR de la bitácora.
+
 ### 2026-12-04 · PR #2 fusionado
 
 **Hice:** el PR #2 (PRD) se fusionó a `main`. Actualicé mi copia local con `git checkout main` y `git pull` (fast-forward, 4 archivos). Rama nueva `bitacora/shelbbytecmi-1204` para esta entrada.
