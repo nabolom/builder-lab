@@ -11,13 +11,77 @@
 - **Sistema:** macOS
 - **Nivel con la terminal:** (c) la uso de vez en cuando
 - **Sesión actual:** 1
-- **Mi producto (nombre provisional):**
+- **Mi producto (nombre provisional):** Programación académica
 
 ---
 
 ## Ideas
 
 <!-- Lo llena /idea. Tres fichas, una marcada como ELEGIDA. -->
+
+### Idea 1: Programación académica · **ELEGIDA**
+
+**Por qué la elijo:** es la que resuelve el dolor más grande. (Puntuación 19/20: dolor 5, alcance 4, dato 5, demostrabilidad 5.)
+
+**Problema en una frase:** central (vicerrectoría académica) y los 31 campus pierden ~6 semanas y ~864 h porque la demanda de cada campus para los grupos-certificado llega por juntas, correos y llamadas, en formatos distintos y con distinta certeza, y nadie la ve consolidada hasta que central la arma a mano. Pasa cada ciclo académico.
+
+**Quién:** el equipo de central que arma la oferta (persigue el dato campus por campus) y el responsable de oferta en cada campus (responde con estimaciones inciertas, sin ver qué pusieron los demás).
+
+**Hoy lo resuelve con:** juntas, correos, chats y reuniones de Teams 1:1, y un Excel de propuesta de oferta (certificado, campus, alumnos) consolidado a mano.
+
+**Costo hoy, por ciclo:** ~6 semanas. Central ~20 h/semana (~120 h); campus ~4 h/semana cada uno × 31 (~744 h). Si el número llega tarde o cambia, el grupo se cancela o se abre con un cupo que no se sostiene. Además, después de autorizar, algunos campus se quieren bajar y descompletan grupos.
+
+**Si funciona, cambia:** ciclo de ~6 a ~3 semanas; central de ~20 a ~14 h/semana (~120 h → ~42 h por ciclo). Campus, efecto indirecto: ~744 h → ~372 h.
+
+**Por qué importa ahora:** P5 (10-12 grupos) y P6 (20-25 grupos) están separados por una semana. Este ciclo marca el ritmo de todo el piloto.
+
+**La versión mínima (4 sesiones):** una herramienta para hacer la siguiente programación académica. Entra: los campus capturan su demanda con nivel de certeza, y central arma los grupos viendo esa certeza. Queda fuera por ahora: la definición de horarios (siguiente versión).
+
+**La función de IA (propuesta de Irma, a validar en /ia-o-regla):** un asistente que recoge el compromiso de cada campus en conversación, interpreta respuestas ambiguas ("unos 8, depende de si abre la carrera") y las normaliza marcando qué tan seguras son, le muestra a cada campus la demanda de los demás y le da a central una vista viva de qué combinaciones ya alcanzan el cupo mínimo y a qué campus hay que ir a buscar.
+
+**El supuesto más riesgoso:** puede haber cambios hasta pocos días antes del arranque de clases. La herramienta no promete que todo salga bien: sirve para identificar los grupos y confirmarlos lo más posible. Supuesto a probar: que hacer visible la certeza de cada campus permite confirmar antes, aunque los cambios no desaparezcan.
+
+**Datos:** el Excel real y los correos no entran al repo. El producto se construye con datos de prueba con las mismas columnas.
+
+### Idea 2: Equipos multicampus
+
+**Puntuación:** 12/20 (dolor 3, alcance 3, dato 2, demostrabilidad 4).
+
+**Problema en una frase:** los equipos de alumnos de grupos multicampus arrancan sin acuerdos ni espacio común, y el docente no sabe quién contribuye hasta la entrega. Pasa en cada proyecto de cada grupo.
+
+**Quién:** los equipos de alumnos de distintos campus y el docente que los acompaña y califica.
+
+**Hoy lo resuelve con:** nada estructurado. Cada equipo se organiza como puede y el docente resuelve conflictos caso por caso.
+
+**Costo hoy:** ~5 h de docente por grupo en conflictos y entregas que se rehacen. Se refleja en la parte baja de la satisfacción de los pilotos previos.
+
+**Si funciona, cambia (estimación por verificar):** el docente pasa de ~3 h diarias preparando y evaluando a ~1 h diaria. Ojo: costo y meta están en unidades distintas (por grupo vs. diarias).
+
+**La versión mínima (4 sesiones):** pendiente.
+
+**La función de IA (propuesta):** ayudar al equipo a cerrar alcance, roles, entregables y horarios al arrancar, y avisar pronto al docente qué equipos no avanzan.
+
+**El supuesto más riesgoso:** pendiente.
+
+### Idea 3: Habilitación docente CLARA Multicampus
+
+**Puntuación:** 15/20 (dolor 4, alcance 4, dato 3, demostrabilidad 4).
+
+**Problema en una frase:** el Líder Académico Multicampus dedica ~40 h por docente por bimestre a habilitarlo en CLARA, uno a uno, y nadie sabe si el docente lo aplica bien hasta que alguien observa su clase. Pasa cada bimestre, con cada docente nuevo.
+
+**Quién:** el Líder Académico Multicampus (una sola persona), el docente practitioner y su TA.
+
+**Hoy lo resuelve con:** inducción en vivo, materiales por correo y acompañamiento caso por caso.
+
+**Costo hoy:** ~40 h por docente por bimestre, concentradas en una persona. Con 20-25 grupos en P6, el acompañamiento 1 a 1 no alcanza.
+
+**Si funciona, cambia:** de ~40 h a ~30 h por docente por bimestre (~200-250 h liberadas en P6).
+
+**La versión mínima (4 sesiones):** pendiente.
+
+**La función de IA (propuesta):** responder dudas del modelo CLARA mientras el docente prepara su clase, revisar su plan de sesión contra los cinco elementos del modelo y avisar al Líder Académico qué docentes necesitan acompañamiento humano.
+
+**El supuesto más riesgoso:** pendiente.
 
 ## Hipótesis
 
