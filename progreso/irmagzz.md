@@ -87,6 +87,34 @@
 
 <!-- Lo llena /problematiza. -->
 
+### Hipótesis · Programación académica (2026-12-04)
+
+**Resultado de /problematiza: SOBREVIVE.** El dolor está medido con un caso real (3 semanas de rearmado, 20 de 35 grupos afectados) y el riesgo principal (que los campus la usen) tiene umbral de éxito y criterio de muerte.
+
+**Creemos que** el equipo de central que coordina la programación académica multicampus (hoy la líder del proyecto; pronto la persona responsable de operación académica multicampus) tiene un problema para **confirmar a tiempo cuántos alumnos aporta cada campus a cada grupo-certificado**
+**cuando** arma la oferta de cada periodo (P5 y P6, separados por una semana),
+**y hoy lo resuelve con** un Excel compartido con los campus, correos, sesiones 1 a 1 y apoyo de la dirección de operación académica,
+**lo que le cuesta** ~3 semanas de rearmado, ~20 de 35 grupos afectados, sesiones de corrección con ~15 campus (30-60 min, hasta 2 por campus), y grupos que se cierran y se vuelven presenciales chicos que no dan el margen de eficiencia.
+
+**Si le damos** una herramienta donde cada campus captura su proyección de alumnos por certificado con un nivel de certeza, y central arma los grupos viendo esa certeza,
+**esperamos que** los campus capturen y actualicen ahí (no por correo) y que central sepa a qué campus darle seguimiento antes de que el grupo se caiga,
+**y lo mediremos con:**
+- 26 de 31 campus completan su captura antes de la fecha límite.
+- 15 de 31 la llenan sin recordatorio de central.
+- 85 % de los cambios se hacen en la herramienta, y 100 % de los cambios críticos.
+- Campus con sesión 1 a 1 de corrección: de ~15 a 6-8.
+- Ciclo de confirmación: de ~6 a ~3 semanas.
+
+**El supuesto más riesgoso es** que los campus usarían la herramienta en vez de contestar por correo o no contestar.
+**Lo consideraríamos falso si** menos del 40 % de los campus (12 o menos de 31) la usan, o si las reuniones y el seguimiento 1 a 1 aumentan frente al ciclo actual.
+
+**Notas para el PRD:**
+- Cupo por grupo: mínimo 4, máximo 12. Cambio crítico: el que obliga a bajar un campus porque el grupo sale de esos márgenes.
+- Hay dos fallas distintas: el dato de origen no confirmado (rearmado) y las bajas de último momento (alumnos que no se inscriben). Irma quiere atacar las dos.
+- La vara: el plan B sin producto es que los campus confirmen su propia proyección y agregar una columna de certeza al Excel. El producto tiene que hacer algo que ese Excel no pueda.
+- La programación por campus no sirve porque asumía que un solo campus decide todo; en multicampus la decisión cambió de dueño.
+- Usuario principal probable: la persona nueva de operación académica multicampus, que heredará el proceso.
+
 ## PRD
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
@@ -94,6 +122,16 @@
 ---
 
 ## Entradas
+
+### 2026-12-04 · Sesión 1 · /problematiza
+
+**Hice:** /problematiza sobre Programación académica: 13 preguntas, hipótesis escrita. La idea SOBREVIVE.
+**Aprendí:** son dos fallas distintas (dato de origen sin confirmar y bajas de último momento); el silencio de un campus ya es señal de riesgo; mi plan B sin producto (proyección del campus + columna de certeza en el Excel) es la vara que el producto tiene que superar.
+**Me costó:** ponerle número a "qué tendría que ver para creer" (pedí ideas).
+**Duda para el facilitador:** —
+**Commits:** rama bitacora/irmagzz-problematiza.
+**Siguiente paso:** /prd.
+**Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · /idea y primer PR
 
