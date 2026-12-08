@@ -31,7 +31,7 @@ Contexto de fondo (no es producto): falta cultura de diagnosticar y adoptar proc
 
 ### Idea A: Registro de avance · **ELEGIDA**
 
-**Por qué la elegí:** (pendiente: escribirlo con mis palabras)
+**Por qué la elegí:** En el área de transferencia enfrentamos retos no solamente de operación y capacidad, sino de resistencia, así que necesitamos una herramienta que guíe pero brinde seguridad, acompañamiento y medición real de horas para estimar cuánto tiempo le estamos invirtiendo a planear transferencias que no están sucediendo: cuánto de nuestro tiempo real se está perdiendo.
 
 **Problema en una frase:** El equipo de transferencia pierde de meses a un año en el despliegue de los objetivos estratégicos porque, después de cada sesión de mapeo, nadie ve qué líder operativo adoptó el estándar de acompañamiento ni en qué punto va.
 
@@ -83,6 +83,28 @@ Contexto de fondo (no es producto): falta cultura de diagnosticar y adoptar proc
 
 <!-- Lo llena /problematiza. -->
 
+**Creemos que** el equipo receptor de una transferencia compleja (un producto completo con su propia operación, que necesita a varios equipos) tiene un problema de **perder quién se apropia de qué y en qué va**
+**cuando** cambian las personas del equipo receptor, en las semanas y meses después de las sesiones de trabajo (3 a 4 transferencias al año),
+**y hoy lo resuelve con** sesiones acompañadas por el equipo de transferencia, seguimiento del PMO y sesiones con sponsors con poca asistencia,
+**lo que le cuesta** de 48 a 72 h de acompañamiento por transferencia (de 150 a 290 h al año, estimado), un rezago de meses a un año en los objetivos estratégicos y proyectos que quedan a medias o que nadie reclama.
+
+**Si le damos** un registro de avance donde cada líder ve qué le toca, quién es responsable y en qué va, y donde el sponsor lo consulta sin necesidad de una junta,
+**esperamos que** los líderes actualicen su avance sin recordatorio
+**y lo mediremos con** el número de líderes que actualizan su avance sin recordatorio en 4 semanas. Meta: 4 de 4.
+
+**El supuesto más riesgoso es** que el equipo receptor usaría y actualizaría el producto sin que el equipo de transferencia lo empuje.
+**Lo consideraríamos falso si** en 4 semanas menos de 2 de 4 líderes actualizaron su avance sin recordatorio.
+
+**Veredicto:** se cambia (confirmado el 2026-12-08). La idea A sigue en pie, pero el usuario pasa a ser el equipo receptor y el foco pasa de "avance" a "apropiación cuando cambian las personas", lo que absorbe la idea B.
+
+**Notas para el PRD:**
+- Competencia barata: documento de traspaso y correo oficial. El producto tiene que hacer lo que un documento no hace.
+- No compite con el PMO: el PMO da seguimiento; el producto es para que el equipo receptor se apropie.
+- Tono: que los líderes se sientan acompañados y escuchados, no acorralados.
+- Reemplaza: las sesiones con sponsors con poca asistencia. Resultado esperado: menos proyectos abiertos sin cerrar.
+- Visión a futuro (fuera de alcance): cualquier área que quiera generar cambios institucionales con innovación y change management.
+- Transferencias concretas (metodologías, cursos, retos) sí se adoptan; las complejas son las que fallan.
+
 ## PRD
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
@@ -90,6 +112,16 @@ Contexto de fondo (no es producto): falta cultura de diagnosticar y adoptar proc
 ---
 
 ## Entradas
+
+### 2026-12-08 · Sesión 1 · /problematiza
+
+**Hice:** Corrí `/problematiza`: 13 preguntas en cuatro tramos. Caso real: transferencia del estándar de acompañamiento presentada a prepa y profesional el 19 de noviembre. Escribí la hipótesis con supuesto riesgoso y criterio de muerte.
+**Aprendí:** El problema no es que no adopten (con acompañamiento, 2 de 2 líderes concretaron plan), sino que la apropiación se pierde cuando cambia el equipo receptor. El usuario principal es el equipo receptor, no mi equipo.
+**Me costó:** Pasar de condiciones y sentimientos ("que confíen") a algo que se pueda contar. Escribir el criterio de muerte.
+**Duda para el facilitador:** —
+**Commits:** Hipótesis y por qué elegí la idea.
+**Siguiente paso:** `/prd`. Decidir ahí si la medición de horas del equipo de transferencia entra en la versión mínima.
+**Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · /idea
 
