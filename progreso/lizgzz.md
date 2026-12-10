@@ -86,6 +86,22 @@
 
 ## Entradas
 
+### 2026-12-10 · Cierre de práctica antes de la sesión 2
+
+**Hice:** Cerré el PRD 1.0 del Gestor de experimentación Multicampus. La idea inicial del dashboard se convirtió en un producto con propósito, alcance y MVP definidos. Traducí el PRD en tres pantallas y describí quién usa cada una, qué necesita ver y qué puede hacer.
+
+**Aprendí:** Puedo apoyarme en la IA para entender un problema técnico, tomar decisiones informadas y avanzar con confianza. Definir qué necesita hacer la persona en cada pantalla me ayudó a concretar el producto antes de programarlo.
+
+**Me costó:** Las alertas de seguridad al instalar las dependencias me asustaron al principio. Revisarlas paso a paso con ChatGPT me ayudó a pedirle a Codex una solución segura. Después comprobé que la auditoría reportaba cero vulnerabilidades y que el producto seguía funcionando en local.
+
+**Duda para el facilitador:** Ninguna pendiente en este bloque.
+
+**Commits:** `5fc0f57` (PRD del Gremio), `c7a7c3d` y `c5b95d7` (dependencias y pantallas del producto). [Pull request del PRD #10](https://github.com/nabolom/builder-lab/pull/10).
+
+**Siguiente paso:** Dedicar 20 minutos a bocetar el Backlog con base en `docs/pantallas.md`, ubicando la información de las hipótesis, los filtros y la acción de crear un experimento.
+
+**Avance en los retos:** R0, producto corriendo en local con página de inicio y API verificadas. R0b, definición de las tres pantallas guardada y publicada en el repositorio del producto. Falta confirmar la evidencia formal de entrega.
+
 ### 2026-12-10 · Aprobación del PRD 1.0
 
 - **Hice:** Aprobé el PRD del Gestor de experimentación Multicampus y su flujo de tres pantallas.
