@@ -106,9 +106,25 @@
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
+- **Archivo:** `prds/jenniehernandez-maker.md` · **Versión:** 1.0 · **Fecha:** 2026-12-10
+- **Pull request:** https://github.com/nabolom/builder-lab/pull/11
+- **Alcance:** el alumno sube su idea · el docente proyecta el mapa · queda el registro de participación.
+- **Métrica:** "me sentí parte de un mismo grupo", de 26% a 50% en la primera prueba (rumbo a 70%); al menos 3 conexiones entre campus por sesión; 100% de los campus aportan.
+- **Pendientes:** recortar a una página (v1.1); decidir IA, regla o híbrido (sesión 2).
+
 ---
 
 ## Entradas
+
+### 2026-12-10 · Sesión 1 (práctica): idea, hipótesis y PRD
+
+**Hice:** cerré `/idea` (elegida: Memoria colectiva entre campus, 17/20), pasé las 13 preguntas de `/problematiza` (la idea sobrevive y se reduce al muro y el mapa) y escribí el PRD con 4 historias de usuario (HU-0 a HU-3). Primer commit (`21295d2`), primer push y primer pull request (#11).
+**Aprendí:** a separar lo observado de lo interpretado; que "un tercio de la sesión" era tiempo asignado y no tiempo perdido; que el muro ya existe y el valor está en la síntesis; que cada historia necesita un criterio de error; a recortar alcance con la pregunta "¿esto ayuda a probar la hipótesis?". En Git: rama, add, commit, push y PR.
+**Me costó:** el nombre de la rama (se coló una "m"); corrí "crear" en vez de "renombrar" y borré la rama que sobraba con `git branch -d`.
+**Duda para el facilitador:** el PRD quedó en ~2,600 palabras; ¿qué secciones conviene recortar para dejarlo en una página?
+**Commits:** `21295d2` docs: PRD inicial de Memoria colectiva entre campus y bitácora.
+**Siguiente paso:** recortar el PRD a una página (v1.1) y, en la sesión 2, correr `/ia-o-regla` para el mapa.
+**Retos completados:** ninguno todavía.
 
 ### 2026-12-04 · Arranque (sesión 1)
 
