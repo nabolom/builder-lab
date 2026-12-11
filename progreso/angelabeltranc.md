@@ -192,7 +192,8 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Hice:** escribí las 4 historias de usuario (HU-1 a HU-4) con criterios de error y pasé el PRD a `prds/angelabeltranc.md`.
 **Aprendí:** una historia de usuario es un encargo desde el punto de vista de quien lo usa; cada una necesita un criterio de error. Un recordatorio automático también es persecución, así que cuenta en la métrica. El producto guarda enlaces, no archivos. Una petición de acceso puede ser un insumo más.
 **Me costó:** decidir qué entra y qué no cuando todo parece necesario; el alcance creció a 4 envíos de correo.
-**Duda para el facilitador:** ¿los días festivos cuentan como hábiles? ¿Quién confirma que Fábrica es quien da el acceso a Canvas?
+**Duda para el facilitador:** sigue la del repo público (decidí subir el PR #14).
+**Por confirmar en mi trabajo:** ¿los días festivos cuentan como hábiles? ¿Fábrica es quien da el acceso a Canvas?
 **Commits:** 8f0daa4, abd0dcd, 563c3f6. Push de la rama prd/angelabeltranc y pull request #14: https://github.com/nabolom/builder-lab/pull/14
 **Siguiente paso:** la pregunta de cierre del PRD ("si mañana alguien más tuviera que construirlo sin mí, ¿qué le faltaría?") y la revisión del pull request.
 **Retos completados:** —
@@ -202,7 +203,8 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Hice:** cerré la sección 5 · Fuera de alcance con 3 puntos y decidí que el producto avise a la Escuela con un correo automático (dentro de la función 1). Con /ia-o-regla: las 3 funciones son regla, sin IA; resolví a mano 3 casos del conteo de días hábiles. Cerré la sección 9 · Riesgos (técnico, de datos y de adopción).
 **Aprendí:** fuera de alcance es lo que no hago en estas 4 sesiones aunque sea buena idea; lo decido preguntando si sin eso todavía puedo medir. Contar días y registrar fechas es regla, no IA. El nombre y el correo del director son datos personales: se conectan, no se copian.
 **Me costó:** entender la sección 5 al principio (lo resolvimos con la analogía de la comida: decidir el menú y lo que no se cocina).
-**Duda para el facilitador:** sigue la del repo público. Nueva: ¿los días festivos cuentan como hábiles?
+**Duda para el facilitador:** sigue la del repo público.
+**Por confirmar en mi trabajo:** ¿los días festivos cuentan como hábiles?
 **Commits:** f8beb54, 3c07a79 (locales, sin push).
 **Siguiente paso:** primer encargo al agente en modo plan y pasar el PRD a su archivo. HU-1 a HU-4 listas.
 **Retos completados:** —
