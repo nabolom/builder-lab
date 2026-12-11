@@ -79,6 +79,16 @@ Enlace: `prds/alexavala.md` · Versión 1.0 · 2026-12-11. PR: https://github.co
 
 ## Entradas
 
+### 2026-12-11 · Nota para el inicio de la siguiente sesión
+
+**Hice:** nada nuevo — es una nota de cierre antes de salir.
+**Aprendí:** —
+**Me costó:** —
+**Duda para el facilitador:** ninguna.
+**Commits:** 1b9bd4b (último commit de mi rama, ya mezclado a `main`).
+**Siguiente paso:** el PR #12 ya fue aprobado y mezclado a `main`. Al retomar: escribir `/arranque`, hacer `git pull` en `main`, y seguir con el correo pidiendo acceso a Salesforce/Power BI y confirmación del canal nuevo con mi líder.
+**Retos completados:** ninguno.
+
 ### 2026-12-11 · Cierre de práctica
 
 **Hice:** completé la hipótesis, el PRD y el PR del "Filtro de atribución de leads" (PR #12, abierto, sin merge todavía).
