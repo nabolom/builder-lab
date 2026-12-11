@@ -195,7 +195,8 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Duda para el facilitador:** sigue la del repo público (decidí subir el PR #14).
 **Por confirmar en mi trabajo:** ¿los días festivos cuentan como hábiles? ¿Fábrica es quien da el acceso a Canvas?
 **Commits:** 8f0daa4, abd0dcd, 563c3f6. Push de la rama prd/angelabeltranc y pull request #14: https://github.com/nabolom/builder-lab/pull/14
-**Siguiente paso:** la pregunta de cierre del PRD ("si mañana alguien más tuviera que construirlo sin mí, ¿qué le faltaría?") y la revisión del pull request.
+**Cierre del PRD:** a la pregunta "si mañana alguien más tuviera que construirlo sin mí, ¿qué le faltaría?" respondí: nada, está completo. PRD 1.0 cerrado.
+**Siguiente paso:** /revisa-pr sobre el PR #14 antes del merge.
 **Retos completados:** —
 
 ### 2026-12-11 · PRD · Secciones 5, 8 y 9
