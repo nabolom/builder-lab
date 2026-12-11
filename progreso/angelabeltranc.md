@@ -10,7 +10,7 @@
 - **Área:** Innovación
 - **Sistema:** Windows
 - **Nivel con la terminal:** (a) nunca la he abierto
-- **Sesión actual:** 1 (cerré el PRD el 11 dic, día de la sesión 2)
+- **Sesión actual:** 2 (cerré el PRD de la sesión 1 el 11 dic)
 - **Mi producto (nombre provisional):** Pedidos Flex+
 
 ---
@@ -186,6 +186,16 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Retos completados:** ...
 
 -->
+
+### 2026-12-11 · Sesión 2 · R0
+
+**Hice:** reto R0. Cloné mi repo de producto (privado, desde la plantilla builder-producto): https://github.com/angelabeltranc/Angela-Beltran en `~/dev`, corrí `npm install` y encendí el producto solo para mi laptop (`npm run dev -- -H localhost`). Abrieron `localhost:3000` ("Mi producto") y `localhost:3000/api/saludo` ("La conexión funciona"). Capturas guardadas en mi laptop, fuera del repo.
+**Aprendí:** clonar es bajar una copia conectada de mi repo; `npm install` baja los paquetes de la lista (`package.json`); una ruta de API es una ventanilla que devuelve datos; 200 significa "todo bien".
+**Me costó:** saber dónde se enciende el producto.
+**Duda para el facilitador:** la plantilla builder-producto trae next@15.1.0, que npm marca con una vulnerabilidad crítica (CVE-2025-66478). Le pasa a todo el grupo. ¿Se actualiza la plantilla? Mientras, lo corro solo en localhost y no usé `npm audit fix --force`.
+**Commits:** —
+**Siguiente paso:** R0b · definir las 3 pantallas (crear solicitud, mi vista de progreso, Fábrica marca actualización) en `docs/pantallas.md` de mi repo de producto.
+**Retos completados:** R0
 
 ### 2026-12-11 · PRD · Versión 1.0 lista
 
