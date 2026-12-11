@@ -97,7 +97,7 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-**Estado:** en progreso (2026-12-04). Aún no existe el archivo `prds/angelabeltranc.md`; se crea al terminar las secciones. Nos quedamos en la **sección 5 · Fuera de alcance**.
+**Estado:** en progreso (actualizado 2026-12-11). Aún no existe el archivo del PRD; se crea al terminar las secciones. Nos quedamos en la **sección 9 · Riesgos**.
 
 **Producto:** Pedidos Flex+
 
@@ -107,17 +107,24 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 - **2. Usuario:** primer usuario, yo (Diseñadora Estratégica, coordinación de Producción de Contenidos). Momento: el lunes en la mañana, para ver qué está pendiente. Escuelas y Fábrica también lo usan; las historias se ordenan por riesgo, así que la de Escuelas probablemente va primero.
 - **3. Propuesta:** Pedidos Flex+ permite solicitar los insumos de un piloto y mostrar su progreso en un solo lugar, para que Escuelas vea cada solicitud en menos de 1 día hábil y Fábrica sepa en qué va y dónde entrar, sin la molestia de contactar personas por diversos medios.
 - **4. Alcance:**
-  1. Solicitar los insumos de un nuevo certificado.
+  1. Solicitar los insumos de un nuevo certificado y avisar a la Escuela con un correo automático (decidido 2026-12-11; plan B: yo mando el enlace por correo y el producto sigue midiendo si la vieron).
   2. Ver el progreso de cada solicitud: estatus, responsable, si ya la vieron y días que quedan.
   3. Marcar si un certificado requiere actualización y no solo adaptación (lo marca Fábrica al revisar arquitectura y contenido original, con una nota). El producto no decide.
+- **5. Fuera de alcance** (2026-12-11). Criterio: si sin esto todavía puedo medir si Escuelas ve la solicitud, queda fuera.
+  1. Vo.Bo. de Escuelas y aviso a Evaluación (pasos 8 y 10): es un paso subsecuente.
+  2. Saber cuál es la versión buena de la arquitectura: llega después de que vean la solicitud.
+  3. Conectarse a Teams, WhatsApp, SharePoint o Canvas: el único canal es un correo automático al crear la solicitud.
+- **8. IA, regla o híbrido** (2026-12-11): **regla** en las tres funciones. Por qué: todas siguen pasos fijos (capturar, guardar, mandar un correo, contar días hábiles, registrar cuándo se vio, guardar una marca y una nota que lee una persona). Nada requiere interpretar texto; el producto no decide. Regla de conteo: **hoy no cuenta, el día límite sí**; sábado y domingo no cuentan. Casos resueltos a mano:
+  1. Hoy lun 14 dic, límite vie 18 dic → **4** días.
+  2. Hoy jue 17 dic, límite mar 22 dic → **3** días (vie 18, lun 21, mar 22).
+  3. Hoy mié 23 dic, límite mar 22 dic, sin entrega → **−1 día**.
+  Duda abierta: ¿los días festivos (por ejemplo, 25 dic) cuentan como hábiles?
 - **6. Métrica:** de la hipótesis. De 3 Escuelas, al menos 2 ven la solicitud en menos de 1 día hábil; piloto completo de 15 a 10 días hábiles y de 4 persecuciones a 0.
 - **7. Supuesto riesgoso:** de la hipótesis (que Escuelas y las demás áreas lo usen).
 
 **Falta:**
 
-- **5. Fuera de alcance** (mínimo 3). Candidatas que salieron: Vo.Bo. y aviso a Evaluación (pasos 8 y 10); saber cuál es la versión buena de la arquitectura; conectarse a correo, Teams, WhatsApp, SharePoint o Canvas; decidir automáticamente si se requiere actualización; pilotos de programas completos.
-- **8. IA, regla o híbrido** (con /ia-o-regla).
-- **9. Riesgos** (técnico, de datos y de adopción).
+- **9. Riesgos** (técnico, de datos y de adopción). Ya hay uno técnico: el correo automático (plan B: lo mando yo).
 - Historias de usuario (3 a 5) y el primer encargo al agente en modo plan.
 
 ---
@@ -137,6 +144,27 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 **Retos completados:** ...
 
 -->
+
+### 2026-12-11 · Arranque
+
+**Hice:** /arranque. Revisión una por una (el script .ps1 no se pudo correr por permisos): 11 de 11 en verde. RESULTADO: TODO LISTO. Volví a mi rama prd/angelabeltranc con `git switch` (la terminal había abierto en main y mi bitácora no aparecía).
+**Aprendí:** mi trabajo vive en mi rama; si estoy en main no lo veo, pero no se pierde.
+**Me costó:** —
+**Duda para el facilitador:** sigue abierta: builder-lab es público (confirmado hoy). ¿Subo bitácora y PRD?
+**Commits:** —
+**Siguiente paso:** retomar /prd en la sección 5 · Fuera de alcance.
+**Retos completados:** —
+
+### 2026-12-11 · PRD · Sección 5
+
+**Hice:** cerré la sección 5 · Fuera de alcance con 3 puntos. Decidí que el producto avise a la Escuela con un correo automático (va dentro de la función 1).
+**Aprendí:** fuera de alcance es lo que no hago en estas 4 sesiones, aunque sea buena idea. Para decidirlo me pregunto: "si no construyo esto, ¿todavía puedo medir si Escuelas ve la solicitud?".
+**Me costó:** entender la sección al principio (lo resolvimos con la analogía de la comida: decidir el menú y lo que no se cocina).
+**Duda para el facilitador:** sigue la del repo público.
+**Commits:** —
+**Siguiente paso:** sección 9 · Riesgos. Antes: commit local de la bitácora.
+**También hice:** /ia-o-regla. Las 3 funciones son regla, sin IA. Resolví a mano 3 casos del conteo de días hábiles.
+**Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · PRD (en pausa)
 
