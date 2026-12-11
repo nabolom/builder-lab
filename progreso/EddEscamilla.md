@@ -10,8 +10,8 @@
 - **Área:** diseño
 - **Sistema:** macOS
 - **Nivel con la terminal:** (a) nunca la he abierto
-- **Sesión actual:** 1
-- **Mi producto (nombre provisional):**
+- **Sesión actual:** 2
+- **Mi producto (nombre provisional):** Banco de pruebas del recomendador de carreras
 
 ---
 
@@ -131,6 +131,16 @@
 ---
 
 ## Entradas
+
+### 2026-12-11 · Sesión 2: pantallas y ruta de API
+
+**Hice:** Cambié de idea con éxito: del problema de las sesiones con liderazgo al recomendador de carreras, con evidencia de la encuesta (96 respuestas). PRD 2.0 aprobado (PR #9 unido a main). Creé mi repo privado de producto desde la plantilla: https://github.com/EddEscamilla/recomendador-carreras. Tres pantallas (probar perfil, comparar, resultados) con estados de cargando, vacío y error, y la ruta `/api/recomendar` con IA simulada y 8 perfiles inventados. PR #1 en el repo de producto.
+**Aprendí:** Con perfiles inventados ya se ve la diferencia: la versión actual rellena con carreras genéricas; la nueva conecta propósito y gusto.
+**Me costó:** Identificar las necesidades para este esfuerzo. Lo destrabó revisar la encuesta y el caso anónimo de la aviación (lectura del mentor). Pedí ir rápido; el mentor tomó las decisiones de detalle (perfiles, documento de prueba, IA simulada).
+**Duda para el facilitador:** Ninguna por ahora.
+**Commits:** 00fd97d en recomendador-carreras (PR #1 abierto); en builder-lab, PR #9 unido.
+**Siguiente paso:** 20 minutos: abrir el banco de pruebas, correr los 8 perfiles en Comparar y anotar cuál no se parece a un estudiante real. Pendiente aparte: confirmar con mi área si el documento interno de carreras puede ir al repo.
+**Retos completados:** R0 (repo de producto corriendo), R0b (docs/pantallas.md), R3 (ruta de API).
 
 ### 2026-12-11 · Cambio de problema (en curso)
 
