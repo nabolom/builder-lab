@@ -10,8 +10,8 @@
 - **Área:** Innovación
 - **Sistema:** Windows
 - **Nivel con la terminal:** (a) nunca la he abierto
-- **Sesión actual:** 1
-- **Mi producto (nombre provisional):**
+- **Sesión actual:** 1 (cerré el PRD el 11 dic, día de la sesión 2)
+- **Mi producto (nombre provisional):** Pedidos Flex+
 
 ---
 
@@ -97,7 +97,7 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-**Estado:** en progreso (actualizado 2026-12-11). Aún no existe el archivo del PRD; se crea al terminar las secciones. Secciones 1 a 9 decididas. 4 historias de usuario listas (HU-1 a HU-4). Falta el primer encargo al agente.
+**Estado:** versión 1.0 lista (2026-12-11) en `prds/angelabeltranc.md`. Las secciones y las historias de abajo son el registro de cómo se decidió.
 
 **Producto:** Pedidos Flex+
 
@@ -167,7 +167,7 @@ Criterios de aceptación:
 - Dado que el correo a la Escuela no se puede enviar, cuando falla, entonces aparece el mismo aviso de la HU-1, con el botón para reintentar.
 Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir los archivos dentro del producto; conectarse a SharePoint o Canvas.
 
-**Falta:** el primer encargo al agente en modo plan, pasar el PRD a su propio archivo y la pregunta de cierre.
+**Primer encargo al agente (modo plan):** con base en HU-1, proponer un plan en pasos (archivos, comandos y cómo comprobar que funciona), sin escribir código todavía.
 
 ---
 
@@ -186,6 +186,16 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Retos completados:** ...
 
 -->
+
+### 2026-12-11 · PRD · Versión 1.0 lista
+
+**Hice:** escribí las 4 historias de usuario (HU-1 a HU-4) con criterios de error y pasé el PRD a `prds/angelabeltranc.md`.
+**Aprendí:** una historia de usuario es un encargo desde el punto de vista de quien lo usa; cada una necesita un criterio de error. Un recordatorio automático también es persecución, así que cuenta en la métrica. El producto guarda enlaces, no archivos. Una petición de acceso puede ser un insumo más.
+**Me costó:** decidir qué entra y qué no cuando todo parece necesario; el alcance creció a 4 envíos de correo.
+**Duda para el facilitador:** ¿los días festivos cuentan como hábiles? ¿Quién confirma que Fábrica es quien da el acceso a Canvas?
+**Commits:** 8f0daa4, abd0dcd y el de esta bitácora.
+**Siguiente paso:** la pregunta de cierre del PRD ("si mañana alguien más tuviera que construirlo sin mí, ¿qué le faltaría?") y la revisión del pull request.
+**Retos completados:** —
 
 ### 2026-12-11 · PRD · Secciones 5, 8 y 9
 
