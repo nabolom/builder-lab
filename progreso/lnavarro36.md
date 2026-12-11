@@ -164,6 +164,12 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 
 -->
 
+### 2026-12-11 · /revisa-pr del PR #16
+
+**Hice:** revisión de las seis puertas antes del merge. Veredicto: PASA (sin secretos ni datos personales; permisos y pruebas no aplican).
+**Aprendí:** antes de fusionar hay que poder decir qué agrega el PR y para quién, no solo "guardar avance".
+**Siguiente paso:** hacer el merge yo misma, con permiso del facilitador.
+
 ### 2026-12-11 · Cierre de sesión 1
 
 **Hice:** toda la sesión 1 en un día: arranque, /idea, /problematiza, PRD de una página con 4 historias, /ia-o-regla y mi primer pull request.
