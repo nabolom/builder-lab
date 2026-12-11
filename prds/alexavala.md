@@ -6,20 +6,20 @@
 
 ## 1. Problema
 
-El equipo de Growth pierde atribución confiable de leads porque el origen de canal en Salesforce no distingue el canal en varios flujos, y cada canal/herramienta mide distinto. Esto ocurre cada vez que un lead entra por alguno de los 6 canales (marketing digital, prospección digital, socios comerciales, referidos, continuidad y Mi Propósito App — canal nuevo, pendiente por confirmar). Hoy se resuelve con mecanismos distintos por canal; el deck no documenta uno común. Eso le cuesta [Supuesto: horas de reconciliación manual y decisiones de inversión de pauta mal informadas] — costo real en horas o dinero: pendiente por confirmar.
+El equipo de Growth pierde atribución confiable de leads porque el origen de canal en el CRM no distingue el canal en varios flujos, y cada canal/herramienta mide distinto. Esto ocurre cada vez que un lead entra por alguno de los 6 canales (marketing digital, prospección digital, socios comerciales, referidos, continuidad y un canal nuevo — pendiente por confirmar). Hoy se resuelve con mecanismos distintos por canal; el deck no documenta uno común. Eso le cuesta [Supuesto: horas de reconciliación manual y decisiones de inversión de pauta mal informadas] — costo real en horas o dinero: pendiente por confirmar.
 
 **Dueño del problema:** Líder de Growth (área Growth / Marketing).
-**Evidencia:** deck ejecutivo "Atracción B2C" (noviembre 2026) + instrucción verbal del líder de área. Sin auditoría de datos propia todavía — no hay caso concreto comprobado, es un riesgo marcado en la hipótesis.
+**Evidencia:** deck ejecutivo interno de campañas (noviembre 2026) + instrucción verbal del líder de área. Sin auditoría de datos propia todavía — no hay caso concreto comprobado, es un riesgo marcado en la hipótesis.
 
 ## 2. Usuario
 
 **Primer usuario:** Líder de Growth.
 **Momento del día:** al revisar reportes de canal antes de reuniones de inversión en pauta, o al calcular pagos a socios comerciales y referidores.
-**Qué sabe hacer:** nivel (b) con la terminal; usa Salesforce y Power BI como usuaria de negocio, no programa.
+**Qué sabe hacer:** nivel (b) con la terminal; usa el CRM y la herramienta de BI del equipo como usuario de negocio, no programa.
 
 ## 3. Propuesta
 
-El filtro valida y asigna el origen correcto de cada lead antes de que llegue al CRM, sin que el equipo tenga que reconciliar manualmente entre Salesforce y Power BI.
+El filtro valida y asigna el origen correcto de cada lead antes de que llegue al CRM, sin que el equipo tenga que reconciliar manualmente entre el CRM y la herramienta de BI.
 
 ## 4. Alcance (máximo 3 funciones)
 
@@ -29,10 +29,10 @@ El filtro valida y asigna el origen correcto de cada lead antes de que llegue al
 
 ## 5. Fuera de alcance
 
-- No conecta ni resuelve el registro del canal "Mi Propósito App" en Azure — ese canal sigue pendiente por confirmar con el líder.
-- No cambia cómo Power BI o el equipo cuentan por periodo (año natural vs. ciclo) — eso es un problema de reportes, no de atribución, y no lo toca este filtro.
+- No conecta ni resuelve el registro del canal nuevo en el sistema donde se registra hoy — ese canal sigue pendiente por confirmar con el líder.
+- No cambia cómo la herramienta de BI o el equipo cuentan por periodo (año natural vs. ciclo) — eso es un problema de reportes, no de atribución, y no lo toca este filtro.
 - No calcula ni paga comisiones a socios comerciales ni referidores — solo deja la atribución correcta disponible para quien sí lo haga.
-- No sustituye la iniciativa interna "Cuidado de canales y origen"; esa sigue siendo la responsable de la política de canal.
+- No sustituye la iniciativa interna de calidad de datos de canal que ya existe en el equipo; esa sigue siendo la responsable de la política de canal.
 
 ## 6. Métrica de éxito
 
@@ -52,7 +52,7 @@ El filtro valida y asigna el origen correcto de cada lead antes de que llegue al
 **Por qué:** cruzar IDs y aplicar una regla de prioridad de atribución es un procedimiento fijo y verificable — no requiere interpretar lenguaje abierto ni ambigüedad semántica.
 
 **Pasos:**
-1. Tomar el ID del lead reportado por cada fuente (Salesforce, Power BI, canal de origen).
+1. Tomar el ID del lead reportado por cada fuente (CRM, herramienta de BI, canal de origen).
 2. Comparar el canal reportado por cada fuente para ese ID.
 3. Si todas las fuentes coinciden, asignar ese canal.
 4. Si no coinciden o falta el dato, aplicar la regla de prioridad [a definir con el líder] o marcar como "atribución dudosa" para revisión manual.
@@ -63,9 +63,9 @@ El filtro valida y asigna el origen correcto de cada lead antes de que llegue al
 | Riesgo | Tipo | Mitigación |
 |---|---|---|
 | No hay evidencia propia de que el problema ocurra con frecuencia o costo real; se podría construir para un problema pequeño | datos | Auditar una muestra real (≥3 canales, último mes) antes de construir el filtro completo |
-| El producto podría duplicar la iniciativa interna "Cuidado de canales y origen" | adopción | Alinear con el líder qué cubre cada uno antes de construir; esta iniciativa hoy no mide ni tiene línea base, el filtro sí lo haría |
-| Acceso pendiente a Salesforce y Power BI — sin acceso no se puede auditar ni validar | técnico | Solicitar acceso como primer paso, antes de la auditoría |
-| El canal nuevo "Mi Propósito App" no está confirmado ni mapeado a Power BI | datos | Confirmar con el líder antes de incluirlo en el alcance |
+| El producto podría duplicar una iniciativa interna de calidad de datos de canal que ya existe en el equipo | adopción | Alinear con el líder qué cubre cada uno antes de construir; esa iniciativa hoy no mide ni tiene línea base, el filtro sí lo haría |
+| Acceso pendiente al CRM y a la herramienta de BI — sin acceso no se puede auditar ni validar | técnico | Solicitar acceso como primer paso, antes de la auditoría |
+| El canal nuevo no está confirmado ni mapeado en la herramienta de BI | datos | Confirmar con el líder antes de incluirlo en el alcance |
 
 ---
 
@@ -81,7 +81,7 @@ Como Líder de Growth, quiero que el sistema marque los leads cuyo canal de orig
 Como Líder de Growth, quiero un reporte con los leads marcados como dudosos o vacíos por canal, para medir qué tan grande es el problema antes de invertir más en el filtro.
 - Dado un conjunto de leads procesados en un periodo, cuando genero el reporte, entonces veo el % de leads dudosos o vacíos por canal.
 - Dado que no hay leads procesados en el periodo, cuando genero el reporte, entonces el reporte indica "sin datos para este periodo", no un error.
-- Fuera de alcance de esta historia: comparar el resultado contra la iniciativa "Cuidado de canales y origen".
+- Fuera de alcance de esta historia: comparar el resultado contra la iniciativa interna de calidad de datos de canal.
 
 **HU-3 · Aplicar una regla de prioridad de atribución**
 Como Líder de Growth, quiero que el sistema asigne un canal único usando una regla de prioridad acordada, para no decidir caso por caso cuando hay más de una fuente.
