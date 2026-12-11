@@ -136,8 +136,8 @@
 **Aprendí:** el alcance tiene máximo 3 funciones; reorganizarlas por el ciclo del periodo (capturar → proponer → confirmar) me dejó meter todo sin pasarme. Horarios partido en dos: turno compatible ahora (regla), recomendación de horario y aulas después. Ordenar historias por riesgo, no por facilidad.
 **Me costó:** decidir el primer usuario (quedó la Líder de Operación Multicampus; los directores de campus son el usuario clave del supuesto). Dejar cosas fuera.
 **Duda para el facilitador:** ¿cuánto tiempo extra fuera de sesiones requiere llegar al Demo Day con las 5 historias? Estimarlo por historia.
-**Commits:** rama `prd/irmagzz`.
-**Siguiente paso:** /ia-o-regla (sesión 2).
+**Commits:** rama `prd/irmagzz`, PR #19. /revisa-pr: PASA (6 de 6; permisos n/a). Expliqué por qué HU-1 va antes que HU-4: ordenar por riesgo de adopción, no por complejidad.
+**Siguiente paso:** merge del PR #19 y luego /ia-o-regla (sesión 2).
 **Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · /problematiza
