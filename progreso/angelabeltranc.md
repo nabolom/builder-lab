@@ -97,7 +97,7 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-**Estado:** en progreso (actualizado 2026-12-11). Aún no existe el archivo del PRD; se crea al terminar las secciones. Secciones 1 a 9 decididas. Nos quedamos en las **historias de usuario** (3 a 5).
+**Estado:** en progreso (actualizado 2026-12-11). Aún no existe el archivo del PRD; se crea al terminar las secciones. Secciones 1 a 9 decididas. 4 historias de usuario listas (HU-1 a HU-4). Falta el primer encargo al agente.
 
 **Producto:** Pedidos Flex+
 
@@ -107,13 +107,16 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 - **2. Usuario:** primer usuario, yo (Diseñadora Estratégica, coordinación de Producción de Contenidos). Momento: el lunes en la mañana, para ver qué está pendiente. Escuelas y Fábrica también lo usan; las historias se ordenan por riesgo, así que la de Escuelas probablemente va primero.
 - **3. Propuesta:** Pedidos Flex+ permite solicitar los insumos de un piloto y mostrar su progreso en un solo lugar, para que Escuelas vea cada solicitud en menos de 1 día hábil y Fábrica sepa en qué va y dónde entrar, sin la molestia de contactar personas por diversos medios.
 - **4. Alcance:**
-  1. Solicitar los insumos de un nuevo certificado y avisar a la Escuela con un correo automático (decidido 2026-12-11; plan B: yo mando el enlace por correo y el producto sigue midiendo si la vieron).
+  1. Solicitar los insumos de un nuevo certificado y avisar a la Escuela con un correo automático (decidido 2026-12-11; plan B: yo mando el enlace por correo y el producto sigue midiendo si la vieron). Si no la ven en 1 día hábil, el producto manda un recordatorio (HU-2).
   2. Ver el progreso de cada solicitud: estatus, responsable, si ya la vieron y días que quedan.
-  3. Marcar si un certificado requiere actualización y no solo adaptación (lo marca Fábrica al revisar arquitectura y contenido original, con una nota). El producto no decide.
+  3. Marcar si un certificado requiere actualización y no solo adaptación (lo marca Fábrica al revisar arquitectura y contenido original, con una nota). El producto no decide. Si es de arquitectura, la Escuela recibe un correo (HU-4).
+  La solicitud también puede pedir a Fábrica mi acceso a Canvas por correo (HU-1): el acceso es un insumo más.
 - **5. Fuera de alcance** (2026-12-11). Criterio: si sin esto todavía puedo medir si Escuelas ve la solicitud, queda fuera.
   1. Vo.Bo. de Escuelas y aviso a Evaluación (pasos 8 y 10): es un paso subsecuente.
   2. Saber cuál es la versión buena de la arquitectura: llega después de que vean la solicitud.
   3. Conectarse a Teams, WhatsApp, SharePoint o Canvas: el único canal es un correo automático al crear la solicitud.
+- **6. Métrica:** de la hipótesis. De 3 Escuelas, al menos 2 ven la solicitud en menos de 1 día hábil; piloto completo de 15 a 10 días hábiles y de 4 persecuciones a 0.
+- **7. Supuesto riesgoso:** de la hipótesis (que Escuelas y las demás áreas lo usen).
 - **8. IA, regla o híbrido** (2026-12-11): **regla** en las tres funciones. Por qué: todas siguen pasos fijos (capturar, guardar, mandar un correo, contar días hábiles, registrar cuándo se vio, guardar una marca y una nota que lee una persona). Nada requiere interpretar texto; el producto no decide. Regla de conteo: **hoy no cuenta, el día límite sí**; sábado y domingo no cuentan. Casos resueltos a mano:
   1. Hoy lun 14 dic, límite vie 18 dic → **4** días.
   2. Hoy jue 17 dic, límite mar 22 dic → **3** días (vie 18, lun 21, mar 22).
@@ -122,13 +125,49 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 - **9. Riesgos** (2026-12-11):
   - **Técnico:** el correo automático se complica. Plan B: yo mando el enlace por correo y el producto sigue registrando si la vieron.
   - **De datos:** el producto guarda nombre y correo de cada director de Escuela (los avisos siempre van a su correo personal, no hay correo de área). Mitigación: esos datos nunca van en código, commits ni capturas; mientras construyo uso datos de prueba ("Director Prueba"); los datos reales se conectan desde un lugar protegido (sesión 3). Si cambia el director, hay que actualizarlo a mano.
+  - **De datos (2):** la petición de acceso a Canvas lleva mi correo institucional; el correo de Fábrica también es dato de persona. Mismas reglas: fuera del código, datos de prueba mientras construyo.
+  - **De alcance:** el producto creció a 4 envíos de correo (solicitud a la Escuela, recordatorios, aviso de arquitectura, petición de acceso a Fábrica). Si el tiempo aprieta, se recorta en este orden: primero el aviso de arquitectura, después la petición de acceso.
   - **De adopción:** que Escuelas no entre al producto (supuesto riesgoso de la hipótesis). Se considera falso si solo 1 de 3 Escuelas (o ninguna) marca la solicitud como vista en 4 días, o si hay que perseguir por correo 2 veces o más.
-- **6. Métrica:** de la hipótesis. De 3 Escuelas, al menos 2 ven la solicitud en menos de 1 día hábil; piloto completo de 15 a 10 días hábiles y de 4 persecuciones a 0.
-- **7. Supuesto riesgoso:** de la hipótesis (que Escuelas y las demás áreas lo usen).
 
-**Falta:**
+**Historias de usuario** (ordenadas por riesgo):
 
-- Historias de usuario (3 a 5) y el primer encargo al agente en modo plan.
+**HU-1 · Recibir solicitudes claras**
+Como director de Escuela, quiero recibir de manera oportuna y diferenciada las solicitudes del proyecto Asíncrono, para que no se me traspapelen y poder identificarlas y atenderlas rápido.
+Criterios de aceptación:
+- Dado que creé una solicitud y elegí si es urgente o normal, cuando la guardo, entonces el director recibe un correo con un asunto que la identifica como del proyecto Asíncrono, la marca de urgente o normal, los certificados pedidos y el enlace a la solicitud.
+- Dado que creé una solicitud, cuando el correo no se puede enviar, entonces la solicitud queda guardada y veo el aviso "No se pudo enviar el correo", con un botón para reintentar y el enlace listo para copiar, por si lo mando yo.
+- Dado que al crear la solicitud marqué "Solicitar acceso a Canvas", cuando la guardo, entonces Fábrica recibe un segundo correo que dice qué curso y para quién es el acceso (para mí). Fábrica da el acceso en Canvas como hoy; el producto no se conecta a Canvas.
+Fuera de alcance de esta historia: recordatorios (van en HU-2); dar el acceso a Canvas desde el producto.
+
+**HU-2 · Recordatorio automático**
+Como coordinadora de Producción de Contenidos, quiero que se envíe un recordatorio automático para no perseguir a nadie y usar mi tiempo en otra cosa.
+Criterios de aceptación:
+- Dado que una solicitud lleva 1 día hábil sin abrirse, cuando se cumple ese día, entonces el director recibe un recordatorio con el mismo enlace y el contador de persecuciones sube en 1.
+- Dado que el director ya abrió la solicitud, cuando se cumple el día hábil, entonces no se manda recordatorio.
+- Dado que ya se mandaron 2 recordatorios y la solicitud sigue sin abrirse, cuando pasa otro día hábil, entonces no se manda un tercero automático; veo la solicitud marcada como "Sin respuesta tras 2 recordatorios" y un botón "Mandar recordatorio". Si lo aprieto, el director recibe el recordatorio y el contador de persecuciones sube en 1.
+- Dado que el recordatorio no se puede enviar, cuando falla, entonces veo el mismo aviso que en la HU-1, con el botón para reintentar y el enlace listo para copiar.
+Fuera de alcance de esta historia: recordatorios por Teams o WhatsApp; cambiar el número máximo de recordatorios automáticos (2).
+
+**HU-3 · Mi vista de progreso**
+Como coordinadora de Producción de Contenidos, quiero entrar y ver rápidamente el estatus y la respuesta de las solicitudes que he hecho, para no perder tiempo buscando entre correos y mensajes ni contando el tiempo de espera, y para saber si debo detonar nuevas acciones.
+Criterios de aceptación:
+- Dado que tengo solicitudes creadas, cuando entro, entonces veo una lista donde cada solicitud muestra: certificado, Escuela, urgente o normal, estatus (Enviada, Vista, Sin respuesta tras 2 recordatorios o Entregada), cuándo la vieron, días hábiles que quedan y número de persecuciones.
+- Dado que una solicitud está en "Sin respuesta tras 2 recordatorios" o tiene días negativos, cuando entro, entonces aparece arriba y resaltada, para saber que debo actuar.
+- Dado que una solicitud ya me llegó completa, cuando aprieto "Marcar como entregada" y pego el enlace a la carpeta de los archivos, entonces su estatus cambia a "Entregada", deja de contar días y Fábrica puede ver el enlace. El producto guarda solo el enlace, no los archivos.
+- Dado que todavía no he creado ninguna solicitud, cuando entro, entonces veo el mensaje "Aún no hay solicitudes" y un botón para crear la primera.
+Fuera de alcance de esta historia: que la Escuela marque "Entregada"; filtros y búsqueda; exportar a Excel.
+
+**HU-4 · Fábrica marca actualización**
+Como persona de Fábrica, quiero ver el enlace a los archivos que compartió la Escuela y marcar si se requiere actualizar la arquitectura, el contenido o los dos, con una nota, para que la Escuela se entere a tiempo de que debe actualizar la arquitectura, sin que la coordinadora tenga que llevar y traer el aviso.
+Criterios de aceptación:
+- Dado que una solicitud está "Entregada" y tiene enlace, cuando Fábrica entra, entonces ve el enlace a los archivos y puede marcar: actualizar arquitectura, actualizar contenido, los dos o ninguno, con una nota.
+- Dado que Fábrica marca "arquitectura" o "los dos", cuando guarda, entonces la Escuela recibe un correo con la nota y yo veo la marca en mi vista de progreso.
+- Dado que Fábrica marca solo "contenido", cuando guarda, entonces no se manda correo y yo veo la marca y la nota en mi vista.
+- Dado que Fábrica marca que se requiere actualizar algo pero no escribe la nota, cuando guarda, entonces ve el mensaje "Escribe qué hay que actualizar" y no se guarda.
+- Dado que el correo a la Escuela no se puede enviar, cuando falla, entonces aparece el mismo aviso de la HU-1, con el botón para reintentar.
+Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir los archivos dentro del producto; conectarse a SharePoint o Canvas.
+
+**Falta:** el primer encargo al agente en modo plan, pasar el PRD a su propio archivo y la pregunta de cierre.
 
 ---
 
@@ -154,8 +193,8 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 **Aprendí:** fuera de alcance es lo que no hago en estas 4 sesiones aunque sea buena idea; lo decido preguntando si sin eso todavía puedo medir. Contar días y registrar fechas es regla, no IA. El nombre y el correo del director son datos personales: se conectan, no se copian.
 **Me costó:** entender la sección 5 al principio (lo resolvimos con la analogía de la comida: decidir el menú y lo que no se cocina).
 **Duda para el facilitador:** sigue la del repo público. Nueva: ¿los días festivos cuentan como hábiles?
-**Commits:** f8beb54 (local, sin push).
-**Siguiente paso:** historias de usuario (3 a 5), empezando por la de Escuelas.
+**Commits:** f8beb54, 3c07a79 (locales, sin push).
+**Siguiente paso:** primer encargo al agente en modo plan y pasar el PRD a su archivo. HU-1 a HU-4 listas.
 **Retos completados:** —
 
 ### 2026-12-11 · Arranque
