@@ -1,84 +1,94 @@
-# PRD · Hoja de sesión (nombre provisional)
+# PRD · Banco de pruebas del recomendador de carreras (nombre provisional)
 
-**Autor:** EddEscamilla · **Versión:** 1.0 · **Fecha:** 2026-12-10 · **Sesión:** 1
+**Autor:** EddEscamilla · **Versión:** 2.0 · **Fecha:** 2026-12-11 · **Sesión:** 1 (rehecho)
+
+> La versión 1.0 (Hoja de sesión, 2026-12-10) se descartó: no era mi problema real de trabajo. Queda en el historial de Git (commit d3445a9).
 
 ---
 
 ## 1. Problema
 
-El líder de proyecto que presenta ante liderazgo pierde casi la mitad de la sesión porque liderazgo vuelve a discutir lo que ya estaba autorizado, en cada sesión de avances, hallazgos o autorización. Hoy lo resuelve con one pagers (solo en algunos proyectos) y una recapitulación lo más corta posible, y eso le cuesta 20 de 45 minutos de sesión, decisiones tomadas por presión de tiempo y hallazgos que no se alcanzan a presentar.
+Los estudiantes de preparatoria del taller de propósito de vida no se identifican con las carreras que les recomienda la web app al final del taller, porque las preguntas no exploran a fondo sus gustos e intereses y el documento de carreras tiene pocas opciones y se repiten. En el piloto 2026, 47 de 96 no se identificaron y solo 7 de 96 se identificaron mucho. Hoy lo cubre el acompañamiento de docentes y líderes de generación, pero 45 de 96 dicen haber tenido poco o ningún acompañamiento.
 
-**Dueño del problema:** líder de proyecto del área de diseño que presenta ante el equipo de liderazgo; también los otros equipos agendados en la misma sesión.
-**Evidencia:** sesión del piloto fase 1 (hace ~5 meses): 20 de 45 minutos en contexto ya autorizado; la fase 2 se autorizó porque se acabó el tiempo. Unas 5 sesiones así en 11 meses en este proyecto. Patrón observado en 5 años y comentado por personas de distintos puestos (por contar).
+**Dueño del problema:** diseñador líder del proyecto del taller de propósito de vida (área de diseño); lo sufren los estudiantes de preparatoria del taller.
+**Evidencia:** encuesta anónima del piloto (96 respuestas): 7 "me identifiqué mucho", 39 "algunas sí conectaron", 35 "no reflejaron del todo mis intereses", 12 "no me identifiqué", 3 "no consulté". Mejoras que más piden (agrupación aproximada): preguntas más a fondo sobre gustos (~10), más opciones y menos repetitivas (~9), explicación de las carreras (~8).
+**Por qué importa:** conectar propósito de vida y orientación vocacional es el objetivo del taller y una prioridad de la universidad.
 
 ## 2. Usuario
 
-**Primer usuario:** líder de proyecto que presenta ante liderazgo (yo).
-**Momento del día:** antes de la sesión, cuando ya tiene lista la presentación y espera su espacio en la agenda.
-**Qué sabe hacer:** maneja correo, Teams y herramientas de diseño; no programa.
+**Primer usuario:** diseñador líder del proyecto (yo).
+**Momento del día:** entre diciembre 2026 y enero 2027, mientras preparo la propuesta de cambios para la aplicación de agosto 2027.
+**Qué sabe hacer:** diseño y herramientas de diseño; puede cambiar las preguntas y el documento de carreras; no programa.
 
 ## 3. Propuesta
 
-La hoja de sesión permite que los asistentes reciban, antes de la sesión, lo ya autorizado del proyecto separado de lo que se va a discutir hoy, para que durante la sesión las dudas sean sobre los hallazgos, y las dudas del proceso previo se resuelvan con el líder en otro momento o por correo.
+El banco de pruebas me permite mejorar las preguntas que alimentan a la IA y el documento de carreras, probándolos con perfiles inventados para ver qué carreras salen a cada uno, y así saber antes de agosto si las recomendaciones son variadas y tienen sentido.
+
+**Para qué, de fondo:** ayudar a los estudiantes a conectar su propósito de vida con su vocación profesional.
 
 ## 4. Alcance (máximo 3 funciones)
 
-1. **Hacer la hoja** con tres partes: descripción del proyecto; momento en que se encuentra (con lo ya autorizado y su fecha); qué sigue (dónde se busca la participación de liderazgo y el contacto para dudas del proceso previo).
-2. **Pedir que se envíe** a los invitados antes de la sesión.
-3. **Imprimirla** para tenerla en papel durante la sesión.
+1. **Probar con perfiles inventados:** crear de 5 a 10 estudiantes ficticios muy distintos y correrlos con las preguntas y el documento, en la versión actual y en la nueva.
+2. **Comparar resultados:** ver lado a lado si con la versión nueva salen carreras más variadas, de más ramas y con sentido para cada perfil.
+3. **Rediseñar la pantalla de resultados:** cómo se ven y qué dicen las fichas de recomendación.
 
 ## 5. Fuera de alcance (mínimo 3)
 
-- No es un documento completo del proyecto.
-- No resuelve todas las dudas de alguien que no sabe nada del proyecto.
-- No gestiona reuniones: no agenda, no graba, no hace minutas. Solo da la información necesaria para un momento preciso.
+- No vamos a agregar información de universidades.
+- No vamos a usar datos reales de estudiantes: solo perfiles inventados.
+- No vamos a resolver el acompañamiento de docentes y líderes de generación.
+- No vamos a rediseñar el resto de la app (preguntas en pantalla, navegación, velocidad): solo la pantalla de resultados.
 
 ## 6. Métrica de éxito
 
 | Qué medimos | Hoy | Meta | Cuándo |
 |---|---|---|---|
-| Minutos de la sesión que se van en temas ya autorizados | 20 de 45 (piloto fase 1) | 5 o menos de 45 | Primera sesión con liderazgo en que se use la hoja (fecha por definir) |
+| Perfiles inventados (de 10) que reciben carreras de ramas distintas entre sí | Por medir con la versión actual | Por definir después de la primera medición | Enero 2027 |
+| % de estudiantes que no se identifican con sus recomendaciones | 49 % (47 de 96) | 30 % o menos | Encuesta de la aplicación de agosto 2027 |
 
 ## 7. Supuesto riesgoso
 
-**Creemos que** si liderazgo tiene a la mano lo ya autorizado, deja de rediscutirlo y permite avanzar.
-**Si es falso,** el problema no es de información sino de dinámicas entre áreas, y una hoja no lo resuelve.
-**Lo sabríamos porque** al mostrar lo ya autorizado siguen cuestionando otros temas que ya no hacen diferencia en el avance del proyecto.
+**Creemos que** la falla está en las preguntas y en el documento de carreras.
+**Si es falso,** la falla está en otra parte (acompañamiento, la materia, la propia app) y cambiar preguntas y documento no mueve el número.
+**Lo sabríamos porque** con los perfiles inventados las recomendaciones actuales ya salen variadas, o porque en agosto el % que no se identifica no baja.
+
+**Riesgo de medición:** en agosto también se quita la IA de la redacción del propósito de vida; si el número mejora, no sabremos del todo cuál de los dos cambios lo causó.
 
 ## 8. IA, regla o híbrido
 
-**Decisión:** pendiente, se decide con `/ia-o-regla`.
-**Por qué:** —
+**Decisión:** pendiente, se decide con `/ia-o-regla` (sesión 2).
+**Lo que ya sabemos:** el recomendador actual usa IA: recibe las respuestas del estudiante y el documento de carreras, y devuelve las recomendaciones.
 
 ## 9. Riesgos
 
 | Riesgo | Tipo | Mitigación |
 |---|---|---|
-| Liderazgo no abre el correo e ignora la hoja impresa en la sesión | adopción | Decirlo en voz alta al inicio: "lo previo ya se vio, lo relevante es lo último"; probarlo sin producto en la sesión de hallazgos de la fase 2 |
-| La información del proyecto incluye datos internos o de personas que no deben ir al repositorio | datos | El repo solo guarda código y plantilla; para probar se usan datos de prueba inventados *(propuesto por el mentor)* |
-| Que la hoja se vea bien en pantalla pero mal al imprimirla | técnico | Probar la impresión desde la primera versión *(propuesto por el mentor)* |
+| La propuesta no se aprueba para agosto | adopción | Presentarla con la comparación entre versión actual y nueva, no solo con una opinión |
+| Los perfiles inventados no se parecen a estudiantes reales | datos | Basarlos en los patrones de la encuesta anónima (gustos, intereses, lo que más influye) *(propuesto por el mentor)* |
+| No se puede correr la IA del recomendador fuera de la app para probar | técnico | Averiguar en la sesión 2 cómo se llama hoy a la IA; si no se puede, reproducir la llamada con las mismas instrucciones *(propuesto por el mentor)* |
+| El documento interno de carreras no puede ir al repositorio | datos | Confirmar con el área; si no, usar una versión de prueba con carreras de ejemplo *(propuesto por el mentor)* |
 
 ---
 
 ## Historias de usuario
 
-**HU-1 · Llenar la hoja con lo ya autorizado**
-Como líder de proyecto, quiero llenar la descripción, el momento del proyecto con lo ya autorizado y su fecha, y qué sigue, para que liderazgo vea qué está cerrado y qué se decide hoy.
-- Dado que llené las tres partes, cuando reviso la hoja, entonces lo autorizado aparece separado de "qué sigue", cada punto con su fecha.
-- Dado que dejé vacía una de las tres partes, cuando intento terminar la hoja, entonces se me avisa qué parte falta.
-- Fuera de alcance: plantillas distintas por tipo de proyecto.
+**HU-1 · Correr un perfil inventado**
+Como diseñador del proyecto, quiero capturar un perfil inventado (respuestas y propósito de vida) y ver qué carreras le recomienda la versión actual, para medir cómo se comporta el recomendador sin usar datos de estudiantes.
+- Dado un perfil inventado completo, cuando lo corro, entonces veo la lista de carreras recomendadas para ese perfil.
+- Dado un perfil al que le faltan respuestas, cuando intento correrlo, entonces se me dice qué falta y no se corre.
+- Fuera de alcance: cargar respuestas reales de estudiantes.
 
-**HU-2 · Pedir el envío a los invitados**
-Como líder de proyecto, quiero pedir que la hoja se envíe a los invitados antes de la sesión, para que lleguen sabiendo qué ya se autorizó.
-- Dado que la hoja está completa, cuando pido el envío, entonces obtengo algo listo para mandar (enlace o texto) que el organizador puede reenviar.
-- Dado que la hoja está incompleta, cuando pido el envío, entonces no se genera y se me dice qué falta.
-- Fuera de alcance: enviar correos automáticamente o conectarse con Teams.
+**HU-2 · Comparar versión actual y nueva**
+Como diseñador del proyecto, quiero correr los mismos perfiles con la versión actual y con mi versión nueva de preguntas y documento, y verlas lado a lado, para tener evidencia de si la nueva da carreras más variadas.
+- Dado que corrí los perfiles con las dos versiones, cuando abro la comparación, entonces veo por perfil las carreras de cada versión y cuántas ramas distintas aparecen.
+- Dado que un perfil solo se corrió en una versión, cuando abro la comparación, entonces se marca como incompleto en lugar de compararlo.
+- Fuera de alcance: medir la opinión de estudiantes reales.
 
-**HU-3 · Imprimir la hoja**
-Como líder de proyecto, quiero imprimir la hoja en una sola página, para que cada asistente la tenga en papel durante la sesión.
-- Dado que la hoja está completa, cuando la imprimo, entonces cabe en una página y se leen las tres partes.
-- Dado que el contenido no cabe en una página, cuando la imprimo, entonces se me avisa antes de imprimir que debo recortar.
-- Fuera de alcance: diseños o formatos distintos para imprimir.
+**HU-3 · Pantalla de resultados rediseñada**
+Como diseñador del proyecto, quiero ver las recomendaciones de un perfil en una pantalla de resultados rediseñada, para probar cómo recibiría el estudiante sus fichas de carrera.
+- Dado un perfil con recomendaciones, cuando abro su pantalla de resultados, entonces cada carrera aparece en una ficha con su nombre y por qué se le recomienda.
+- Dado un perfil sin recomendaciones, cuando abro su pantalla de resultados, entonces veo un mensaje claro en lugar de una pantalla vacía.
+- Fuera de alcance: información de universidades y el resto de la app.
 
 ---
 

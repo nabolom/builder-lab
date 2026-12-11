@@ -78,7 +78,29 @@
 
 <!-- Lo llena /problematiza. -->
 
-### Hipótesis (2026-12-10)
+### Hipótesis vigente (2026-12-11) · Recomendador de carreras
+
+**Creemos que** los estudiantes de preparatoria del taller de propósito de vida tienen un problema de **recomendaciones de carrera con las que no se identifican**
+**cuando** reciben su reporte al final del taller (piloto 2026; siguiente aplicación: agosto 2027)
+**y hoy lo resuelven con** el acompañamiento de docentes y líderes de generación (pero 45 de 96 dicen haber tenido poco o ningún acompañamiento),
+**lo que le cuesta** al taller su objetivo con casi la mitad del grupo: 47 de 96 no se identificaron (35 "no reflejaron del todo", 12 "no me identifiqué") y solo 7 de 96 se identificaron mucho.
+
+**Si le damos** preguntas más a fondo sobre gustos e intereses (ingredientes) y un documento de carreras con más opciones y más ramas (recetario), probados antes con perfiles inventados,
+**esperamos que** los estudiantes reciban recomendaciones variadas que sí reconocen como suyas
+**y lo mediremos con**: (1) antes de enero, con 10 perfiles inventados muy distintos, cuántos reciben carreras de ramas distintas (hoy: por medir); (2) en agosto 2027, el % que no se identifica: de 49 % a 30 % o menos (umbral confirmado 2026-12-11).
+
+**El supuesto más riesgoso es** que la falla está en las preguntas y en el documento de carreras, y no en otra parte (acompañamiento, la materia, la propia app).
+**Lo consideraríamos falso si** con preguntas y documento nuevos, el % que no se identifica en agosto no baja, o si con los perfiles inventados las recomendaciones ya salen variadas hoy.
+
+**Riesgo de medición:** en agosto también se quita la IA de la redacción del propósito; si mejora, no sabremos del todo cuál de los dos cambios lo causó.
+
+**Evidencia:** encuesta anónima del piloto (96 respuestas). Mejoras que más piden (agrupación del mentor, aproximada): preguntas más a fondo sobre gustos (~10), más opciones y menos repetitivas (~9), explicación de carreras y universidades (~8).
+
+**Veredicto:** SE CAMBIA el problema (ver hipótesis descartada abajo).
+
+### Hipótesis descartada (2026-12-10) · Sesiones con liderazgo
+
+**Por qué se descartó:** al revisar el PRD, no era mi problema real de trabajo.
 
 **Creemos que** quien lidera un proyecto y presenta ante liderazgo (y los equipos que comparten la sesión) tiene un problema de **tiempo perdido rediscutiendo lo que ya estaba autorizado**
 **cuando** presenta avances, hallazgos o pide autorización: en mi proyecto, unas 5 sesiones en 11 meses; el patrón lo he visto en 5 años y en personas de distintos puestos
@@ -102,18 +124,31 @@
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
+- Archivo: `prds/EddEscamilla.md` · versión 1.0 · 2026-12-10
+- Pull request: https://github.com/nabolom/builder-lab/pull/9
+- Pendiente: sección 8 (IA, regla o híbrido) con `/ia-o-regla` en la sesión 2.
+
 ---
 
 ## Entradas
 
-### 2026-12-10 · Arranque (práctica entre sesiones 1 y 2)
+### 2026-12-11 · Cambio de problema (en curso)
 
-**Hice:** Corrí `/arranque`. RESULTADO: TODO LISTO (12 revisiones). El mentor se actualizó solo a 2.1.337.
-**Aprendí:** Nada nuevo en esta parte.
-**Me costó:** Nada.
+**Hice:** Al revisar el PRD me di cuenta de que la idea de las sesiones con liderazgo no es mi problema real. Empiezo de nuevo con mi problema real: el recomendador de carreras del taller de propósito de vida (piloto en prepa) no está funcionando como buscamos.
+**Evidencia:** encuesta a todo el piloto: de 96 respuestas, 46 sí se identificaron con sus recomendaciones, 47 no del todo o no, 3 no respondieron.
+**Contexto:** la recomendación llega al final del taller y es una herramienta para más adelante; docentes y líderes de generación acompañan y hoy hablan con quien no se identifica. Es la primera vez que se implementa.
+**Pendiente:** decidir qué hacer con el PR #9 (PRD anterior). El brief de IA del PRD anterior queda en pausa.
+**Aprendí:** El problema que dolió primero no siempre es el que se elige por puntaje; hay que contrastar la idea con el trabajo real.
+
+### 2026-12-10 · Práctica entre sesiones 1 y 2
+
+**Hice:** `/arranque` (TODO LISTO, 12 revisiones), `/problematiza` y `/prd`. Primer commit y primer pull request.
+**Aprendí:** El problema real no era recapitular sino rediscutir lo ya autorizado. Qué son una rama, un commit y un pull request.
 **Duda para el facilitador:** Ninguna.
-**Commits:** Ninguno todavía (la bitácora aún no está en el historial de Git).
-**Siguiente paso:** `/prd` con la hipótesis nueva.
+**Commits:** d3445a9 "docs: PRD inicial y bitácora de EddEscamilla" · PR #9.
+**Siguiente paso:** Esperar la revisión del PR #9. En la sesión 2: `/ia-o-regla` para la sección 8 del PRD. Antes de esa sesión, si toca, probar en la sesión de hallazgos de la fase 2 la versión sin producto y medir los minutos.
+**Me costó:** Las preguntas abstractas (qué número cambia, qué dejaría de hacer); con ejemplos concretos salieron.
+**Nota:** El filtro de seguridad de Claude Code bloqueó el `git push` del mentor; lo corrí yo con `!`.
 **Avance:** `/problematiza` completo. La idea SE CAMBIA: el problema no es recapitular, es rediscutir lo ya autorizado (lo leen en el one pager y aun así lo discuten).
 **Retos completados:** Ninguno todavía.
 
