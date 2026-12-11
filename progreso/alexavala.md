@@ -79,12 +79,22 @@ Enlace: `prds/alexavala.md` · Versión 1.0 · 2026-12-11. PR: https://github.co
 
 ## Entradas
 
-### 2026-12-11 · Sesión 1 (hecho durante el tiempo de sesión 2, con permiso)
+### 2026-12-11 · Cierre de práctica
+
+**Hice:** completé la hipótesis, el PRD y el PR del "Filtro de atribución de leads" (PR #12, abierto, sin merge todavía).
+**Aprendí:** saber qué se va a medir, con base en el deck, aunque la cifra real siga pendiente.
+**Me costó:** entender la secuencia de Git (rama, commit, push, PR) — costó, pero quedó resuelto corriendo los comandos juntos.
+**Duda para el facilitador:** ninguna.
+**Commits:** bee10d7, 2ee26e6.
+**Siguiente paso:** escribir y mandar un correo pidiendo datos más concretos (acceso a Salesforce/Power BI o cifras reales) para la auditoría.
+**Retos completados:** ninguno.
+
+### 2026-12-11 · Sesión 1 (durante el tiempo de puesta al día de la sesión 2)
 
 **Hice:** arranque del repo, `/problematiza` e `/prd` para "Filtro de atribución de leads".
 **Aprendí:** el problema todavía no tiene evidencia propia (solo deck ejecutivo + instrucción verbal del líder); el periodo de conteo (año natural vs. ciclo) es un problema distinto al de atribución, y no hay que mezclarlos.
 **Me costó:** no saltarme `/problematiza` cuando sentía que ya tenía el problema claro — faltaba el supuesto riesgoso y el criterio de muerte.
-**Duda para el facilitador:** ¿cómo pedir acceso a Salesforce y Power BI para hacer la auditoría de datos? ¿Quién define el umbral final (hoy 5% es provisional)?
+**Duda para el facilitador:** Acceso a Salesforce y Power BI para la auditoría; confirmar con mi líder que el canal nuevo es Mi Propósito App y el umbral del criterio de muerte.
 **Commits:** pendiente (PRD aún no subido).
 **Siguiente paso:** conseguir acceso a Salesforce/Power BI y auditar una muestra real de al menos 3 canales del último mes.
 **Retos completados:** ninguno todavía — fui directo a `/problematiza` y `/prd` por presión de tiempo de la sesión 2.
