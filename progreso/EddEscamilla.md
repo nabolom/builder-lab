@@ -137,7 +137,10 @@
 **Hice:** Al revisar el PRD me di cuenta de que la idea de las sesiones con liderazgo no es mi problema real. Empiezo de nuevo con mi problema real: el recomendador de carreras del taller de propósito de vida (piloto en prepa) no está funcionando como buscamos.
 **Evidencia:** encuesta a todo el piloto: de 96 respuestas, 46 sí se identificaron con sus recomendaciones, 47 no del todo o no, 3 no respondieron.
 **Contexto:** la recomendación llega al final del taller y es una herramienta para más adelante; docentes y líderes de generación acompañan y hoy hablan con quien no se identifica. Es la primera vez que se implementa.
-**Pendiente:** decidir qué hacer con el PR #9 (PRD anterior). El brief de IA del PRD anterior queda en pausa.
+**Avance:** `/problematiza` y `/prd` rehechos con el problema real. PRD 2.0 en `prds/EddEscamilla.md` (commit 3e226cf); el PR #9 quedó actualizado con título y descripción nuevos.
+**Avance 2:** `/ia-o-regla`: IA para recomendar (explica el porqué de cada carrera), regla para comparar y mostrar. Prompt de sistema v1 y mensaje de error escritos en la sección 8 del PRD. Aprendí, con un caso anónimo, que la IA actual deja fuera el propósito cuando hay un gusto fuerte.
+**Siguiente paso:** Confirmar con mi área si el documento interno de carreras puede ir al repositorio. Luego, el primer encargo al agente en modo plan con base en HU-1.
+**Duda para el facilitador:** Elegí IA sola en vez de híbrido; revisar con el banco de pruebas si aparecen recomendaciones que ignoran el propósito.
 **Aprendí:** El problema que dolió primero no siempre es el que se elige por puntaje; hay que contrastar la idea con el trabajo real.
 
 ### 2026-12-10 · Práctica entre sesiones 1 y 2

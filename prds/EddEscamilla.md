@@ -56,8 +56,22 @@ El banco de pruebas me permite mejorar las preguntas que alimentan a la IA y el 
 
 ## 8. IA, regla o híbrido
 
-**Decisión:** pendiente, se decide con `/ia-o-regla` (sesión 2).
-**Lo que ya sabemos:** el recomendador actual usa IA: recibe las respuestas del estudiante y el documento de carreras, y devuelve las recomendaciones.
+**Decisión (2026-12-11):** IA para recomendar; regla para comparar y para mostrar.
+**Por qué:** pasar del propósito de vida (lenguaje libre) a carreras requiere entender lo que el estudiante quiso decir; ninguna lista fija cubre todas las formas de escribirlo. Elijo IA sola porque explica el porqué de cada recomendación.
+
+**Qué hace la IA:** recomendar carreras del documento a partir de las respuestas y el propósito de vida del perfil, y explicar para cada una por qué se recomienda.
+**Qué recibe:** respuestas del perfil inventado (gustos, habilidades, intereses), su propósito de vida y el documento de carreras.
+**Qué devuelve:** carreras recomendadas, cada una con su explicación.
+**Prompt de sistema (v1):**
+> Eres un orientador vocacional para estudiantes de preparatoria. Lee el propósito de vida del estudiante y sus gustos, habilidades e intereses, y recomienda 3 carreras que estén en el documento de carreras. Cada recomendación debe conectar su propósito con al menos uno de sus gustos, y debes explicar esa conexión en una o dos frases sencillas. Si ninguna carrera del documento conecta las dos cosas, no inventes una: escribe "No encontré una carrera que conecte tu propósito con tus gustos; platícalo con tu líder de generación".
+
+**Qué ve el usuario si el modelo falla** (no responde, tarda demasiado o el servicio está caído): el mensaje "Por ahora no puedo encontrar una recomendación, intentemos de nuevo de otra forma" y un botón **Intentar de nuevo**. No se ofrece ayuda de IA para redactar el propósito (se quita en agosto).
+
+**Comparar (regla):** contar por perfil cuántas ramas distintas aparecen en cada versión.
+**Mostrar (regla):** pintar cada recomendación como ficha con nombre y explicación; si no hay recomendaciones, mostrar un mensaje claro.
+
+**Caso que motivó la decisión (perfil anónimo, sin datos reales):** propósito sobre educación en zonas rurales; un gusto por la aviación en otra parte de sus respuestas; la IA recomendó solo carreras de aviación y salud. Los gustos pesaron más que el propósito.
+**Alternativa considerada:** híbrido (una regla rechaza recomendaciones que no expliquen su conexión con el propósito y con un gusto, o que no estén en el documento). Se descartó por ahora; se revisa si en el banco de pruebas aparecen recomendaciones que ignoran el propósito.
 
 ## 9. Riesgos
 
