@@ -10,7 +10,7 @@
 - **Área:** innovación
 - **Sistema:** macOS
 - **Nivel con la terminal:** (c) la uso de vez en cuando
-- **Sesión actual:** 1
+- **Sesión actual:** 2
 - **Mi producto (nombre provisional):** Programación académica
 
 ---
@@ -119,9 +119,26 @@
 
 <!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
 
+[`prds/irmagzz.md`](../prds/irmagzz.md) · versión 1.0 · 2026-12-11 · rama `prd/irmagzz`.
+
+- **Alcance (3):** abrir periodo y capturar demanda (alumnos, certeza, turno) · proponer grupos con parámetros ajustables · confirmar grupos con los campus (incluye recordatorios automáticos, en riesgo de tiempo).
+- **Fuera:** horario y aulas multicampus (siguiente fase, antes de marzo 2027), inscripción, sistema escolar, carga directa de dirección nacional.
+- **Métrica principal:** 26 de 31 campus capturan antes de la fecha límite; 15 de 31 sin recordatorio humano.
+- **IA, regla o híbrido:** por decidir en /ia-o-regla.
+
 ---
 
 ## Entradas
+
+### 2026-12-11 · Sesión 1 → 2 · /arranque y /prd
+
+**Hice:** /arranque (12 de 12 en verde). Busqué un PRD que creía hecho: no estaba en el repo ni en la laptop. Lo rehice con /prd: 10 secciones, 5 historias de usuario, rama `prd/irmagzz`.
+**Aprendí:** el alcance tiene máximo 3 funciones; reorganizarlas por el ciclo del periodo (capturar → proponer → confirmar) me dejó meter todo sin pasarme. Horarios partido en dos: turno compatible ahora (regla), recomendación de horario y aulas después. Ordenar historias por riesgo, no por facilidad.
+**Me costó:** decidir el primer usuario (quedó la Líder de Operación Multicampus; los directores de campus son el usuario clave del supuesto). Dejar cosas fuera.
+**Duda para el facilitador:** ¿cuánto tiempo extra fuera de sesiones requiere llegar al Demo Day con las 5 historias? Estimarlo por historia.
+**Commits:** rama `prd/irmagzz`, PR #19. /revisa-pr: PASA (6 de 6; permisos n/a). Expliqué por qué HU-1 va antes que HU-4: ordenar por riesgo de adopción, no por complejidad.
+**Siguiente paso:** merge del PR #19 y luego /ia-o-regla (sesión 2).
+**Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · /problematiza
 
