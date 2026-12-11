@@ -68,7 +68,7 @@ sesión de seguimiento, sin abrir documentos de Word ni revisar transcripciones 
 |---|---|---|
 | HU-1 · Minuta | Híbrido | La IA propone acuerdos y asistentes; la regla valida; la persona revisa la redacción |
 | HU-2 · Correo | Regla | Plantilla con los datos de la minuta revisada |
-| HU-3 · Estado | Regla + persona | La persona marca el estado y la razón si está atorado; la regla calcula "vencido" |
+| HU-3 · Estado | Regla + persona | La persona marca el estado y la razón si está atorado; la regla calcula la alerta "vencido" |
 | HU-4 · Reporte | Regla | Junta hitos, acuerdos, estados y razones en bloques fijos |
 
 **Qué hace la IA:** extraer acuerdos y asistentes de una transcripción.
@@ -76,7 +76,15 @@ sesión de seguimiento, sin abrir documentos de Word ni revisar transcripciones 
 **Qué devuelve:** lista de acuerdos con redacción, responsable y fecha, y lista de asistentes. Si un dato no se dijo, lo deja vacío; nunca lo rellena.
 **Qué valida la regla:** que cada acuerdo tenga redacción no vacía, responsable y una fecha válida. Si falta algo, lo marca "falta información".
 
-**Regla de vencido:** un acuerdo está vencido si su fecha ya pasó y su estado no es "cumplido".
+**Alerta de vencido:** no es un estado. El estado (cumplido, pendiente, atorado) lo marca la persona; la alerta la calcula el producto: aparece si la fecha del acuerdo ya pasó y su estado no es "cumplido".
+
+Casos de prueba (resueltos a mano, con hoy = 11 de diciembre):
+
+| Fecha del acuerdo | Estado | ¿Alerta de vencido? |
+|---|---|---|
+| 5 de diciembre | pendiente | sí |
+| 5 de diciembre | cumplido | no |
+| 18 de diciembre | atorado | no (aparece en problemas por estar atorado) |
 
 ## 9. Riesgos
 
@@ -105,7 +113,7 @@ Como líder de transferencia, quiero que el producto redacte el correo con el ta
 **HU-3 · Marcar el estado de los acuerdos**
 Como líder de transferencia, quiero marcar cada acuerdo como cumplido, pendiente o atorado durante la sesión de seguimiento para que el reporte muestre dónde se atora la transferencia.
 - Dado que hay acuerdos guardados de sesiones anteriores de un proyecto, cuando el líder de transferencia abre el proyecto en la sesión de seguimiento, entonces ve los acuerdos abiertos y puede marcar cada uno como cumplido, pendiente o atorado.
-- Dado que un acuerdo ya pasó su fecha y sigue sin marcar como cumplido, cuando el líder abre el proyecto, entonces el acuerdo aparece señalado como "vencido".
+- Dado que un acuerdo ya pasó su fecha y sigue sin marcar como cumplido, cuando el líder abre el proyecto, entonces el acuerdo conserva su estado y muestra además la alerta "vencido".
 - Dado que el líder marca un acuerdo como atorado, cuando lo guarda, entonces el producto le pide una línea con la razón y no guarda el estado sin ella.
 - Fuera de alcance: que los equipos operativos marquen sus propios acuerdos; revisar correos u otros medios para cambiar el estado.
 

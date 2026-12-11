@@ -195,5 +195,6 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 
 **Hice:** decidí IA, regla o híbrido para las 4 historias. Solo HU-1 usa IA (híbrido); correo, estado y reporte son regla.
 **Aprendí:** si una regla resuelve la tarea, gana la regla. La razón de un atorado la escribo yo para que la IA no invente frente a los directores.
-**Siguiente paso:** resolver a mano tres casos de prueba de la regla de "vencido".
+**Después:** "vencido" quedó como alerta, no como estado. Resolví a mano los tres casos de prueba (bien, incluido el de atorado sin vencer).
+**Siguiente paso:** esperar la revisión del PR #16; cerrar con /cierre-semana.
 
