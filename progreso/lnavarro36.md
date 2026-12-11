@@ -188,5 +188,6 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 **Hice:** PRD de una página con 4 fuera de alcance y 4 historias de usuario con criterios de error.
 **Aprendí:** el reporte necesita el estado de cada acuerdo, y nadie lo marcaba: lo marca el líder de transferencia (HU-3). Los hitos vienen del plan, no de las transcripciones.
 **Duda abierta:** IA, regla o híbrido para cada parte (va en /ia-o-regla).
-**Siguiente paso:** primer commit y pull request del PRD y la bitácora.
+**Commits:** PRD y bitácora en el PR #16 (https://github.com/nabolom/builder-lab/pull/16).
+**Siguiente paso:** que el facilitador revise el PR #16; después, /ia-o-regla.
 
