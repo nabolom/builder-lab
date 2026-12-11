@@ -187,6 +187,16 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 
 -->
 
+### 2026-12-11 · Sesión 2 · R0b
+
+**Hice:** reto R0b. Definí las 3 pantallas en `docs/pantallas.md` de mi repo de producto: 1) Mi vista de progreso (inicio), 2) Crear solicitud, 3) Revisión de Fábrica, cada una con qué se ve, qué se hace y estados vacío, cargando y error. Rama docs/pantallas, commit eeec484 y pull request #1: https://github.com/angelabeltranc/Angela-Beltran/pull/1
+**Aprendí:** una pantalla se define por lo que la persona hace en ella; un archivo nuevo necesita `git add` antes del commit. Aclaré quién da qué: la arquitectura la da la Escuela; el contenido (acceso al curso original en Canvas y archivos) lo da Fábrica.
+**Me costó:** —
+**Duda para el facilitador:** —
+**Commits:** eeec484 (repo de producto).
+**Siguiente paso:** corregir el PRD con lo aprendido: sección 1 (la arquitectura se pide a Escuelas y el contenido a Fábrica), alcance 1 y HU-1 (el correo a Fábrica pide acceso a Canvas y archivos del contenido), y el director guardado por Escuela.
+**Retos completados:** R0, R0b
+
 ### 2026-12-11 · Sesión 2 · R0
 
 **Hice:** reto R0. Cloné mi repo de producto (privado, desde la plantilla builder-producto): https://github.com/angelabeltranc/Angela-Beltran en `~/dev`, corrí `npm install` y encendí el producto solo para mi laptop (`npm run dev -- -H localhost`). Abrieron `localhost:3000` ("Mi producto") y `localhost:3000/api/saludo` ("La conexión funciona"). Capturas guardadas en mi laptop, fuera del repo.
