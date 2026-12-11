@@ -73,7 +73,7 @@
 
 ## PRD
 
-Enlace: `prds/alexavala.md` · Versión 1.0 · 2026-12-11. (Enlace al PR pendiente de agregar cuando se abra.)
+Enlace: `prds/alexavala.md` · Versión 1.0 · 2026-12-11. PR: https://github.com/nabolom/builder-lab/pull/12
 
 ---
 
