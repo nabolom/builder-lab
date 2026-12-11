@@ -130,6 +130,16 @@
 
 ## Entradas
 
+### 2026-12-11 · Cierre del bloque (sesión 1 completa)
+
+**Hice:** mi PRD y lo subí a main (PR #19, merge hecho por mí).
+**Aprendí:** sé que quiero hacer algo complejo, pero no se puede todo al mismo tiempo: lo partí en niveles (3 funciones ahora; horario, aulas y recomendación en la siguiente fase, antes de marzo 2027).
+**Me costó:** definir los distintos niveles del proyecto. Se destrabó al separar alcance y siguiente fase.
+**Duda para el facilitador:** ninguna nueva (sigue abierta la estimación de tiempo por historia para el Demo Day).
+**Commits:** 9c69e83, 79488a8, a0aff3e (merge 4cd4f75).
+**Siguiente paso:** /ia-o-regla (sesión 2).
+**Retos completados:** ninguno.
+
 ### 2026-12-11 · Sesión 1 → 2 · /arranque y /prd
 
 **Hice:** /arranque (12 de 12 en verde). Busqué un PRD que creía hecho: no estaba en el repo ni en la laptop. Lo rehice con /prd: 10 secciones, 5 historias de usuario, rama `prd/irmagzz`.
