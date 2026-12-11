@@ -187,6 +187,16 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 
 -->
 
+### 2026-12-11 · Cierre de práctica · Sesiones 1 y 2
+
+**Hice:** terminar mi PRD (v1.1, PR #14 en builder-lab) y ver mi producto corriendo en mi laptop (retos R0 y R0b; 3 pantallas en el PR #1 de mi repo de producto). También corregí pantalla 1 con persecuciones por Escuela y Fábrica (057dc11).
+**Aprendí:** fuera de alcance es lo que no hago en estas 4 sesiones aunque sea buena idea: si no hace falta para medir, es un plus.
+**Me costó:** entender fuera de alcance; lo destrabó la analogía de la comida (decidir el menú y lo que no se cocina).
+**Duda para el facilitador:** ninguna nueva. Siguen abiertas: el repo público (decidí subir el PR #14) y la vulnerabilidad de next@15.1.0 en la plantilla builder-producto.
+**Commits:** builder-lab 9a3faf4 y anteriores (PR #14 abierto); Angela-Beltran eeec484 y 057dc11 (PR #1 abierto).
+**Siguiente paso:** reto R1 · El recorrido de un clic (20 minutos).
+**Retos completados:** R0, R0b
+
 ### 2026-12-11 · PRD · Versión 1.1
 
 **Hice:** corregí el PRD con lo aprendido al definir pantallas: la arquitectura se pide a Escuelas y el contenido (acceso al curso original en Canvas y archivos) a Fábrica; las 4 persecuciones de la línea base fueron a Escuelas; los recordatorios aplican también a Fábrica con contadores separados; el director queda guardado por Escuela. Orden para recortar si falta tiempo: primero el aviso de arquitectura (HU-4), después los recordatorios a Fábrica.
