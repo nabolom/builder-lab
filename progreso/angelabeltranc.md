@@ -196,6 +196,7 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Commits:** builder-lab 9a3faf4 y anteriores (PR #14 abierto); Angela-Beltran eeec484 y 057dc11 (PR #1 abierto).
 **Siguiente paso:** reto R1 · El recorrido de un clic (20 minutos).
 **Retos completados:** R0, R0b
+**Revisión del PR #14 (/revisa-pr):** PASA. Secretos ✅, datos personales ✅, permisos n/a, alcance ✅, funciona ✅, se entiende ✅. El facilitador me autorizó a hacer el merge yo misma.
 
 ### 2026-12-11 · PRD · Versión 1.1
 
