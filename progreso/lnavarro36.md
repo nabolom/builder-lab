@@ -164,24 +164,22 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 
 -->
 
-### 2026-12-11 · Arranque
+### 2026-12-11 · Cierre de sesión 1
 
-**Hice:** /arranque en macOS. 12 de 12 revisiones en verde.
-**Resultado:** RESULTADO: TODO LISTO (git 2.50.1, node v26.14.0, npm 11.21.3, gh 2.106.1 con sesión de lnavarro36, Claude Code 2.1.345, VS Code, repo y remote correctos, .env bloqueado).
-**Siguiente paso:** llenar nombre, área y sesión actual en la ficha.
+**Hice:** toda la sesión 1 en un día: arranque, /idea, /problematiza, PRD de una página con 4 historias, /ia-o-regla y mi primer pull request.
+**Aprendí:** avancé yo sola con todo el PRD; me retó mucho pero lo logré. Ya le entendí a la terminal.
+**Me costó:** entender por qué no podía instalar el mentor. Lo destrabé usando la terminal normal; Warp no lo logré usar.
+**Duda para el facilitador:** ¿vale la pena usar Warp en el programa o basta con la terminal normal? (no bloquea)
+**Commits:** 58e6583, 8efd11b, 7841945, 69db49d (PR #16, abierto, sin revisión)
+**Siguiente paso:** cuando el facilitador comente el PR #16, leer los comentarios y resolverlos con el mentor.
+**Retos completados:** ninguno
 
-### 2026-12-11 · Sesión 1 · /idea
+### 2026-12-11 · Sesión 1 · /ia-o-regla
 
-**Hice:** 5 problemas en bruto con 3 lentes, filtro de 3 preguntas, puntuación. Elegí el 1 (seguimiento de acuerdos de transferencia, 18 puntos).
-**Aprendí:** separar problemas que parecen iguales (minutas de transferencia ≠ minutas del comité directivo) y descartar los que no están en mis manos.
-**Siguiente paso:** /problematiza sobre el problema 1.
-
-### 2026-12-11 · Sesión 1 · /problematiza
-
-**Hice:** 13 preguntas en 4 tramos. Hipótesis escrita con métrica (reporte usado en ≥ 3 de 5 sesiones con directores) y criterio de muerte (≤ 1 de 5).
-**Aprendí:** un supuesto riesgoso es el que más importa y del que menos pruebas tengo; el producto es para quien da seguimiento, no para los equipos (por lo que pasó con Planner y Excel).
-**Estado de la idea:** se reduce, al reporte quincenal de avance.
-**Siguiente paso:** /prd.
+**Hice:** decidí IA, regla o híbrido para las 4 historias. Solo HU-1 usa IA (híbrido); correo, estado y reporte son regla.
+**Aprendí:** si una regla resuelve la tarea, gana la regla. La razón de un atorado la escribo yo para que la IA no invente frente a los directores.
+**Después:** "vencido" quedó como alerta, no como estado. Resolví a mano los tres casos de prueba (bien, incluido el de atorado sin vencer).
+**Siguiente paso:** esperar la revisión del PR #16; cerrar con /cierre-semana.
 
 ### 2026-12-11 · Sesión 1 · /prd
 
@@ -191,10 +189,21 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 **Commits:** PRD y bitácora en el PR #16 (https://github.com/nabolom/builder-lab/pull/16).
 **Siguiente paso:** que el facilitador revise el PR #16; después, /ia-o-regla.
 
-### 2026-12-11 · Sesión 1 · /ia-o-regla
+### 2026-12-11 · Sesión 1 · /problematiza
 
-**Hice:** decidí IA, regla o híbrido para las 4 historias. Solo HU-1 usa IA (híbrido); correo, estado y reporte son regla.
-**Aprendí:** si una regla resuelve la tarea, gana la regla. La razón de un atorado la escribo yo para que la IA no invente frente a los directores.
-**Después:** "vencido" quedó como alerta, no como estado. Resolví a mano los tres casos de prueba (bien, incluido el de atorado sin vencer).
-**Siguiente paso:** esperar la revisión del PR #16; cerrar con /cierre-semana.
+**Hice:** 13 preguntas en 4 tramos. Hipótesis escrita con métrica (reporte usado en ≥ 3 de 5 sesiones con directores) y criterio de muerte (≤ 1 de 5).
+**Aprendí:** un supuesto riesgoso es el que más importa y del que menos pruebas tengo; el producto es para quien da seguimiento, no para los equipos (por lo que pasó con Planner y Excel).
+**Estado de la idea:** se reduce, al reporte quincenal de avance.
+**Siguiente paso:** /prd.
 
+### 2026-12-11 · Sesión 1 · /idea
+
+**Hice:** 5 problemas en bruto con 3 lentes, filtro de 3 preguntas, puntuación. Elegí el 1 (seguimiento de acuerdos de transferencia, 18 puntos).
+**Aprendí:** separar problemas que parecen iguales (minutas de transferencia ≠ minutas del comité directivo) y descartar los que no están en mis manos.
+**Siguiente paso:** /problematiza sobre el problema 1.
+
+### 2026-12-11 · Arranque
+
+**Hice:** /arranque en macOS. 12 de 12 revisiones en verde.
+**Resultado:** RESULTADO: TODO LISTO (git 2.50.1, node v26.14.0, npm 11.21.3, gh 2.106.1 con sesión de lnavarro36, Claude Code 2.1.345, VS Code, repo y remote correctos, .env bloqueado).
+**Siguiente paso:** llenar nombre, área y sesión actual en la ficha.
