@@ -1,14 +1,14 @@
 # PRD · Pedidos Flex+
 
-**Autor:** Angela · **Versión:** 1.0 · **Fecha:** 2026-12-11 · **Sesión:** 1
+**Autor:** Angela · **Versión:** 1.1 · **Fecha:** 2026-12-11 · **Sesión:** 1
 
 ---
 
 ## 1. Problema
 
 La Diseñadora Estratégica que coordina la Producción de Contenidos de Asíncrono pierde unos 15 días hábiles
-y unas 4 persecuciones por piloto (3 certificados) porque pide arquitecturas y contenidos a Escuelas por correo,
-Teams y WhatsApp, y lleva el control en su memoria, cada vez que prepara un piloto (6 al año). Hoy lo resuelve con
+y unas 4 persecuciones a Escuelas por piloto (3 certificados) porque pide la arquitectura a Escuelas y el contenido
+(acceso al curso original en Canvas y archivos) a Fábrica por correo, Teams y WhatsApp, y lleva el control en su memoria, cada vez que prepara un piloto (6 al año). Hoy lo resuelve con
 un correo con ~15 personas en copia y persecución por Teams y WhatsApp, y eso le cuesta unas 10 horas suyas por
 piloto (~60 al año) y retrasa a Fábrica, Evaluación, Producción y el equipo de IA antes de una fecha de inicio que no se mueve.
 
@@ -28,8 +28,8 @@ cada solicitud en menos de 1 día hábil y Fábrica sepa en qué va, sin persegu
 
 ## 4. Alcance (máximo 3 funciones)
 
-1. Solicitar los insumos de un certificado y avisar a la Escuela por correo, con recordatorio si no la abre; la solicitud puede pedir a Fábrica mi acceso a Canvas (el acceso es un insumo más).
-2. Ver el progreso de cada solicitud: estatus, si ya la vieron, días hábiles que quedan y persecuciones.
+1. Solicitar los insumos de un certificado: la arquitectura a la Escuela y el contenido (acceso al curso original en Canvas y archivos) a Fábrica, por correo y con recordatorio si no abren la solicitud.
+2. Ver el progreso de cada solicitud: estatus, si ya la vieron, días hábiles que quedan y persecuciones (a Escuela y a Fábrica, por separado).
 3. Fábrica marca si se requiere actualizar arquitectura, contenido o los dos, con una nota. El producto no decide.
 
 ## 5. Fuera de alcance (mínimo 3)
@@ -44,7 +44,8 @@ cada solicitud en menos de 1 día hábil y Fábrica sepa en qué va, sin persegu
 |---|---|---|---|
 | Escuelas que abren la solicitud en menos de 1 día hábil, sin persecución | por medir | 2 de 3 | próximo piloto |
 | Días hábiles para reunir los insumos del piloto | 15 | 10 | próximo piloto |
-| Persecuciones por piloto | 4 | 0 | próximo piloto |
+| Persecuciones a Escuelas por piloto | 4 | 0 | próximo piloto |
+| Persecuciones a Fábrica por piloto (se cuentan aparte) | por medir | primera línea base | próximo piloto |
 
 ## 7. Supuesto riesgoso
 
@@ -67,7 +68,7 @@ Duda abierta: ¿los días festivos cuentan?
 |---|---|---|
 | El envío automático de correos se complica | técnico | Plan B: copio el enlace y lo mando yo; el producto sigue midiendo |
 | Se guardan nombre y correo de directores y correos institucionales | datos | Nunca en código ni commits; datos de prueba al construir; datos reales en lugar protegido (sesión 3) |
-| El producto creció a 4 envíos de correo | alcance | Recortar primero el aviso de arquitectura y después la petición de acceso |
+| El producto creció a 4 tipos de correo (solicitud a la Escuela, solicitud a Fábrica, recordatorios a las dos, aviso de arquitectura) | alcance | Recortar primero el aviso de arquitectura y después los recordatorios a Fábrica |
 | Escuelas no entra al producto | adopción | Medir con el criterio de la sección 7 desde el primer piloto |
 
 ---
@@ -76,22 +77,22 @@ Duda abierta: ¿los días festivos cuentan?
 
 **HU-1 · Recibir solicitudes claras**
 Como director de Escuela, quiero recibir de manera oportuna y diferenciada las solicitudes del proyecto Asíncrono, para que no se me traspapelen y poder identificarlas y atenderlas rápido.
-- Dado que creé una solicitud y elegí si es urgente o normal, cuando la guardo, entonces el director recibe un correo con asunto del proyecto Asíncrono, la marca de urgente o normal, los certificados pedidos y el enlace a la solicitud.
-- Dado que marqué "Solicitar acceso a Canvas", cuando guardo, entonces Fábrica recibe un correo con el curso y para quién es el acceso.
+- Dado que creé una solicitud, elegí la Escuela (su director y correo están guardados) y si es urgente o normal, y marqué Arquitectura, cuando la guardo, entonces el director recibe un correo con asunto del proyecto Asíncrono, la marca de urgente o normal, los certificados pedidos y el enlace a la solicitud.
+- Dado que marqué Contenido, cuando guardo, entonces Fábrica recibe un correo que pide el acceso al curso original en Canvas y los archivos del contenido, con el enlace a la solicitud.
 - Dado que el correo no se puede enviar, cuando falla, entonces la solicitud queda guardada y veo "No se pudo enviar el correo", con un botón para reintentar y el enlace listo para copiar.
 - Fuera de alcance: recordatorios (HU-2); dar el acceso a Canvas desde el producto.
 
 **HU-2 · Recordatorio automático**
 Como coordinadora de Producción de Contenidos, quiero que se envíe un recordatorio automático para no perseguir a nadie y usar mi tiempo en otra cosa.
-- Dado que una solicitud lleva 1 día hábil sin abrirse, cuando se cumple ese día, entonces el director recibe un recordatorio y el contador de persecuciones sube en 1.
-- Dado que el director ya abrió la solicitud, cuando se cumple el día, entonces no se manda recordatorio.
+- Dado que una solicitud lleva 1 día hábil sin que el destinatario (director o Fábrica) la abra, cuando se cumple ese día, entonces ese destinatario recibe un recordatorio y su contador de persecuciones sube en 1 (Escuela y Fábrica se cuentan por separado).
+- Dado que el destinatario ya abrió la solicitud, cuando se cumple el día, entonces no se le manda recordatorio.
 - Dado que ya se mandaron 2 recordatorios sin respuesta, cuando pasa otro día hábil, entonces no se manda un tercero automático; veo "Sin respuesta tras 2 recordatorios" y un botón "Mandar recordatorio" que, si lo aprieto, manda uno y suma 1 persecución.
 - Dado que el recordatorio no se puede enviar, cuando falla, entonces veo el mismo aviso de la HU-1.
 - Fuera de alcance: recordatorios por Teams o WhatsApp; cambiar el máximo de 2.
 
 **HU-3 · Mi vista de progreso**
 Como coordinadora de Producción de Contenidos, quiero entrar y ver rápidamente el estatus y la respuesta de mis solicitudes, para no perder tiempo buscando entre correos y mensajes ni contando el tiempo de espera, y para saber si debo detonar nuevas acciones.
-- Dado que tengo solicitudes, cuando entro, entonces veo cada una con certificado, Escuela, urgente o normal, estatus (Enviada, Vista, Sin respuesta tras 2 recordatorios, Entregada), cuándo la vieron, días hábiles que quedan y persecuciones.
+- Dado que tengo solicitudes, cuando entro, entonces veo cada una con certificado, Escuela, urgente o normal, y por cada destinatario (Escuela y Fábrica): estatus (Enviada, Vista, Sin respuesta tras 2 recordatorios, Entregada), cuándo la vieron y persecuciones; además, días hábiles que quedan.
 - Dado que una solicitud está sin respuesta tras 2 recordatorios o con días negativos, cuando entro, entonces aparece arriba y resaltada.
 - Dado que una solicitud me llegó completa, cuando aprieto "Marcar como entregada" y pego el enlace a la carpeta, entonces cambia a "Entregada", deja de contar días y Fábrica ve el enlace.
 - Dado que no tengo solicitudes, cuando entro, entonces veo "Aún no hay solicitudes" y un botón para crear la primera.

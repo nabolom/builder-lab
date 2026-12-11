@@ -97,7 +97,7 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-**Estado:** versión 1.0 lista (2026-12-11) en `prds/angelabeltranc.md`. En revisión en el PR #14. Las secciones y las historias de abajo son el registro de cómo se decidió.
+**Estado:** versión 1.1 (2026-12-11; la 1.0 se corrigió con lo aprendido en pantallas) en `prds/angelabeltranc.md`. En revisión en el PR #14. Las secciones y las historias de abajo son el registro de cómo se decidió.
 
 **Producto:** Pedidos Flex+
 
@@ -186,6 +186,16 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Retos completados:** ...
 
 -->
+
+### 2026-12-11 · PRD · Versión 1.1
+
+**Hice:** corregí el PRD con lo aprendido al definir pantallas: la arquitectura se pide a Escuelas y el contenido (acceso al curso original en Canvas y archivos) a Fábrica; las 4 persecuciones de la línea base fueron a Escuelas; los recordatorios aplican también a Fábrica con contadores separados; el director queda guardado por Escuela. Orden para recortar si falta tiempo: primero el aviso de arquitectura (HU-4), después los recordatorios a Fábrica.
+**Aprendí:** el PRD se corrige cuando aprendes algo nuevo; para que la métrica siga siendo honesta, lo nuevo (persecuciones a Fábrica) se cuenta aparte de la línea base.
+**Me costó:** —
+**Duda para el facilitador:** —
+**Commits:** el de esta versión.
+**Siguiente paso:** actualizar la pantalla 1 de `docs/pantallas.md` (persecuciones por destinatario) y después /cierre-semana o el siguiente reto de la sesión 2.
+**Retos completados:** —
 
 ### 2026-12-11 · Sesión 2 · R0b
 
