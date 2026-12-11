@@ -97,7 +97,7 @@ No pasó la pregunta 2: no se sabe quién toma la decisión ni cómo se toma hoy
 
 ## PRD
 
-**Estado:** versión 1.0 lista (2026-12-11) en `prds/angelabeltranc.md`. Las secciones y las historias de abajo son el registro de cómo se decidió.
+**Estado:** versión 1.0 lista (2026-12-11) en `prds/angelabeltranc.md`. En revisión en el PR #14. Las secciones y las historias de abajo son el registro de cómo se decidió.
 
 **Producto:** Pedidos Flex+
 
@@ -193,7 +193,7 @@ Fuera de alcance de esta historia: que el producto decida si se actualiza; abrir
 **Aprendí:** una historia de usuario es un encargo desde el punto de vista de quien lo usa; cada una necesita un criterio de error. Un recordatorio automático también es persecución, así que cuenta en la métrica. El producto guarda enlaces, no archivos. Una petición de acceso puede ser un insumo más.
 **Me costó:** decidir qué entra y qué no cuando todo parece necesario; el alcance creció a 4 envíos de correo.
 **Duda para el facilitador:** ¿los días festivos cuentan como hábiles? ¿Quién confirma que Fábrica es quien da el acceso a Canvas?
-**Commits:** 8f0daa4, abd0dcd y el de esta bitácora.
+**Commits:** 8f0daa4, abd0dcd, 563c3f6. Push de la rama prd/angelabeltranc y pull request #14: https://github.com/nabolom/builder-lab/pull/14
 **Siguiente paso:** la pregunta de cierre del PRD ("si mañana alguien más tuviera que construirlo sin mí, ¿qué le faltaría?") y la revisión del pull request.
 **Retos completados:** —
 
