@@ -61,8 +61,22 @@ sesión de seguimiento, sin abrir documentos de Word ni revisar transcripciones 
 
 ## 8. IA, regla o híbrido
 
-**Decisión:** por decidir en `/ia-o-regla`.
-**Hipótesis de trabajo:** híbrido. Sacar acuerdos de una transcripción en lenguaje abierto parece tarea de IA; juntar las minutas de la quincena y ordenar por estado parece regla. La revisión de la minuta la hace siempre una persona.
+**Decisión:** híbrido. La IA vive en un solo lugar (HU-1); todo lo demás es regla.
+**Por qué:** sacar acuerdos de una transcripción exige entender lo que la gente quiso decir, aunque lo diga de formas distintas; eso no se puede escribir como pasos. Correo, estado y reporte solo acomodan datos que ya existen.
+
+| Historia | Decisión | Qué hace cada parte |
+|---|---|---|
+| HU-1 · Minuta | Híbrido | La IA propone acuerdos y asistentes; la regla valida; la persona revisa la redacción |
+| HU-2 · Correo | Regla | Plantilla con los datos de la minuta revisada |
+| HU-3 · Estado | Regla + persona | La persona marca el estado y la razón si está atorado; la regla calcula "vencido" |
+| HU-4 · Reporte | Regla | Junta hitos, acuerdos, estados y razones en bloques fijos |
+
+**Qué hace la IA:** extraer acuerdos y asistentes de una transcripción.
+**Qué recibe:** el texto de la transcripción de una sesión (de prueba en el programa).
+**Qué devuelve:** lista de acuerdos con redacción, responsable y fecha, y lista de asistentes. Si un dato no se dijo, lo deja vacío; nunca lo rellena.
+**Qué valida la regla:** que cada acuerdo tenga redacción no vacía, responsable y una fecha válida. Si falta algo, lo marca "falta información".
+
+**Regla de vencido:** un acuerdo está vencido si su fecha ya pasó y su estado no es "cumplido".
 
 ## 9. Riesgos
 
@@ -78,7 +92,7 @@ sesión de seguimiento, sin abrir documentos de Word ni revisar transcripciones 
 
 **HU-1 · Generar la minuta con acuerdos**
 Como líder de transferencia, quiero cargar la transcripción de una sesión y obtener la lista de acuerdos con responsable y fecha para saber qué tiene que hacer cada equipo de operación sin revisar la transcripción completa.
-- Dado que el líder de transferencia tiene la transcripción de una sesión, cuando la carga en el producto, entonces ve la minuta con la lista de acuerdos, cada uno con responsable y fecha, y puede corregir cualquiera antes de guardarla.
+- Dado que el líder de transferencia tiene la transcripción de una sesión, cuando la carga en el producto, entonces ve la minuta con la lista de asistentes y la lista de acuerdos, cada uno con responsable y fecha, y puede corregir cualquiera antes de guardarla.
 - Dado que en la transcripción hay un acuerdo sin responsable o sin fecha, cuando el producto genera la minuta, entonces muestra el acuerdo marcado como "falta información", indica quién lo mencionó en la sesión y no rellena el dato faltante.
 - Fuera de alcance: leer audio o video (solo texto), conectarse a Teams, redactar el correo.
 
@@ -92,14 +106,15 @@ Como líder de transferencia, quiero que el producto redacte el correo con el ta
 Como líder de transferencia, quiero marcar cada acuerdo como cumplido, pendiente o atorado durante la sesión de seguimiento para que el reporte muestre dónde se atora la transferencia.
 - Dado que hay acuerdos guardados de sesiones anteriores de un proyecto, cuando el líder de transferencia abre el proyecto en la sesión de seguimiento, entonces ve los acuerdos abiertos y puede marcar cada uno como cumplido, pendiente o atorado.
 - Dado que un acuerdo ya pasó su fecha y sigue sin marcar como cumplido, cuando el líder abre el proyecto, entonces el acuerdo aparece señalado como "vencido".
-- Fuera de alcance: que los equipos operativos marquen sus propios acuerdos.
+- Dado que el líder marca un acuerdo como atorado, cuando lo guarda, entonces el producto le pide una línea con la razón y no guarda el estado sin ella.
+- Fuera de alcance: que los equipos operativos marquen sus propios acuerdos; revisar correos u otros medios para cambiar el estado.
 
 **HU-4 · Construir el reporte quincenal**
 Como líder de transferencia, quiero construir un reporte de avance quincenal por proyecto para que los directores puedan identificar problemas y bloqueos y ayudar a destrabarlos.
-- Dado que hay minutas guardadas de las sesiones de la quincena y hitos capturados del plan de transferencia, cuando el líder de transferencia pide el reporte de un proyecto, entonces ve un timeline con los hitos y tres bloques: problemas (atorados y vencidos), tareas hechas, tareas planeadas.
+- Dado que hay minutas guardadas de las sesiones de la quincena y hitos capturados del plan de transferencia, cuando el líder de transferencia pide el reporte de un proyecto, entonces ve un timeline con los hitos y tres bloques: problemas (atorados con su razón, y vencidos), tareas hechas, tareas planeadas.
 - Dado que el proyecto no tiene hitos capturados, cuando el líder pide el reporte, entonces el reporte se genera sin timeline y avisa "faltan los hitos del plan de transferencia".
 - Dado que en la quincena hubo una sesión de seguimiento sin minuta guardada, cuando el líder pide el reporte, entonces el reporte indica "falta la minuta de la sesión del <fecha>" y no la da por vacía.
-- Fuera de alcance: enviar el reporte, juntar todos los proyectos en un solo reporte, leer el archivo del plan.
+- Fuera de alcance: enviar el reporte, juntar todos los proyectos en un solo reporte, leer el archivo del plan, que la IA redacte las razones (siguiente versión).
 
 ---
 

@@ -191,3 +191,9 @@ Descartadas en el filtro: "acuerdos repartidos en 4 herramientas" (se unió al 1
 **Commits:** PRD y bitácora en el PR #16 (https://github.com/nabolom/builder-lab/pull/16).
 **Siguiente paso:** que el facilitador revise el PR #16; después, /ia-o-regla.
 
+### 2026-12-11 · Sesión 1 · /ia-o-regla
+
+**Hice:** decidí IA, regla o híbrido para las 4 historias. Solo HU-1 usa IA (híbrido); correo, estado y reporte son regla.
+**Aprendí:** si una regla resuelve la tarea, gana la regla. La razón de un atorado la escribo yo para que la IA no invente frente a los directores.
+**Siguiente paso:** resolver a mano tres casos de prueba de la regla de "vencido".
+
