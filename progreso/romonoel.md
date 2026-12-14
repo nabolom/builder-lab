@@ -98,10 +98,10 @@
 **Hice:** elegí mi idea (Portafolio FIT del alumno, 16/20), la sometí a /problematiza (hipótesis con supuesto y criterio de muerte) y escribí el PRD en `prds/romonoel.md` con 3 historias de usuario. Primer commit hecho en la rama `prd/romonoel`.
 **Aprendí:** separar "lo sé" de "lo imagino"; que una métrica necesita línea base antes de fijar la meta; que una plantilla con guías es la alternativa barata que mi producto tiene que superar.
 **Me costó:** pasar de "una app con muchas cosas" a 3 funciones; reconocer lo que no sé (ceguera de datos).
-**BLOQUEO:** `git push` falló con 403. Mi usuario (romonoel) tiene permiso READ en `nabolom/builder-lab`; la invitación caducó o se revocó y la página de invitaciones no la encuentra. Ya confirmé que estoy en la cuenta correcta en el navegador.
+**BLOQUEO (RESUELTO el 2026-12-14):** `git push` falló con 403. Mi usuario (romonoel) tiene permiso READ en `nabolom/builder-lab`; la invitación caducó o se revocó y la página de invitaciones no la encuentra. Ya confirmé que estoy en la cuenta correcta en el navegador.
 **Duda para el facilitador:** reenviar la invitación con permiso Write. También: el repo es público y el PRD menciona información interna (instrumentos y encuestas); ¿es intencional?
 **Commits:** 1a27d2b (local, sin subir) — PRD inicial y bitácora.
-**Siguiente paso:** pedir el reenvío; al aceptarlo, `git push -u origin prd/romonoel` y abrir el pull request. Mientras, `/ia-o-regla`.
+**Siguiente paso:** ya con acceso Write, subí la rama y abrí el pull request: https://github.com/nabolom/builder-lab/pull/21 . Falta la revisión y `/ia-o-regla` para la sección 8 del PRD.
 **Retos completados:** ninguno.
 
 ### 2026-12-11 · Sesión 2 · Arranque
