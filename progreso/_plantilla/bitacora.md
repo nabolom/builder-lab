@@ -59,7 +59,7 @@
 
 ## PRD
 
-<!-- Enlace al archivo en docs/prd/ y la fecha de la última versión. -->
+<!-- Enlace al archivo en prds/ y la fecha de la última versión. -->
 
 ---
 

@@ -13,7 +13,7 @@ Que nadie apruebe un cambio que no entiende. El criterio del programa es simple:
 ## Cuándo se usa
 
 - Después de que el agente construyó algo.
-- Antes de aprobar un pull request, propio o de la pareja.
+- Antes de aprobar tu pull request o uno del grupo.
 - Cuando un error no se entiende.
 
 ## Paso 0 · Elegir qué explicar
