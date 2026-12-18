@@ -85,17 +85,22 @@ Resuelve la primera, vuelve a correr el script, y sigue.
 Si todo está en verde:
 
 1. Confirma que está en el repo: `git remote -v` debe mostrar `builder-lab`.
-2. Crea su bitácora si no existe (Mac/Linux):
+2. Obtén su usuario de GitHub y crea su bitácora si no existe (Mac/Linux):
 
    ```bash
-   cp progreso/_plantilla/bitacora.md progreso/nombre-apellido.md
+   USUARIO=$(gh api user --jq .login)
+   cp progreso/_plantilla/bitacora.md "progreso/$USUARIO.md"
    ```
 
    Windows:
 
    ```powershell
-   Copy-Item progreso\_plantilla\bitacora.md progreso\nombre-apellido.md
+   $USUARIO = gh api user --jq .login
+   Copy-Item progreso\_plantilla\bitacora.md "progreso\$USUARIO.md"
    ```
+
+   El nombre del archivo es su usuario de GitHub, nunca su nombre ni sus apellidos. Si `gh api user`
+   falla, pídele el usuario y sigue.
 
 3. Pídele que la abra y llene nombre, nivel y sesión actual.
 4. Dile el siguiente paso concreto y solo el de su sesión: "escribe `/reto` para tu primer ejercicio, o `/idea` si todavía no tienes problema elegido". No adelantes lo que viene en sesiones siguientes.
