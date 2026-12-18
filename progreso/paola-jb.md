@@ -240,3 +240,7 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 **Resultado:** RESULTADO: TODO LISTO (11 revisiones).
 **Aprendí:** `pwd` muestra la carpeta actual.
 **Siguiente paso:** Usar `$idea` si aún no he elegido un problema para el taller.
+
+### 2026-12-18 · R3 completado
+Corregí `git comit` a `git commit`. Aprendí a distinguir un error de escritura de uno de ubicación. Entré a `builder-lab` y confirmé con `git status` que no había cambios pendientes.
+Sigue identificar cuándo verificar la ubicación en Success Tracker.
