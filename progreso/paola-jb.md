@@ -6,11 +6,12 @@
 
 ## Ficha
 
-- **Nombre:**
+- **Nombre:** Paola Jiménez
 - **Área:** Innovación
 - **Sistema:** Windows
 - **Nivel con la terminal:** (b) Ya utilizo algunos comandos y entiendo para qué sirven.
 - **Sesión actual:** 1
+- **Actividad complementaria:** Participé en una sesión de mentoría entre pares (peer mentoring) para avanzar en el PRD de Success Tracker.
 - **Mi producto (nombre provisional):** Success Tracker
 
 ---
@@ -177,9 +178,11 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 
 **Me costó:** Entender la lógica de todo el proceso. Aunque a veces doy un giro equivocado, logro encontrar la solución. Todavía me cuesta distinguir las ramas y reconocer cuándo estoy trabajando en mi computadora y cuándo mis cambios ya están en GitHub.
 
-**Duda para el facilitador:** Pendiente de confirmar.
+**Autoevaluación:** Puedo completar los pasos de Git y GitHub con el apoyo de mi mentor. Quiero entender por qué se usa cada comando y cuándo conviene usarlo para poder decidir por mi cuenta qué hacer después.
 
-**Commits:** 7bbaf66 (PRD inicial), 4c82bd2 (carpeta del equipo), 7a88b44 (versión 1.1) y ec3ceb1 (bitácora local).
+**Duda para el facilitador:** ¿Cómo puedo identificar en qué rama estoy y cuándo necesito crear una nueva?
+
+**Commits:** 7bbaf66 (PRD inicial), 4c82bd2 (carpeta del equipo), 7a88b44 (versión 1.1), ec3ceb1 (bitácora local) y b3a7e25 (actualización de la bitácora y avances de Success Tracker).
 
 **Siguiente paso:** Revisar el plan para importar un reporte ficticio sin duplicar registros ni reemplazar un corte válido con información incorrecta.
 
@@ -218,6 +221,12 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 **Calidad en el piloto anterior:** 90 % de finalización del certificado, 71 % de recuperación entre estudiantes con rezago y 95 % de satisfacción con Student Success. Tiempo de respuesta reportado de 1 a 15 minutos. Promedio y porcentaje de seguimiento oportuno pendientes.
 
 **Siguiente paso:** Definir cuándo se considera oportuno el contacto tras detectar un rezago.
+
+### 2026-12-11 · Mentoría entre pares · Sesión 1
+
+**Hice:** Recibí retroalimentación sobre Success Tracker e identifiqué información que faltaba en mis entregables.
+
+**Aprendí:** Entendí mejor cómo estructurar el PRD y cómo usar los comandos de Git para trabajar con GitHub.
 
 ### 2026-12-11 · Cambio de idea
 
