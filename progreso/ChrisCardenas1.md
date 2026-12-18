@@ -6,8 +6,8 @@
 
 ## Ficha
 
-- **Nombre:**
-- **Área:** (innovación / producto / growth / diseño / datos / otra)
+- **Nombre:** Christopher Cárdenas
+- **Área:** innovación
 - **Sistema:** macOS
 - **Nivel con la terminal:** (a) nunca la he abierto
 - **Sesión actual:** 1
@@ -156,6 +156,16 @@ Puntaje (/idea, 2026-12-04), de 1 a 5: Dolor · Alcance · Dato · Demostrabilid
 **Retos completados:** ...
 
 -->
+
+### 2026-12-11 · Arranque
+
+**Hice:** corrí `/arranque`. 12 de 12 revisiones en verde (Claude Code 2.1.345). RESULTADO: TODO LISTO. Mi laptop iba 24 cambios atrás de GitHub y tenía una segunda bitácora en minúsculas (`chriscardenas1.md`) que nunca se subió; la quité, traje los cambios con `git pull` y pasé nombre y área a esta bitácora.
+**Aprendí:** la carpeta de mi laptop no se actualiza sola: hay que traer los cambios de GitHub con `git pull`. En Mac, `ChrisCardenas1.md` y `chriscardenas1.md` son el mismo archivo para el sistema, así que chocan.
+**Me costó:** —
+**Duda para el facilitador:** —
+**Commits:** pendiente (nombre, área y esta entrada).
+**Siguiente paso:** guardar este cambio con commit y pull request.
+**Retos completados:** —
 
 ### 2026-12-04 · Sesión 1 · /revisa-pr
 
