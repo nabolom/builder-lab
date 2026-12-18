@@ -52,20 +52,11 @@
 ### R4 · Qué es un secreto `[b]`
 **Practicas:** distinguir lo público de lo privado.
 1. Toma una variable de `.env.example`.
-2. Crea `.env` (copiándola) con un valor inventado.
-3. Corre `git status`: `.env` **no** debe aparecer.
+2. Copia `.env.example` como `.env.local` y escribe un valor inventado.
+3. Corre `git status`: `.env.local` **no** debe aparecer.
 4. Explica por qué la llave de servicio no puede ir en el navegador.
 
-**Evidencia:** `git status` sin `.env` y tu explicación.
-
-### R5 · Revisar el diff de tu pareja `[b]`
-**Practicas:** leer código ajeno sin miedo.
-1. Abre el PR de tu pareja.
-2. Mira el diff y elige un archivo.
-3. Haz **una** pregunta concreta: "¿por qué este `if` está aquí?".
-4. Deja el comentario en el PR.
-
-**Evidencia:** el enlace al comentario que dejaste.
+**Evidencia:** `git status` sin `.env.local` y tu explicación.
 
 ### R6 · Mobile primero `[c]`
 **Practicas:** diseñar para el tamaño que de verdad se usa.

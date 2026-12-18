@@ -94,7 +94,7 @@
 1. `git push -u origin rama/<tu-nombre>`
 2. `gh pr create --title "docs: ideas de <nombre>" --body "Qué: mis tres problemas y el elegido. Por qué: ..."`
 3. Abre el enlace que devuelve y lee tu propio PR.
-4. Pide a tu pareja que lo revise.
+4. Léelo en voz alta a la persona de al lado.
 
 **Evidencia:** el número de PR y el enlace.
 **Aprendes:** el push sube; el PR pide permiso para integrar.

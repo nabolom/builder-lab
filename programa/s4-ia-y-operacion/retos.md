@@ -82,7 +82,7 @@
 **Practicas:** contar la historia en 6 minutos.
 1. Llena `plantillas/guion-demo.md`.
 2. Ensaya solo, cronometrado.
-3. Ensaya con tu pareja y pídele que te diga qué parte no entendió.
+3. Ensaya con una persona del grupo y pídele que te diga qué parte no entendió.
 4. Recorta hasta llegar a 6 minutos.
 
 **Evidencia:** el guion lleno y el tiempo del último ensayo.

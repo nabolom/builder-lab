@@ -74,15 +74,15 @@ Ese es el primer uso real del agente en el programa: **plan primero, código des
 
 ## Paso 4 · Guardar y versionar
 
-1. Guarda el PRD en `docs/prd/<nombre>.md` (crea la carpeta si no existe).
+1. Guarda el PRD en `prds/<usuario-github>.md`. El nombre del archivo es el usuario de GitHub de la persona (`gh api user --jq .login`), igual que su bitácora.
 2. Primera versión = primer commit:
 
    ```bash
-   git checkout -b prd/<nombre>
-   git add docs/prd/<nombre>.md
-   git commit -m "docs: PRD inicial de <nombre>"
-   git push -u origin prd/<nombre>
-   gh pr create --title "PRD: <nombre>" --body "Primera versión del PRD de una página."
+   git checkout -b prd/<usuario-github>
+   git add prds/<usuario-github>.md progreso/<usuario-github>.md
+   git commit -m "PRD de una página: <problema en una línea>"
+   git push -u origin prd/<usuario-github>
+   gh pr create --title "PRD: <nombre del producto>" --body "Primera versión del PRD de una página."
    ```
 
 3. Actualiza la bitácora: hipótesis, alcance, métrica y el enlace al PR.
