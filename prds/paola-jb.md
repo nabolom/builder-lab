@@ -1,33 +1,150 @@
-# Success Tracker · PRD 1.0
-paola-jb · 17 de diciembre de 2026 · Sesión 1
+# PRD · Success Tracker
 
-## Problema y primera usuaria
-En los cortes de las 7, 12 y 17 h, la responsable de Student Success cruza el tablero con la agenda, actualiza Excel y prepara contactos individuales. Con 83 estudiantes en tres grupos dedica 3–4 horas diarias. El próximo piloto superará los 300.
+**Autor:** paola-jb · **Versión:** 1.1 · **Fecha:** 17 de diciembre de 2026 · **Sesión:** 1
 
-## Propuesta y alcance
-En cada corte, Success Tracker muestra a quién contactar, por qué y qué acción preparar.
+---
 
-1. Importar Excel o CSV con identificador, grupo, avance, entregas, fechas y calificaciones. Cruzar con la agenda configurable.
-2. Mostrar avance individual y grupal, rezago y riesgo académico por separado.
-3. Preparar mensajes individuales y planes de recuperación para revisión de Student Success.
+## 1. Problema
 
-**Fuera de alcance.** Mensajes y artes grupales pasan a la segunda versión. Se propone excluir el envío automático, la conexión directa al tablero y las sanciones automáticas.
+En cada corte, la responsable de Student Success cruza el tablero de entregas con la agenda, actualiza Excel y prepara mensajes y planes individuales. El próximo piloto superará los 300 estudiantes. Repetir este proceso pone en riesgo la atención oportuna y personalizada.
 
-## Prueba del próximo piloto
-| Indicador | 83 estudiantes | Más de 300 | Medición |
-|---|---:|---:|---|
-| Seguimiento individual | 3–4 h | ≤ 2 h | Sumar los tres cortes diarios, incluida la revisión |
-| Satisfacción | 95 % | ≥ 95 % | Encuesta al cierre |
-| Finalización | 90 % | ≥ 90 % | Al cierre |
-| Recuperación entre quienes tuvieron rezago | 71 % | ≥ 71 % | Al cierre |
+**Dueño del problema:** Responsable de Student Success de la Dirección de Innovación y Transformación.<br>
+**Evidencia:** En el piloto de 83 estudiantes distribuidos en tres grupos, el seguimiento individual ocupaba entre 3 y 4 horas diarias.
 
-**Supuestos.** Automatizar ahorra tiempo y los borradores conservan la personalización. Replantear si se superan dos horas diarias o cualquier indicador queda debajo de su mínimo. Comparar con las mismas definiciones del piloto anterior. Medir aparte la comunicación grupal.
+## 2. Usuario
 
-## Reglas y riesgos
-Cada entrega admite un intento. Para certificarse se requieren las siete tareas, el examen y promedio ponderado ≥ 70/100. Actividades 1–5 pesan 6 % cada una, avance 25 %, reto final 35 % y examen 10 %. Una nota baja se puede compensar. El examen requiere siete entregas y ventana abierta. El corte intermedio revisa actividades 1–3 y avance. Sus consecuencias siguen pendientes.
+**Primer usuario:** Responsable de Student Success que da seguimiento simultáneo a los tres grupos.<br>
+**Momento del día:** A las 7, 12 y 17 h revisa el avance y decide a quién contactar y qué apoyo ofrecer.<br>
+**Qué sabe hacer:** Tiene nivel tecnológico intermedio. Maneja Excel, interpreta tableros y utiliza herramientas de IA a nivel usuario.
 
-**Propuesta técnica.** Usar reglas para fechas, conteos y notas. Probar plantillas editables antes de decidir si la redacción requiere IA.
+## 3. Propuesta
 
-**Riesgos y mitigación.** Validar columnas ante cambios del reporte. Mostrar la fecha del corte para detectar datos viejos. Usar datos ficticios en pruebas. Medir el tiempo de edición para detectar trabajo duplicado.
+Success Tracker permite identificar en cada corte a quién contactar y preparar el acompañamiento sin cruzar reportes a mano. La meta es atender a más de 300 estudiantes en un máximo de dos horas diarias.
 
-[Historias de usuario y primer encargo](../docs/prd/success-tracker-historias.md)
+## 4. Alcance (máximo 3 funciones)
+
+1. Importar Excel o CSV, validar el corte y comparar entregas con el calendario configurable.
+2. Mostrar avance individual y grupal, semáforo de rezago y riesgo académico por separado.
+3. Preparar mensajes y planes de recuperación que Student Success pueda revisar, editar y aprobar.
+
+## 5. Fuera de alcance (mínimo 3)
+
+- Generar mensajes y artes grupales para WhatsApp. Pasan a la segunda versión.
+- Enviar mensajes automáticamente o conectarse directamente con la plataforma.
+- Asignar notas, conceder excepciones, bloquear exámenes o emitir certificados.
+
+## 6. Métrica de éxito
+
+| Qué medimos | Hoy | Meta | Cuándo |
+|---|---|---|---|
+| Seguimiento individual diario | 3–4 h para 83 estudiantes | ≤ 2 h para más de 300 | Cada día, sumando los tres cortes y el trabajo adicional |
+| Satisfacción con Student Success | 95 % | ≥ 95 % | Encuesta al cierre del piloto |
+| Finalización del certificado | 90 % | ≥ 90 % | Al cierre del piloto |
+| Recuperación entre estudiantes con rezago | 71 % | ≥ 71 % | Al cierre del piloto |
+
+## 7. Supuesto riesgoso
+
+**Creemos que** automatizar el cruce de datos y revisar borradores personalizados permitirá ahorrar tiempo sin deteriorar el acompañamiento.<br>
+**Si es falso,** la validación y la edición consumirán el tiempo ahorrado o los estudiantes recibirán apoyo menos adecuado.<br>
+**Lo sabríamos porque** el seguimiento superaría dos horas diarias o la satisfacción, la finalización o la recuperación quedarían por debajo de sus respectivas metas.
+
+## 8. IA, regla o híbrido
+
+**Decisión:** Híbrido con supervisión humana.<br>
+**Por qué:** Las fechas, los conteos y las calificaciones siguen reglas verificables. La redacción del acompañamiento requiere adaptar el lenguaje a cada caso.
+
+**Qué hace la IA:** Redacta mensajes individuales y propone planes de recuperación para casos críticos.<br>
+**Qué recibe:** Avance, pendientes, nivel de rezago, fechas confirmadas y tiempo disponible, sin identificadores personales.<br>
+**Qué devuelve:** Un mensaje editable que pregunta por posibles obstáculos, ofrece apoyo y recuerda fechas. En casos críticos añade un plan de trabajo.<br>
+**Qué valida la regla:** Verifica el reporte, calcula rezago y riesgo académico, y contrasta actividades y fechas propuestas con la agenda. Si hay discrepancias, impide aprobar el borrador hasta corregirlas. Student Success revisa, edita y aprueba antes del envío manual.
+
+## 9. Riesgos
+
+| Riesgo | Tipo | Mitigación |
+|---|---|---|
+| El archivo cambia de formato o columnas | Técnico | Validar antes de importar, indicar qué corregir y conservar el último corte válido. |
+| Datos incompletos, contradictorios o desactualizados provocan contactos equivocados | Datos | Mostrar fecha y hora, impedir que un corte anterior sustituya al actual y suspender recomendaciones sobre registros dudosos. |
+| Se duplica el trabajo en Excel | Adopción | Observar un corte y medir recaptura y edición. |
+| La IA inventa fechas o expone datos personales | IA y privacidad | Contrastar fechas, omitir identificadores y usar datos ficticios en pruebas. |
+
+---
+
+## Historias de usuario
+
+**HU-1 · Actualizar el corte**
+Como responsable de Student Success, quiero importar el reporte para evitar recapturar avances.
+- Dado un Excel o CSV válido, cuando lo importe dos veces, entonces veré un registro por estudiante y actividad en el corte, sin duplicados.
+- Dado un archivo sin identificador, cuando lo cargue, entonces veré la columna faltante y se conservará el último corte válido.
+- Dado un formato incompatible, cuando intente importarlo, entonces veré qué formatos se aceptan y el último corte válido seguirá disponible.
+- Dado un reporte anterior al corte vigente, cuando intente cargarlo, entonces veré ambas fechas y el reporte anterior no sustituirá al actual.
+- Dado un registro con estados contradictorios, cuando revise el corte, entonces veré la fila marcada para revisión y no se propondrá un contacto basado en ese dato.
+- Fuera de alcance: sincronización directa con la plataforma.
+
+**HU-2 · Priorizar contactos**
+Como responsable de Student Success, quiero filtrar por grupo para identificar a quién contactar en cada corte.
+- Dado un calendario confirmado, cuando consulte el grupo, entonces veré el avance grupal e individual y el nivel por tareas vencidas sin entregar. Con 0 está al corriente, con 1 el rezago es leve, con 2 moderado y con 3 o más crítico. Solo los últimos dos requieren contacto individual.
+- Dado un plazo desconocido, cuando consulte el corte, entonces veré «Fecha por confirmar» y la tarea no contará como vencida.
+- Fuera de alcance: penalizaciones por incumplir el corte.
+
+**HU-3 · Preparar el acompañamiento**
+Como responsable de Student Success, quiero revisar un borrador por estudiante para ofrecer apoyo según su situación.
+- Dado un rezago moderado, cuando abra el borrador, entonces podré editar una pregunta sobre su situación, una oferta de apoyo y un recordatorio de fechas. En nivel crítico se añade un plan que prioriza tareas obligatorias antes del cierre.
+- Dado un cierre desconocido, cuando solicite el plan, entonces veré «Confirma la fecha de cierre» sin fechas inventadas.
+- Dado un borrador con una fecha ajena a la agenda, cuando lo revise, entonces se señalará la discrepancia y se impedirá aprobarlo hasta corregirla.
+- Dado un borrador válido, cuando lo edite y apruebe, entonces conservaré el texto revisado para enviarlo manualmente.
+- Fuera de alcance: envío automático y contenido grupal.
+
+**HU-4 · Revisar la certificación**
+Como responsable de Student Success, quiero distinguir riesgo académico de rezago para evitar avisos incorrectos.
+- Dado un estudiante con siete tareas entregadas, cuando abra la ventana del examen, entonces veré que cumple los requisitos de acceso. Si falta una, veré cuál falta.
+- Dado un expediente completo, cuando calcule el promedio, entonces 70 cumple y 69 no cumple. Una nota individual menor de 70 no descalifica por sí sola.
+- Dado que falta una nota, cuando consulte el resultado, entonces veré «Evaluación pendiente» sin sustituirla por cero. Si aun con 100 en cada componente pendiente no alcanza 70, veré una alerta de riesgo.
+- Fuera de alcance: emitir certificados o bloquear accesos.
+
+---
+
+## Primer encargo al agente (modo plan)
+
+> Con base en HU-1, propón un plan en pasos: qué archivos crearías, qué comandos correrías
+> y cómo comprobaríamos que funciona. No escribas código todavía.
+
+---
+
+## Anexo operativo
+
+### Seguimiento por corte
+El reporte contiene identificador, grupo, porcentaje de avance, estado y fecha de cada entrega y calificaciones. La agenda aporta los vencimientos. Una entrega sin evaluar no cuenta como vencida sin entregar.
+
+| Tareas vencidas sin entregar | Nivel | Intervención |
+|---:|---|---|
+| 0 | Al corriente | Reconocimiento grupal |
+| 1 | Leve | Recordatorio grupal |
+| 2 | Moderado | Contacto individual para conocer la situación, ofrecer apoyo y recordar fechas |
+| 3 o más | Crítico | Contacto individual más un plan personalizado que priorice las tareas indispensables antes del cierre |
+
+Con dos tareas vencidas y una entregada sin nota, corresponde seguimiento moderado. Si el estudiante reporta que subió una tarea en otro lugar, verificar el registro antes de sugerir acciones. Student Success resuelve dudas de orientación, escala problemas técnicos y coordina una sesión de Teams si persisten.
+
+### Calendario preliminar de 2027
+Inicio el 11 de enero. Fechas sujetas a confirmación oficial.
+
+| Componente | Fecha prevista | Peso | Evaluador |
+|---|---|---:|---|
+| Actividad 1 | 18 de enero | 6 % | Compañero de Aprendizaje IA |
+| Actividad 2 | 25 de enero | 6 % | Compañero de Aprendizaje IA |
+| Avance de reto | 1 de febrero | 25 % | Docente |
+| Actividad 3 | 8 de febrero | 6 % | Compañero de Aprendizaje IA |
+| Actividad 4 | 15 de febrero | 6 % | Compañero de Aprendizaje IA |
+| Actividad 5 | 22 de febrero | 6 % | Compañero de Aprendizaje IA |
+| Entrega final de reto | 1 de marzo | 35 % | Docente |
+| Examen final | Semana del 8 de marzo | 10 % | Por confirmar |
+
+- **Corte intermedio.** Tentativamente el 8 de febrero. Se esperan las actividades 1–3 y el avance de reto (43 %). Las consecuencias de incumplirlo siguen pendientes de definición.
+- **Examen.** Requiere las siete tareas entregadas y estar dentro de la ventana habilitada. Confirmar las horas de apertura y cierre antes de indicar disponibilidad.
+- **Certificación.** Un intento por componente. Se requieren las siete entregas, presentar el examen y obtener un promedio ponderado mínimo de 70/100. Una nota individual inferior a 70 se puede compensar.
+- **Riesgo académico.** Para estimar la nota máxima posible, sumar los puntos ponderados conocidos y suponer 100 en cada componente pendiente. Si la entrega final recibe 10/100, el máximo sería 3.5 + 65 = 68.5. Esto merece una alerta aun con todas las entregas al corriente.
+
+### Medición del piloto
+
+Incluir carga, revisión, contacto, elaboración de planes y trabajo fuera de horario. Medir aparte las cinco horas semanales dedicadas a producir 15–21 artes grupales. Comparar los resultados de calidad con los mismos criterios del piloto anterior. El tiempo de respuesta observado fue de 1 a 15 minutos. Falta definir el plazo de contacto proactivo.
+
+Si no se cumple la meta de tiempo, medir cada paso del proceso. Si disminuye la calidad, revisar los casos y mensajes antes de ampliar el uso. En las pruebas con datos ficticios, priorizar la compatibilidad del archivo y la calidad de los datos.
