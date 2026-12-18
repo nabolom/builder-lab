@@ -7,13 +7,47 @@
 ## Ficha
 
 - **Nombre:**
-- **Área:** (innovación / producto / growth / diseño / datos / otra)
+- **Área:** Innovación
 - **Sistema:** Windows
-- **Nivel con la terminal:** (a) Nunca la he abierto
+- **Nivel con la terminal:** (b) Ya utilizo algunos comandos y entiendo para qué sirven.
 - **Sesión actual:** 1
 - **Mi producto (nombre provisional):** Success Tracker
 
 ---
+
+## Problemas
+
+Las tres primeras ideas corresponden al ejercicio inicial. El 11 de diciembre cambié mi elección a Student Success. La tabla distingue los datos disponibles de lo que falta comprobar.
+
+| Criterio | Evidencias de UX Research | Acuerdos de sesiones | Reportes educativos | Student Success (X) |
+|---|---|---|---|---|
+| Tiene dueño (puesto o área) | Sí | Sí | Sí | Sí |
+| Ocurre seguido | Sí, 3–4 veces al mes | Por confirmar | Por confirmar | Sí, tres cortes diarios |
+| Cuesta (horas, errores o dinero) | Sí, 20–30 min por actualización | Por medir | Estimación de 2 h por validar | Sí, 3–4 h diarias |
+| Se puede medir | Sí, minutos | Sí, acuerdos con fecha y alcance | Sí, minutos por reporte | Sí, tiempo y calidad |
+| Cabe en el programa | Sí, con alcance reducido | Por validar | Por validar | Sí, con el alcance del PRD 1.1 |
+
+**Elijo:** Seguimiento individual en Student Success (Success Tracker).
+
+**Por qué, en una línea:** El próximo piloto pasará de 83 a más de 300 participantes y necesitamos mantener la atención personalizada en dos horas diarias como máximo.
+
+## Mapa del problema
+
+En los cortes de las 7, 12 y 17 h, una persona atiende tres grupos. Las dos últimas columnas señalan posibles dificultades que conviene comprobar al observar el proceso.
+
+| # | Paso | Quién lo hace | Con qué herramienta | Cuánto tarda | Dónde se pierde información | Dónde se repite el trabajo |
+|---|---|---|---|---|---|---|
+| 1 | Revisar avance y ubicación de entregas | Student Success | Dashboard | Por medir | Una entrega en otra sección puede pasar inadvertida | Revisar los tres grupos en cada corte |
+| 2 | Identificar tareas vencidas sin entregar | Student Success | Agenda y dashboard | Por medir | Las fechas y entregas están separadas | Cruzar cada actividad con su fecha |
+| 3 | Actualizar el control individual | Student Success | Excel | Por medir | El registro puede quedar desactualizado | Trasladar al control datos del dashboard |
+| 4 | Contactar a quienes tienen dos o más tareas vencidas | Student Success | Mensajes individuales | Por medir | Una dificultad técnica puede requerir confirmación | Recordar fechas en varios mensajes |
+| 5 | Preparar un plan para quienes tienen tres o más tareas vencidas | Student Success | Formato por confirmar | Por medir | Falta confirmar las reglas posteriores al corte | Volver a revisar pendientes y cierre |
+
+**Cuánto cuesta:** 3–4 horas diarias entre los tres cortes para 83 estudiantes. Falta confirmar los días de seguimiento para calcular el total semanal. Las 5 horas semanales de comunicación gráfica grupal se miden aparte.
+
+**Supuesto más riesgoso:** La automatización ahorrará más tiempo del que consume revisar los datos y editar las propuestas, sin reducir la personalización.
+
+**Criterio de muerte:** Replantear la solución si se superan 2 horas diarias o si la satisfacción baja de 95 %, la finalización de 90 % o la recuperación de rezago de 71 %.
 
 ## Ideas
 
@@ -79,7 +113,9 @@
 
 **Qué queremos lograr:** Reducir el seguimiento fuera de horario durante el próximo piloto, en el que se prevé atender a más de 300 personas al mismo tiempo.
 
-**Métrica propuesta:** Horas semanales dedicadas al seguimiento fuera de la jornada, incluidos los fines de semana. Piloto anterior (82 participantes): 7–10 horas por semana, según la estimación inicial. Criterio de éxito para el próximo piloto (más de 300 participantes previstos): como máximo 5 horas de seguimiento fuera de la jornada por semana.
+**Meta vigente:** Máximo 2 horas diarias de seguimiento individual para más de 300 estudiantes. La cifra confirmada del piloto anterior es 83.
+
+**Estimación histórica (métrica distinta):** Horas semanales dedicadas al seguimiento fuera de la jornada, incluidos los fines de semana. Piloto anterior (82 participantes): 7–10 horas por semana, según la estimación inicial. Criterio de éxito para el próximo piloto (más de 300 participantes previstos): como máximo 5 horas de seguimiento fuera de la jornada por semana.
 
 ## Hipótesis
 
@@ -108,7 +144,7 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 
 [Success Tracker · PRD 1.1](https://github.com/nabolom/builder-lab/blob/main/prds/paola-jb.md) · [PR #25 integrado el 17 de diciembre de 2026](https://github.com/nabolom/builder-lab/pull/25)
 
-[Pull Request #23 · Publicado para revisión el 17 de diciembre de 2026](https://github.com/nabolom/builder-lab/pull/23)
+[PR #24 · PRD en la carpeta del equipo](https://github.com/nabolom/builder-lab/pull/24) · [PR #23 · PRD inicial integrado](https://github.com/nabolom/builder-lab/pull/23)
 
 [Success Tracker · 1.0 · 2026-12-17](../docs/prd/success-tracker.md) · [Historias](../docs/prd/success-tracker-historias.md)
 
@@ -132,6 +168,22 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 **Retos completados:** ...
 
 -->
+
+### 2026-12-17 · Publicación del PRD 1.1
+
+**Hice:** Actualicé el PRD e integré las cuatro historias de usuario. Elegí un modelo híbrido. Las reglas verifican fechas, avance y riesgo académico. La IA propone mensajes y planes que Student Success revisa, edita y aprueba antes del envío manual.
+
+**Aprendí:** El tiempo y la calidad deben evaluarse juntos. Un archivo incompatible o un reporte desactualizado pueden provocar un contacto equivocado.
+
+**Me costó:** Entender la lógica de todo el proceso. Aunque a veces doy un giro equivocado, logro encontrar la solución. Todavía me cuesta distinguir las ramas y reconocer cuándo estoy trabajando en mi computadora y cuándo mis cambios ya están en GitHub.
+
+**Duda para el facilitador:** Pendiente de confirmar.
+
+**Commits:** 7bbaf66 (PRD inicial), 4c82bd2 (carpeta del equipo), 7a88b44 (versión 1.1) y ec3ceb1 (bitácora local).
+
+**Siguiente paso:** Revisar el plan para importar un reporte ficticio sin duplicar registros ni reemplazar un corte válido con información incorrecta.
+
+**Retos completados:** Publicación mediante rama y solicitud de revisión (R8). La decisión de IA y reglas quedó documentada en la sección 8 del PRD.
 
 ### 2026-12-17 · Revisión del PRD 1.0
 
