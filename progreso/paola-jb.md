@@ -200,7 +200,7 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 
 **Intervención según entregas vencidas pendientes:** Con 0 o 1, reconocimiento y recordatorios grupales. Con 2, contacto individual para conocer la situación, ofrecer apoyo y recordar fechas. Con 3 o más, agregar un plan personalizado que priorice las actividades indispensables antes del cierre.
 
-**Certificación:** Un intento por actividad. Las actividades 1 a 5 valen 6 % cada una y las evalúa el Compañero de Aprendizaje IA. El docente evalúa el avance (25 %) y la entrega final del reto (35 %). El examen vale 10 % y requiere las siete entregas y estar dentro del periodo habilitado. Se requieren todas las entregas, incluido el examen, y promedio ponderado de al menos 70/100. Una nota individual menor a 70 se puede compensar.
+**Finalización exitosa:** Un intento por actividad. Las actividades 1 a 5 valen 6 % cada una y las evalúa el Compañero de Aprendizaje IA. El docente evalúa el avance (25 %) y la entrega final del reto (35 %). El examen vale 10 % y requiere las siete entregas y estar dentro del periodo habilitado. Se requieren todas las entregas, incluido el examen, y promedio ponderado de al menos 70/100. Una nota individual menor a 70 se puede compensar.
 
 **Calendario preliminar de 2027:** Inicio el 11 de enero. Actividades 1 y 2 el 18 y 25 de enero. Avance el 1 de febrero. Actividades 3, 4 y 5 el 8, 15 y 22 de febrero. Entrega final el 1 de marzo. Examen la semana del 8 de marzo.
 
@@ -218,7 +218,7 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 
 **Meta del próximo piloto:** Dedicar como máximo 2 horas diarias al seguimiento individual de más de 300 estudiantes. Medir aparte el trabajo fuera de horario.
 
-**Calidad en el piloto anterior:** 90 % de finalización del certificado, 71 % de recuperación entre estudiantes con rezago y 95 % de satisfacción con Student Success. Tiempo de respuesta reportado de 1 a 15 minutos. Promedio y porcentaje de seguimiento oportuno pendientes.
+**Calidad en el piloto anterior:** 90 % de finalización del curso, 71 % de recuperación entre estudiantes con rezago y 95 % de satisfacción con Student Success. Tiempo de respuesta reportado de 1 a 15 minutos. Promedio y porcentaje de seguimiento oportuno pendientes.
 
 **Siguiente paso:** Definir cuándo se considera oportuno el contacto tras detectar un rezago.
 
@@ -260,3 +260,5 @@ Elegí «En recuperación parcial» cuando, tras una intervención, el estudiant
 Confirmé cómo se calculó el 71 % del piloto anterior. Se divide el número de estudiantes que tuvieron rezago y completaron el curso con todas sus actividades pendientes resueltas entre el total de estudiantes que tuvieron rezago y se multiplica por 100. La recuperación parcial sirve para el seguimiento. Solo la finalización del curso con todos los pendientes resueltos cuenta en el numerador. Sigue validar la fórmula con un ejemplo ficticio.
 
 Definí la finalización exitosa como completar las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Falta confirmar si el 71 % histórico de recuperación exigía también ese promedio.
+
+Acordamos hablar de finalización del curso y finalización exitosa. Cada estudiante elige si realiza las evaluaciones externas opcionales. Estas quedan fuera del seguimiento y de los indicadores de Success Tracker.
