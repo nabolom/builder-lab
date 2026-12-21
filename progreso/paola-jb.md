@@ -277,3 +277,6 @@ Elegí registrar la respuesta del estudiante con una categoría y observaciones 
 Elegí registrar la fecha y las actividades de cada compromiso para verificar su cumplimiento automáticamente al importar reportes válidos. La fecha real de entrega permite reconocer el cumplimiento aunque el reporte llegue después. Se propone incluir todo el día acordado. Sigue definir cómo intervenir si quedan pendientes después de esa fecha.
 
 Elegí mostrar la alerta «Compromiso pendiente de seguimiento» y sugerir un mensaje editable si un corte válido confirma pendientes tras la fecha acordada. Con tres o más actividades vencidas en total, se añade un plan de recuperación. El envío por WhatsApp sigue siendo manual. Sigue revisar el caso de un estudiante que no responde.
+
+### 2026-12-21 · Pausa de la sesión
+Definí el seguimiento de compromisos pendientes. Queda abierta la decisión sobre qué hacer cuando un estudiante no responde por WhatsApp. Antes de definir una regla, consultaré a quien desempeña actualmente el rol de Student Success. Retomar aquí con su experiencia sobre cuándo y cómo volver a contactar al estudiante.
