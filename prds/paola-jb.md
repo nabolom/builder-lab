@@ -104,11 +104,11 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Cuando el estudiante responda, podré seleccionar una categoría y guardar con o sin observaciones. El historial mostrará la categoría y la nota opcional junto al contacto correspondiente, sin sobrescribir las observaciones del envío.
 - Categorías iniciales de respuesta: se compromete a entregar, solicita apoyo académico, reporta problemas técnicos, presenta dificultades personales, solicita una extensión, manifiesta intención de abandonar u otro.
 - Si selecciono «Reporta problemas técnicos» y guardo sin observaciones, al volver a abrir el contacto veré esa categoría en lugar de «Sin respuesta».
-- Al seleccionar «Se compromete a entregar», podré registrar la fecha de compromiso y las actividades acordadas. Esta fecha no modifica los vencimientos oficiales.
-- Desde el siguiente reporte válido, cada importación verificará automáticamente las actividades acordadas según su fecha real de entrega. Como criterio inicial, se incluye todo el día acordado. Si todas se entregaron a tiempo, el compromiso queda cumplido aunque el reporte se importe después.
-- Si quedan actividades pendientes, mostrar cuáles faltan. Hasta el final del día acordado el compromiso sigue en curso. Si un corte válido posterior confirma que siguen pendientes, mostrar la alerta «Compromiso pendiente de seguimiento». Si se completaron todas pero alguna llegó tarde, mostrar «Cumplido fuera de plazo».
-- Al abrir la alerta, veré las actividades acordadas que faltan y un mensaje personalizado editable para preguntar por obstáculos y ofrecer apoyo. Con tres o más actividades vencidas sin entregar en total, también veré un plan de recuperación que priorice las tareas indispensables según el tiempo disponible. Con una o dos, solo se sugerirá el mensaje. Student Success revisa y aprueba el contenido antes del envío manual por WhatsApp.
-- Cuando un corte válido confirme que se completaron todas las actividades acordadas, la alerta de ese compromiso dejará de aparecer. El seguimiento no modifica calificaciones ni plazos oficiales.
+- Al seleccionar «Se compromete a entregar», registraré las actividades acordadas y una fecha obligatoria. La hora límite es opcional. Si se omite, el plazo incluye hasta las 23:59 del día acordado. Este plazo no modifica los vencimientos oficiales.
+- Cada reporte válido compara la fecha y hora reales de cada entrega con el plazo acordado, incluido el minuto límite, aunque se importe después. Si se entregó todo a tiempo, mostrar «Cumplimiento pendiente de validación». Si alguna entrega llegó tarde y ya se completaron todas, mostrar «Cumplido fuera de plazo, pendiente de validación».
+- Hasta que venza el plazo acordado, el compromiso sigue en curso si faltan actividades. Si un corte válido posterior confirma que aún faltan, mostrar únicamente la alerta «Compromiso pendiente de seguimiento» con las actividades faltantes.
+- Ante esta alerta, Student Success decide cómo proceder. La alerta no sugiere mensajes, planes de recuperación ni contacto con mentoría.
+- Al completarse todas las entregas, sustituir la alerta por el estado de validación correspondiente. El seguimiento sigue abierto hasta que Student Success confirme manualmente el cumplimiento. Conservar si fue puntual o tardío. El seguimiento no modifica calificaciones ni plazos oficiales.
 - Si faltan datos para verificar el compromiso o hay información contradictoria, solicitar revisión antes de señalar un incumplimiento.
 - Fuera de alcance: envío automático y contenido grupal.
 
@@ -197,3 +197,9 @@ Inicio el 11 de enero. Fechas sujetas a confirmación oficial.
 Incluir carga, revisión, contacto, elaboración de planes y trabajo fuera de horario. Medir aparte las cinco horas semanales dedicadas a producir 15–21 artes grupales. Comparar los resultados de calidad con los mismos criterios del piloto anterior. El tiempo de respuesta observado fue de 1 a 15 minutos. Medir el tiempo entre el recordatorio grupal y el contacto individual para evaluar el plazo provisional de 24 horas.
 
 Si no se cumple la meta de tiempo, medir cada paso del proceso. Si disminuye la calidad, revisar los casos y mensajes antes de ampliar el uso. En las pruebas con datos ficticios, priorizar la compatibilidad del archivo y la calidad de los datos.
+
+### 2026-12-21 · Seguimiento sin respuesta por WhatsApp
+
+Con 1 o 2 entregas vencidas, tras 48 horas sin respuesta desde el primer envío, Student Success contacta a la persona mentora. Esta explica la situación al estudiante y le pregunta cómo puede apoyarle.
+
+Si persiste el rezago sin respuesta, ambas partes continúan el seguimiento. En nivel crítico (3 o más entregas vencidas), el máximo de 3 seguimientos por semana aplica a Student Success. En este nivel, Student Success contacta a la persona mentora tras 24 horas sin respuesta desde el primer envío por WhatsApp.

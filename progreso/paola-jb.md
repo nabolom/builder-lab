@@ -290,3 +290,15 @@ Sigue identificar cuándo verificar la ubicación en Success Tracker.
 **Resultado:** RESULTADO: TODO LISTO (11 revisiones).
 **Aprendí:** `pwd` muestra la carpeta actual.
 **Siguiente paso:** Usar `$idea` si aún no he elegido un problema para el taller.
+
+### 2026-12-21 · Seguimiento sin respuesta por WhatsApp
+
+Con 1 o 2 entregas vencidas, tras 48 horas sin respuesta desde el primer envío, Student Success contacta a la persona mentora. Esta explica la situación al estudiante y le pregunta cómo puede apoyarle.
+
+Si persiste el rezago sin respuesta, ambas partes continúan el seguimiento. En nivel crítico (3 o más entregas vencidas), el máximo de 3 seguimientos por semana aplica a Student Success. En este nivel, Student Success contacta a la persona mentora tras 24 horas sin respuesta desde el primer envío por WhatsApp.
+
+### 2026-12-21 · Tres casos de compromiso
+
+Revisé tres casos ficticios. Para las dos entregas a tiempo (C) y las dos con una tardía (B), Student Success valida manualmente antes de cerrar. Si faltan dos de tres tras el plazo (D), se muestra únicamente la alerta con ambas actividades. Student Success decide el siguiente paso.
+
+Aprendí a distinguir la detección automática del cierre manual. Elegí la opción C. La fecha es obligatoria y la hora es opcional. Sin hora explícita se aceptan entregas hasta las 23:59 del día acordado.
