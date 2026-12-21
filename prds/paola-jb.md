@@ -96,7 +96,8 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Dado un rezago moderado, cuando abra el borrador, entonces podré editar una pregunta sobre su situación, una oferta de apoyo y un recordatorio de fechas. En nivel crítico se añade un plan que prioriza tareas obligatorias antes del cierre.
 - Dado un cierre desconocido, cuando solicite el plan, entonces veré «Confirma la fecha de cierre» sin fechas inventadas.
 - Dado un borrador con una fecha ajena a la agenda, cuando lo revise, entonces se señalará la discrepancia y se impedirá aprobarlo hasta corregirla.
-- Dado un borrador válido, cuando lo edite y apruebe, entonces conservaré el texto revisado para enviarlo manualmente.
+- Dado un borrador válido, cuando lo edite y apruebe, entonces conservaré el texto revisado para enviarlo manualmente por WhatsApp. Aprobar el borrador no cuenta como contacto individual.
+- Al registrar un contacto individual por WhatsApp, el historial mostrará el canal, la fecha y hora del envío efectivo y las actividades relacionadas.
 - Fuera de alcance: envío automático y contenido grupal.
 
 **HU-4 · Revisar la finalización del curso**
