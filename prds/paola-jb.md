@@ -102,7 +102,7 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 **HU-4 · Revisar la certificación**
 Como responsable de Student Success, quiero distinguir riesgo académico de rezago para evitar avisos incorrectos.
 - Dado un estudiante con siete tareas entregadas, cuando abra la ventana del examen, entonces veré que cumple los requisitos de acceso. Si falta una, veré cuál falta.
-- Dado un expediente completo, cuando calcule el promedio, entonces 70 cumple y 69 no cumple. Una nota individual menor de 70 no descalifica por sí sola.
+- Con las siete entregas, el examen presentado y todas las notas disponibles, un promedio ponderado de 70/100 o más indica «Finalización exitosa». Con 69/100 se completaron las entregas, pero no se cumple el criterio de certificación. Una nota individual menor de 70 se puede compensar.
 - Dado que falta una nota, cuando consulte el resultado, entonces veré «Evaluación pendiente» sin sustituirla por cero. Si aun con 100 en cada componente pendiente no alcanza 70, veré una alerta de riesgo.
 - Fuera de alcance: emitir certificados o bloquear accesos.
 
@@ -142,6 +142,8 @@ Este desglose mide entregas. Una entrega recuperada puede dejar otras actividade
 **Tasa de recuperación al cierre del curso** = (estudiantes que tuvieron rezago y completaron el curso ÷ total de estudiantes que tuvieron rezago) × 100.
 
 Contar a cada estudiante una sola vez en cada grupo, aunque haya tenido varios episodios de rezago. Para el numerador debe haber completado el curso con todas sus actividades pendientes resueltas. La recuperación parcial y estar al corriente en un corte intermedio no bastan para entrar en el numerador. El piloto anterior alcanzó el 71 % y la meta es mantener al menos ese porcentaje.
+
+**Finalización exitosa.** Requiere las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Antes de aplicar este umbral al indicador de recuperación, confirmar si se utilizó para calcular el 71 % histórico.
 
 **Recuperación por estudiante.** Después de una intervención, si el estudiante entrega parte de las actividades vencidas y aún tiene alguna vencida sin entregar, mostrar «En recuperación parcial». Cuando ya no tenga entregas vencidas pendientes, mostrar «Recuperación completa». Informar ambos estados por separado y recalcular el nivel de rezago con las tareas que aún debe.
 

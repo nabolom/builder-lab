@@ -258,3 +258,5 @@ Elegí distinguir la recuperación posterior al recordatorio grupal de la poster
 Elegí «En recuperación parcial» cuando, tras una intervención, el estudiante entrega parte de lo vencido y aún tiene pendientes. Si entrega dos de tres, su rezago baja de crítico a leve. La recuperación se completa al quedar al corriente. Sigue confirmar cómo se calculó el 71 % del piloto anterior para comparar resultados.
 
 Confirmé cómo se calculó el 71 % del piloto anterior. Se divide el número de estudiantes que tuvieron rezago y completaron el curso con todas sus actividades pendientes resueltas entre el total de estudiantes que tuvieron rezago y se multiplica por 100. La recuperación parcial sirve para el seguimiento. Solo la finalización del curso con todos los pendientes resueltos cuenta en el numerador. Sigue validar la fórmula con un ejemplo ficticio.
+
+Definí la finalización exitosa como completar las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Falta confirmar si el 71 % histórico de recuperación exigía también ese promedio.
