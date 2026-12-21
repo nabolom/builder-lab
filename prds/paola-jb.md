@@ -40,7 +40,7 @@ Success Tracker permite identificar en cada corte a quién contactar y preparar 
 | Seguimiento individual diario | 3–4 h para 83 estudiantes | ≤ 2 h para más de 300 | Cada día, sumando los tres cortes y el trabajo adicional |
 | Satisfacción con Student Success | 95 % | ≥ 95 % | Encuesta al cierre del piloto |
 | Finalización del certificado | 90 % | ≥ 90 % | Al cierre del piloto |
-| Recuperación entre estudiantes con rezago | 71 % | ≥ 71 % | Al cierre del piloto |
+| Recuperación al cierre del curso entre estudiantes con rezago | 71 % | ≥ 71 % | Al cierre del piloto |
 
 ## 7. Supuesto riesgoso
 
@@ -137,7 +137,11 @@ Student Success suele intervenir al detectar la primera falta, por lo que se esp
 
 Ambos tipos de intervención cuentan. Registrar cada uno por separado. Como criterio provisional, si hubo ambos antes de la entrega, conservar los dos eventos y contar la entrega una sola vez en la categoría de contacto individual. La secuencia temporal no demuestra qué acción motivó la entrega.
 
-Este desglose mide entregas. Para el indicador de recuperación del piloto, contar estudiantes únicos según el criterio del piloto anterior. Una entrega recuperada puede dejar otras actividades pendientes.
+Este desglose mide entregas. Una entrega recuperada puede dejar otras actividades pendientes.
+
+**Tasa de recuperación al cierre del curso** = (estudiantes que tuvieron rezago y completaron el curso ÷ total de estudiantes que tuvieron rezago) × 100.
+
+Contar a cada estudiante una sola vez en cada grupo, aunque haya tenido varios episodios de rezago. Para el numerador debe haber completado el curso con todas sus actividades pendientes resueltas. La recuperación parcial y estar al corriente en un corte intermedio no bastan para entrar en el numerador. El piloto anterior alcanzó el 71 % y la meta es mantener al menos ese porcentaje.
 
 **Recuperación por estudiante.** Después de una intervención, si el estudiante entrega parte de las actividades vencidas y aún tiene alguna vencida sin entregar, mostrar «En recuperación parcial». Cuando ya no tenga entregas vencidas pendientes, mostrar «Recuperación completa». Informar ambos estados por separado y recalcular el nivel de rezago con las tareas que aún debe.
 
