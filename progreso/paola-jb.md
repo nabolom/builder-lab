@@ -254,3 +254,5 @@ Acepté las cinco clasificaciones de seguimiento por entrega. El avance autónom
 Acordamos probar 24 horas desde el envío del recordatorio grupal cuando hay una entrega vencida. Si sigue pendiente en el primer corte válido al cumplirse el plazo o después, corresponde contacto individual. Con dos o más no se espera. El intervalo es una hipótesis para el próximo piloto. Falta decidir si el recordatorio grupal cuenta para medir recuperación.
 
 Elegí distinguir la recuperación posterior al recordatorio grupal de la posterior al contacto individual. Si hubo ambos antes de la entrega, se propone conservar los dos eventos y contar la entrega una vez bajo contacto individual. Sigue validar este criterio con un ejemplo. Una entrega recuperada no implica que el estudiante esté al corriente.
+
+Elegí «En recuperación parcial» cuando, tras una intervención, el estudiante entrega parte de lo vencido y aún tiene pendientes. Si entrega dos de tres, su rezago baja de crítico a leve. La recuperación se completa al quedar al corriente. Sigue confirmar cómo se calculó el 71 % del piloto anterior para comparar resultados.

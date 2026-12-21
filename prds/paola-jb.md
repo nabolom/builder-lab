@@ -92,6 +92,7 @@ Como responsable de Student Success, quiero filtrar por grupo para identificar a
 
 **HU-3 · Preparar el acompañamiento**
 Como responsable de Student Success, quiero revisar un borrador por estudiante para ofrecer apoyo según su situación.
+- Si un estudiante tenía tres actividades vencidas y entrega dos después de la intervención, veré «En recuperación parcial», una actividad pendiente y rezago leve. Si entrega la última y no hay nuevas tareas vencidas, veré «Recuperación completa» y «Al corriente».
 - Dado un rezago moderado, cuando abra el borrador, entonces podré editar una pregunta sobre su situación, una oferta de apoyo y un recordatorio de fechas. En nivel crítico se añade un plan que prioriza tareas obligatorias antes del cierre.
 - Dado un cierre desconocido, cuando solicite el plan, entonces veré «Confirma la fecha de cierre» sin fechas inventadas.
 - Dado un borrador con una fecha ajena a la agenda, cuando lo revise, entonces se señalará la discrepancia y se impedirá aprobarlo hasta corregirla.
@@ -137,6 +138,8 @@ Student Success suele intervenir al detectar la primera falta, por lo que se esp
 Ambos tipos de intervención cuentan. Registrar cada uno por separado. Como criterio provisional, si hubo ambos antes de la entrega, conservar los dos eventos y contar la entrega una sola vez en la categoría de contacto individual. La secuencia temporal no demuestra qué acción motivó la entrega.
 
 Este desglose mide entregas. Para el indicador de recuperación del piloto, contar estudiantes únicos según el criterio del piloto anterior. Una entrega recuperada puede dejar otras actividades pendientes.
+
+**Recuperación por estudiante.** Después de una intervención, si el estudiante entrega parte de las actividades vencidas y aún tiene alguna vencida sin entregar, mostrar «En recuperación parcial». Cuando ya no tenga entregas vencidas pendientes, mostrar «Recuperación completa». Informar ambos estados por separado y recalcular el nivel de rezago con las tareas que aún debe.
 
 **Nivel de rezago por estudiante**
 
