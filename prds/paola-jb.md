@@ -102,7 +102,7 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 **HU-4 · Revisar la finalización del curso**
 Como responsable de Student Success, quiero distinguir riesgo académico de rezago para evitar avisos incorrectos.
 - Dado un estudiante con siete tareas entregadas, cuando abra la ventana del examen, entonces veré que cumple los requisitos de acceso. Si falta una, veré cuál falta.
-- Con las siete entregas, el examen presentado y todas las notas disponibles, un promedio ponderado de 70/100 o más indica «Finalización exitosa». Con 69/100 corresponde «Finalización». Una nota individual menor de 70 se puede compensar.
+- Con las siete entregas, el examen presentado y todas las notas disponibles, un promedio ponderado de 70/100 o más cuenta como finalización. Con 69/100 no cuenta como finalización. Una nota individual menor de 70 se puede compensar.
 - Dado que falta una nota, cuando consulte el resultado, entonces veré «Evaluación pendiente» sin sustituirla por cero. Si aun con 100 en cada componente pendiente no alcanza 70, veré una alerta de riesgo.
 - Fuera de alcance: emitir constancias o bloquear accesos.
 
@@ -139,13 +139,13 @@ Ambos tipos de intervención cuentan. Registrar cada uno por separado. Como crit
 
 Este desglose mide entregas. Una entrega recuperada puede dejar otras actividades pendientes.
 
-**Tasa de recuperación al cierre del curso** = (estudiantes que tuvieron rezago y completaron el curso ÷ total de estudiantes que tuvieron rezago) × 100.
+**Tasa de recuperación al cierre del curso** = (estudiantes que tuvieron rezago y finalizaron el curso ÷ total de estudiantes que tuvieron rezago) × 100.
 
-Contar a cada estudiante una sola vez en cada grupo, aunque haya tenido varios episodios de rezago. Para el numerador debe haber completado el curso con todas sus actividades pendientes resueltas. La recuperación parcial y estar al corriente en un corte intermedio no bastan para entrar en el numerador. El piloto anterior alcanzó el 71 % y la meta es mantener al menos ese porcentaje.
+Contar a cada estudiante una sola vez en cada grupo, aunque haya tenido varios episodios de rezago. El numerador incluye únicamente a quienes cumplan el criterio de finalización, incluido el promedio ponderado mínimo de 70/100. La recuperación parcial y estar al corriente en un corte intermedio no bastan para entrar en el numerador. El piloto anterior alcanzó el 71 % y la meta es mantener al menos ese porcentaje.
 
-**Finalización del curso.** Se completan las siete entregas y se presenta el examen del curso. Cada estudiante decide si participa en evaluaciones opcionales de plataformas externas. Esa decisión y sus resultados quedan fuera del seguimiento y no afectan los indicadores de finalización ni de recuperación.
+**Finalización del curso.** El estudiante finaliza el curso cuando completa las siete entregas, presenta el examen y obtiene un promedio ponderado de al menos 70/100. Cada estudiante decide si participa en evaluaciones opcionales de plataformas externas. Esa decisión y sus resultados quedan fuera del seguimiento y no afectan los indicadores de finalización ni de recuperación.
 
-**Finalización exitosa.** Requiere las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Antes de aplicar este umbral al indicador de recuperación, confirmar si se utilizó para calcular el 71 % histórico.
+Para comparar pilotos, queda por verificar si el cálculo histórico del 71 % incluyó el mismo umbral de calificación.
 
 **Recuperación por estudiante.** Después de una intervención, si el estudiante entrega parte de las actividades vencidas y aún tiene alguna vencida sin entregar, mostrar «En recuperación parcial». Cuando ya no tenga entregas vencidas pendientes, mostrar «Recuperación completa». Informar ambos estados por separado y recalcular el nivel de rezago con las tareas que aún debe.
 
@@ -176,7 +176,7 @@ Inicio el 11 de enero. Fechas sujetas a confirmación oficial.
 
 - **Corte intermedio.** Tentativamente el 8 de febrero. Se esperan las actividades 1–3 y el avance de reto (43 %). Las consecuencias de incumplirlo siguen pendientes de definición.
 - **Examen.** Requiere las siete tareas entregadas y estar dentro de la ventana habilitada. Confirmar las horas de apertura y cierre antes de indicar disponibilidad.
-- **Finalización exitosa.** Un intento por componente. Se requieren las siete entregas, presentar el examen y obtener un promedio ponderado mínimo de 70/100. Una nota individual inferior a 70 se puede compensar.
+- **Finalización.** Un intento por componente. Se requieren las siete entregas, presentar el examen y obtener un promedio ponderado mínimo de 70/100. Una nota individual inferior a 70 se puede compensar.
 - **Riesgo académico.** Para estimar la nota máxima posible, sumar los puntos ponderados conocidos y suponer 100 en cada componente pendiente. Si la entrega final recibe 10/100, el máximo sería 3.5 + 65 = 68.5. Esto merece una alerta aun con todas las entregas al corriente.
 
 ### Medición del piloto

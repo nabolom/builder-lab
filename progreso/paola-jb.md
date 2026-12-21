@@ -264,3 +264,6 @@ Definí la finalización exitosa como completar las siete entregas, presentar el
 Acordamos hablar de finalización del curso y finalización exitosa. Cada estudiante elige si realiza las evaluaciones externas opcionales. Estas quedan fuera del seguimiento y de los indicadores de Success Tracker.
 
 Mantendremos dos conceptos. «Finalización» indica que se completaron las siete entregas y se presentó el examen. «Finalización exitosa» exige además un promedio ponderado de al menos 70/100.
+
+### 2026-12-21 · Criterio vigente de finalización
+Reemplacé la distinción anterior por una sola regla. Para finalizar se requieren las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Este criterio también determina quién cuenta en el numerador de recuperación entre estudiantes con rezago. Las evaluaciones externas opcionales quedan fuera.
