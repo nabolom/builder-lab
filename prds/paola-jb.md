@@ -106,7 +106,9 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Si selecciono «Reporta problemas técnicos» y guardo sin observaciones, al volver a abrir el contacto veré esa categoría en lugar de «Sin respuesta».
 - Al seleccionar «Se compromete a entregar», podré registrar la fecha de compromiso y las actividades acordadas. Esta fecha no modifica los vencimientos oficiales.
 - Desde el siguiente reporte válido, cada importación verificará automáticamente las actividades acordadas según su fecha real de entrega. Como criterio inicial, se incluye todo el día acordado. Si todas se entregaron a tiempo, el compromiso queda cumplido aunque el reporte se importe después.
-- Si quedan actividades pendientes, mostrar cuáles faltan. Hasta el final del día acordado el compromiso sigue en curso. Si un corte posterior confirma que siguen pendientes, señalar el caso para seguimiento. Si se completaron todas pero alguna llegó tarde, mostrar «Cumplido fuera de plazo».
+- Si quedan actividades pendientes, mostrar cuáles faltan. Hasta el final del día acordado el compromiso sigue en curso. Si un corte válido posterior confirma que siguen pendientes, mostrar la alerta «Compromiso pendiente de seguimiento». Si se completaron todas pero alguna llegó tarde, mostrar «Cumplido fuera de plazo».
+- Al abrir la alerta, veré las actividades acordadas que faltan y un mensaje personalizado editable para preguntar por obstáculos y ofrecer apoyo. Con tres o más actividades vencidas sin entregar en total, también veré un plan de recuperación que priorice las tareas indispensables según el tiempo disponible. Con una o dos, solo se sugerirá el mensaje. Student Success revisa y aprueba el contenido antes del envío manual por WhatsApp.
+- Cuando un corte válido confirme que se completaron todas las actividades acordadas, la alerta de ese compromiso dejará de aparecer. El seguimiento no modifica calificaciones ni plazos oficiales.
 - Si faltan datos para verificar el compromiso o hay información contradictoria, solicitar revisión antes de señalar un incumplimiento.
 - Fuera de alcance: envío automático y contenido grupal.
 
