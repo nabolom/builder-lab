@@ -252,3 +252,5 @@ Sigue revisar con datos ficticios qué ocurre cuando cambia la calificación sin
 Acepté las cinco clasificaciones de seguimiento por entrega. El avance autónomo sería poco frecuente porque solemos intervenir desde la primera falta detectada. Antes de revisar calificaciones, falta precisar qué intervención cuenta con una entrega vencida.
 
 Acordamos probar 24 horas desde el envío del recordatorio grupal cuando hay una entrega vencida. Si sigue pendiente en el primer corte válido al cumplirse el plazo o después, corresponde contacto individual. Con dos o más no se espera. El intervalo es una hipótesis para el próximo piloto. Falta decidir si el recordatorio grupal cuenta para medir recuperación.
+
+Elegí distinguir la recuperación posterior al recordatorio grupal de la posterior al contacto individual. Si hubo ambos antes de la entrega, se propone conservar los dos eventos y contar la entrega una vez bajo contacto individual. Sigue validar este criterio con un ejemplo. Una entrega recuperada no implica que el estudiante esté al corriente.

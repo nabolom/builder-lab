@@ -125,7 +125,8 @@ El reporte contiene identificador, grupo, porcentaje de avance, estado y fecha d
 |---|---|
 | Avance normal | Se entregó dentro del plazo. |
 | Avance autónomo | Se entregó fuera de plazo sin intervención previa de Student Success para esa falta. |
-| Recuperación posterior a intervención | Se entregó fuera de plazo después de una intervención para esa falta. El orden temporal por sí mismo no demuestra causalidad. |
+| Recuperación posterior al recordatorio grupal | Se entregó fuera de plazo después del recordatorio grupal para esa falta, sin contacto individual previo a la entrega. |
+| Recuperación posterior al contacto individual | Se entregó fuera de plazo después de un contacto individual para esa falta, con o sin recordatorio grupal previo. |
 | En seguimiento | La entrega sigue vencida y pendiente después de una intervención. |
 | Pendiente de intervención | La entrega está vencida y pendiente, sin intervención previa. |
 
@@ -133,7 +134,9 @@ Student Success suele intervenir al detectar la primera falta, por lo que se esp
 
 **Regla provisional de 24 horas.** Con una sola entrega vencida, registrar el envío efectivo del recordatorio grupal. En el primer corte válido al cumplirse 24 horas desde el envío o después, sugerir contacto individual si la misma entrega sigue pendiente. Si falta la hora del envío, pedir confirmación antes de calcular el plazo. El envío del mensaje individual sigue siendo manual. Revisar el intervalo con los resultados del próximo piloto.
 
-Para medir la recuperación queda por decidir si el recordatorio grupal cuenta como intervención. Registrar por separado los recordatorios grupales y los contactos individuales.
+Ambos tipos de intervención cuentan. Registrar cada uno por separado. Como criterio provisional, si hubo ambos antes de la entrega, conservar los dos eventos y contar la entrega una sola vez en la categoría de contacto individual. La secuencia temporal no demuestra qué acción motivó la entrega.
+
+Este desglose mide entregas. Para el indicador de recuperación del piloto, contar estudiantes únicos según el criterio del piloto anterior. Una entrega recuperada puede dejar otras actividades pendientes.
 
 **Nivel de rezago por estudiante**
 
