@@ -102,7 +102,7 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 **HU-4 · Revisar la finalización del curso**
 Como responsable de Student Success, quiero distinguir riesgo académico de rezago para evitar avisos incorrectos.
 - Dado un estudiante con siete tareas entregadas, cuando abra la ventana del examen, entonces veré que cumple los requisitos de acceso. Si falta una, veré cuál falta.
-- Con las siete entregas, el examen presentado y todas las notas disponibles, un promedio ponderado de 70/100 o más indica «Finalización exitosa». Con 69/100 corresponde «Finalización sin aprobación». Una nota individual menor de 70 se puede compensar.
+- Con las siete entregas, el examen presentado y todas las notas disponibles, un promedio ponderado de 70/100 o más indica «Finalización exitosa». Con 69/100 corresponde «Finalización». Una nota individual menor de 70 se puede compensar.
 - Dado que falta una nota, cuando consulte el resultado, entonces veré «Evaluación pendiente» sin sustituirla por cero. Si aun con 100 en cada componente pendiente no alcanza 70, veré una alerta de riesgo.
 - Fuera de alcance: emitir constancias o bloquear accesos.
 

@@ -262,3 +262,5 @@ Confirmé cómo se calculó el 71 % del piloto anterior. Se divide el número de
 Definí la finalización exitosa como completar las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Falta confirmar si el 71 % histórico de recuperación exigía también ese promedio.
 
 Acordamos hablar de finalización del curso y finalización exitosa. Cada estudiante elige si realiza las evaluaciones externas opcionales. Estas quedan fuera del seguimiento y de los indicadores de Success Tracker.
+
+Mantendremos dos conceptos. «Finalización» indica que se completaron las siete entregas y se presentó el examen. «Finalización exitosa» exige además un promedio ponderado de al menos 70/100.
