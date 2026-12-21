@@ -104,6 +104,10 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Cuando el estudiante responda, podré seleccionar una categoría y guardar con o sin observaciones. El historial mostrará la categoría y la nota opcional junto al contacto correspondiente, sin sobrescribir las observaciones del envío.
 - Categorías iniciales de respuesta: se compromete a entregar, solicita apoyo académico, reporta problemas técnicos, presenta dificultades personales, solicita una extensión, manifiesta intención de abandonar u otro.
 - Si selecciono «Reporta problemas técnicos» y guardo sin observaciones, al volver a abrir el contacto veré esa categoría en lugar de «Sin respuesta».
+- Al seleccionar «Se compromete a entregar», podré registrar la fecha de compromiso y las actividades acordadas. Esta fecha no modifica los vencimientos oficiales.
+- Desde el siguiente reporte válido, cada importación verificará automáticamente las actividades acordadas según su fecha real de entrega. Como criterio inicial, se incluye todo el día acordado. Si todas se entregaron a tiempo, el compromiso queda cumplido aunque el reporte se importe después.
+- Si quedan actividades pendientes, mostrar cuáles faltan. Hasta el final del día acordado el compromiso sigue en curso. Si un corte posterior confirma que siguen pendientes, señalar el caso para seguimiento. Si se completaron todas pero alguna llegó tarde, mostrar «Cumplido fuera de plazo».
+- Si faltan datos para verificar el compromiso o hay información contradictoria, solicitar revisión antes de señalar un incumplimiento.
 - Fuera de alcance: envío automático y contenido grupal.
 
 **HU-4 · Revisar la finalización del curso**

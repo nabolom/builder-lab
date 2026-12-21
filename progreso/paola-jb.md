@@ -273,3 +273,5 @@ Confirmé que WhatsApp es el canal habitual de acompañamiento individual. El en
 Elegí el botón «Mensaje enviado» para registrar el contacto individual por WhatsApp. Propone la fecha y hora actuales, permite corregir ambas y admite observaciones opcionales. El seguimiento usa la hora real del envío. Sigue definir cómo registrar la respuesta del estudiante.
 
 Elegí registrar la respuesta del estudiante con una categoría y observaciones opcionales vinculadas al contacto por WhatsApp. «Sin respuesta» indica que todavía no se registró una contestación. Sigue definir cómo dar seguimiento a los compromisos de entrega.
+
+Elegí registrar la fecha y las actividades de cada compromiso para verificar su cumplimiento automáticamente al importar reportes válidos. La fecha real de entrega permite reconocer el cumplimiento aunque el reporte llegue después. Se propone incluir todo el día acordado. Sigue definir cómo intervenir si quedan pendientes después de esa fecha.
