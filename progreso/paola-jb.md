@@ -269,3 +269,5 @@ Mantendremos dos conceptos. «Finalización» indica que se completaron las siet
 Reemplacé la distinción anterior por una sola regla. Para finalizar se requieren las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Este criterio también determina quién cuenta en el numerador de recuperación entre estudiantes con rezago. Las evaluaciones externas opcionales quedan fuera.
 
 Confirmé que WhatsApp es el canal habitual de acompañamiento individual. El envío es manual. Para medir la intervención cuenta el momento del envío, no la aprobación del borrador. Sigue definir cómo registrar el envío.
+
+Elegí el botón «Mensaje enviado» para registrar el contacto individual por WhatsApp. Propone la fecha y hora actuales, permite corregir ambas y admite observaciones opcionales. El seguimiento usa la hora real del envío. Sigue definir cómo registrar la respuesta del estudiante.

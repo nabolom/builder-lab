@@ -97,7 +97,9 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Dado un cierre desconocido, cuando solicite el plan, entonces veré «Confirma la fecha de cierre» sin fechas inventadas.
 - Dado un borrador con una fecha ajena a la agenda, cuando lo revise, entonces se señalará la discrepancia y se impedirá aprobarlo hasta corregirla.
 - Dado un borrador válido, cuando lo edite y apruebe, entonces conservaré el texto revisado para enviarlo manualmente por WhatsApp. Aprobar el borrador no cuenta como contacto individual.
-- Al registrar un contacto individual por WhatsApp, el historial mostrará el canal, la fecha y hora del envío efectivo y las actividades relacionadas.
+- Después de enviar el mensaje manualmente por WhatsApp, al pulsar «Mensaje enviado» veré la fecha y la hora actuales. Podré modificar ambas y añadir observaciones opcionales antes de guardar.
+- Si envío el mensaje a las 10:00 y lo registro a las 12:00, podré corregir la hora a las 10:00 y guardar sin observaciones. El seguimiento usará las 10:00 para comparar la intervención con la entrega.
+- Al registrar un contacto individual por WhatsApp, el historial mostrará el canal, la fecha y hora del envío efectivo y las actividades relacionadas y, si las hay, las observaciones.
 - Fuera de alcance: envío automático y contenido grupal.
 
 **HU-4 · Revisar la finalización del curso**
