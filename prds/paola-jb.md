@@ -100,6 +100,10 @@ Como responsable de Student Success, quiero revisar un borrador por estudiante p
 - Después de enviar el mensaje manualmente por WhatsApp, al pulsar «Mensaje enviado» veré la fecha y la hora actuales. Podré modificar ambas y añadir observaciones opcionales antes de guardar.
 - Si envío el mensaje a las 10:00 y lo registro a las 12:00, podré corregir la hora a las 10:00 y guardar sin observaciones. El seguimiento usará las 10:00 para comparar la intervención con la entrega.
 - Al registrar un contacto individual por WhatsApp, el historial mostrará el canal, la fecha y hora del envío efectivo y las actividades relacionadas y, si las hay, las observaciones.
+- Mientras no se registre una respuesta al contacto individual, el historial mostrará «Sin respuesta». Este estado no cuenta como respuesta recibida.
+- Cuando el estudiante responda, podré seleccionar una categoría y guardar con o sin observaciones. El historial mostrará la categoría y la nota opcional junto al contacto correspondiente, sin sobrescribir las observaciones del envío.
+- Categorías iniciales de respuesta: se compromete a entregar, solicita apoyo académico, reporta problemas técnicos, presenta dificultades personales, solicita una extensión, manifiesta intención de abandonar u otro.
+- Si selecciono «Reporta problemas técnicos» y guardo sin observaciones, al volver a abrir el contacto veré esa categoría en lugar de «Sin respuesta».
 - Fuera de alcance: envío automático y contenido grupal.
 
 **HU-4 · Revisar la finalización del curso**

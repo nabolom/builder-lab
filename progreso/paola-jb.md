@@ -271,3 +271,5 @@ Reemplacé la distinción anterior por una sola regla. Para finalizar se requier
 Confirmé que WhatsApp es el canal habitual de acompañamiento individual. El envío es manual. Para medir la intervención cuenta el momento del envío, no la aprobación del borrador. Sigue definir cómo registrar el envío.
 
 Elegí el botón «Mensaje enviado» para registrar el contacto individual por WhatsApp. Propone la fecha y hora actuales, permite corregir ambas y admite observaciones opcionales. El seguimiento usa la hora real del envío. Sigue definir cómo registrar la respuesta del estudiante.
+
+Elegí registrar la respuesta del estudiante con una categoría y observaciones opcionales vinculadas al contacto por WhatsApp. «Sin respuesta» indica que todavía no se registró una contestación. Sigue definir cómo dar seguimiento a los compromisos de entrega.
