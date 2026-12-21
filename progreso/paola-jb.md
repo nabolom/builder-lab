@@ -278,5 +278,15 @@ Elegí registrar la fecha y las actividades de cada compromiso para verificar su
 
 Elegí mostrar la alerta «Compromiso pendiente de seguimiento» y sugerir un mensaje editable si un corte válido confirma pendientes tras la fecha acordada. Con tres o más actividades vencidas en total, se añade un plan de recuperación. El envío por WhatsApp sigue siendo manual. Sigue revisar el caso de un estudiante que no responde.
 
+### 2026-12-21 · Cierre de semana · Success Tracker
+
+**Hice:** Avancé por mi propia cuenta y me siento más segura con los comandos que usé. Definí cómo clasificar las respuestas y dar seguimiento a los compromisos de entrega.
+**Aprendí:** Recordar los objetivos del proyecto me ayuda a decidir. Podemos volver y modificar las reglas que lo necesiten.
+**Me costó:** Definir bien ciertas reglas.
+**Duda para el facilitador:** Ninguna por ahora. Consultaré con Student Success cómo proceder si no hay respuesta por WhatsApp.
+**Commits:** 174e0ad, 2a7b9fe, 6d33c1b, c746069, ad3a4bf.
+**Siguiente paso:** Dedicar 20 minutos a afinar las reglas y clasificaciones antes de las pruebas. Revisar tres compromisos ficticios (entrega puntual, tardía y pendiente) y anotar el estado y la acción esperados para cada uno.
+**Retos completados:** Ninguno nuevo en este bloque.
+
 ### 2026-12-21 · Pausa de la sesión
 Definí el seguimiento de compromisos pendientes. Queda abierta la decisión sobre qué hacer cuando un estudiante no responde por WhatsApp. Antes de definir una regla, consultaré a quien desempeña actualmente el rol de Student Success. Retomar aquí con su experiencia sobre cuándo y cómo volver a contactar al estudiante.
