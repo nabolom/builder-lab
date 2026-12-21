@@ -170,6 +170,56 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 
 -->
 
+### 2026-12-21 · Cierre de semana · Success Tracker
+
+**Hice:** Avancé por mi propia cuenta y me siento más segura con los comandos que usé. Definí cómo clasificar las respuestas y dar seguimiento a los compromisos de entrega.
+**Aprendí:** Recordar los objetivos del proyecto me ayuda a decidir. Podemos volver y modificar las reglas que lo necesiten.
+**Me costó:** Definir bien ciertas reglas.
+**Duda para el facilitador:** Ninguna por ahora. Consultaré con Student Success cómo proceder si no hay respuesta por WhatsApp.
+**Commits:** 174e0ad, 2a7b9fe, 6d33c1b, c746069, ad3a4bf.
+**Siguiente paso:** Dedicar 20 minutos a afinar las reglas y clasificaciones antes de las pruebas. Revisar tres compromisos ficticios (entrega puntual, tardía y pendiente) y anotar el estado y la acción esperados para cada uno.
+**Retos completados:** Ninguno nuevo en este bloque.
+
+### 2026-12-21 · Pausa de la sesión
+Definí el seguimiento de compromisos pendientes. Queda abierta la decisión sobre qué hacer cuando un estudiante no responde por WhatsApp. Antes de definir una regla, consultaré a quien desempeña actualmente el rol de Student Success. Retomar aquí con su experiencia sobre cuándo y cómo volver a contactar al estudiante.
+
+### 2026-12-21 · Criterio vigente de finalización
+Reemplacé la distinción anterior por una sola regla. Para finalizar se requieren las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Este criterio también determina quién cuenta en el numerador de recuperación entre estudiantes con rezago. Las evaluaciones externas opcionales quedan fuera.
+
+Confirmé que WhatsApp es el canal habitual de acompañamiento individual. El envío es manual. Para medir la intervención cuenta el momento del envío, no la aprobación del borrador. Sigue definir cómo registrar el envío.
+
+Elegí el botón «Mensaje enviado» para registrar el contacto individual por WhatsApp. Propone la fecha y hora actuales, permite corregir ambas y admite observaciones opcionales. El seguimiento usa la hora real del envío. Sigue definir cómo registrar la respuesta del estudiante.
+
+Elegí registrar la respuesta del estudiante con una categoría y observaciones opcionales vinculadas al contacto por WhatsApp. «Sin respuesta» indica que todavía no se registró una contestación. Sigue definir cómo dar seguimiento a los compromisos de entrega.
+
+Elegí registrar la fecha y las actividades de cada compromiso para verificar su cumplimiento automáticamente al importar reportes válidos. La fecha real de entrega permite reconocer el cumplimiento aunque el reporte llegue después. Se propone incluir todo el día acordado. Sigue definir cómo intervenir si quedan pendientes después de esa fecha.
+
+Elegí mostrar la alerta «Compromiso pendiente de seguimiento» y sugerir un mensaje editable si un corte válido confirma pendientes tras la fecha acordada. Con tres o más actividades vencidas en total, se añade un plan de recuperación. El envío por WhatsApp sigue siendo manual. Sigue revisar el caso de un estudiante que no responde.
+
+### 2026-12-21 · Success Tracker · Historial de entregas
+Elegí actualizar el estado vigente y conservar el historial de cambios por estudiante y actividad. Cada cambio se identifica por los cortes comparados. Repetir un reporte no duplica el historial.
+Sigue revisar con datos ficticios qué ocurre cuando cambia la calificación sin cambiar el estado de entrega.
+
+Acepté las cinco clasificaciones de seguimiento por entrega. El avance autónomo sería poco frecuente porque solemos intervenir desde la primera falta detectada. Antes de revisar calificaciones, falta precisar qué intervención cuenta con una entrega vencida.
+
+Acordamos probar 24 horas desde el envío del recordatorio grupal cuando hay una entrega vencida. Si sigue pendiente en el primer corte válido al cumplirse el plazo o después, corresponde contacto individual. Con dos o más no se espera. El intervalo es una hipótesis para el próximo piloto. Falta decidir si el recordatorio grupal cuenta para medir recuperación.
+
+Elegí distinguir la recuperación posterior al recordatorio grupal de la posterior al contacto individual. Si hubo ambos antes de la entrega, se propone conservar los dos eventos y contar la entrega una vez bajo contacto individual. Sigue validar este criterio con un ejemplo. Una entrega recuperada no implica que el estudiante esté al corriente.
+
+Elegí «En recuperación parcial» cuando, tras una intervención, el estudiante entrega parte de lo vencido y aún tiene pendientes. Si entrega dos de tres, su rezago baja de crítico a leve. La recuperación se completa al quedar al corriente. Sigue confirmar cómo se calculó el 71 % del piloto anterior para comparar resultados.
+
+Confirmé cómo se calculó el 71 % del piloto anterior. Se divide el número de estudiantes que tuvieron rezago y completaron el curso con todas sus actividades pendientes resueltas entre el total de estudiantes que tuvieron rezago y se multiplica por 100. La recuperación parcial sirve para el seguimiento. Solo la finalización del curso con todos los pendientes resueltos cuenta en el numerador. Sigue validar la fórmula con un ejemplo ficticio.
+
+Definí la finalización exitosa como completar las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Falta confirmar si el 71 % histórico de recuperación exigía también ese promedio.
+
+Acordamos hablar de finalización del curso y finalización exitosa. Cada estudiante elige si realiza las evaluaciones externas opcionales. Estas quedan fuera del seguimiento y de los indicadores de Success Tracker.
+
+Mantendremos dos conceptos. «Finalización» indica que se completaron las siete entregas y se presentó el examen. «Finalización exitosa» exige además un promedio ponderado de al menos 70/100.
+
+### 2026-12-18 · R3 completado
+Corregí `git comit` a `git commit`. Aprendí a distinguir un error de escritura de uno de ubicación. Entré a `builder-lab` y confirmé con `git status` que no había cambios pendientes.
+Sigue identificar cuándo verificar la ubicación en Success Tracker.
+
 ### 2026-12-17 · Publicación del PRD 1.1
 
 **Hice:** Actualicé el PRD e integré las cuatro historias de usuario. Elegí un modelo híbrido. Las reglas verifican fechas, avance y riesgo académico. La IA propone mensajes y planes que Student Success revisa, edita y aprueba antes del envío manual.
@@ -240,53 +290,3 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 **Resultado:** RESULTADO: TODO LISTO (11 revisiones).
 **Aprendí:** `pwd` muestra la carpeta actual.
 **Siguiente paso:** Usar `$idea` si aún no he elegido un problema para el taller.
-
-### 2026-12-18 · R3 completado
-Corregí `git comit` a `git commit`. Aprendí a distinguir un error de escritura de uno de ubicación. Entré a `builder-lab` y confirmé con `git status` que no había cambios pendientes.
-Sigue identificar cuándo verificar la ubicación en Success Tracker.
-
-### 2026-12-21 · Success Tracker · Historial de entregas
-Elegí actualizar el estado vigente y conservar el historial de cambios por estudiante y actividad. Cada cambio se identifica por los cortes comparados. Repetir un reporte no duplica el historial.
-Sigue revisar con datos ficticios qué ocurre cuando cambia la calificación sin cambiar el estado de entrega.
-
-Acepté las cinco clasificaciones de seguimiento por entrega. El avance autónomo sería poco frecuente porque solemos intervenir desde la primera falta detectada. Antes de revisar calificaciones, falta precisar qué intervención cuenta con una entrega vencida.
-
-Acordamos probar 24 horas desde el envío del recordatorio grupal cuando hay una entrega vencida. Si sigue pendiente en el primer corte válido al cumplirse el plazo o después, corresponde contacto individual. Con dos o más no se espera. El intervalo es una hipótesis para el próximo piloto. Falta decidir si el recordatorio grupal cuenta para medir recuperación.
-
-Elegí distinguir la recuperación posterior al recordatorio grupal de la posterior al contacto individual. Si hubo ambos antes de la entrega, se propone conservar los dos eventos y contar la entrega una vez bajo contacto individual. Sigue validar este criterio con un ejemplo. Una entrega recuperada no implica que el estudiante esté al corriente.
-
-Elegí «En recuperación parcial» cuando, tras una intervención, el estudiante entrega parte de lo vencido y aún tiene pendientes. Si entrega dos de tres, su rezago baja de crítico a leve. La recuperación se completa al quedar al corriente. Sigue confirmar cómo se calculó el 71 % del piloto anterior para comparar resultados.
-
-Confirmé cómo se calculó el 71 % del piloto anterior. Se divide el número de estudiantes que tuvieron rezago y completaron el curso con todas sus actividades pendientes resueltas entre el total de estudiantes que tuvieron rezago y se multiplica por 100. La recuperación parcial sirve para el seguimiento. Solo la finalización del curso con todos los pendientes resueltos cuenta en el numerador. Sigue validar la fórmula con un ejemplo ficticio.
-
-Definí la finalización exitosa como completar las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Falta confirmar si el 71 % histórico de recuperación exigía también ese promedio.
-
-Acordamos hablar de finalización del curso y finalización exitosa. Cada estudiante elige si realiza las evaluaciones externas opcionales. Estas quedan fuera del seguimiento y de los indicadores de Success Tracker.
-
-Mantendremos dos conceptos. «Finalización» indica que se completaron las siete entregas y se presentó el examen. «Finalización exitosa» exige además un promedio ponderado de al menos 70/100.
-
-### 2026-12-21 · Criterio vigente de finalización
-Reemplacé la distinción anterior por una sola regla. Para finalizar se requieren las siete entregas, presentar el examen y obtener un promedio ponderado de al menos 70/100. Este criterio también determina quién cuenta en el numerador de recuperación entre estudiantes con rezago. Las evaluaciones externas opcionales quedan fuera.
-
-Confirmé que WhatsApp es el canal habitual de acompañamiento individual. El envío es manual. Para medir la intervención cuenta el momento del envío, no la aprobación del borrador. Sigue definir cómo registrar el envío.
-
-Elegí el botón «Mensaje enviado» para registrar el contacto individual por WhatsApp. Propone la fecha y hora actuales, permite corregir ambas y admite observaciones opcionales. El seguimiento usa la hora real del envío. Sigue definir cómo registrar la respuesta del estudiante.
-
-Elegí registrar la respuesta del estudiante con una categoría y observaciones opcionales vinculadas al contacto por WhatsApp. «Sin respuesta» indica que todavía no se registró una contestación. Sigue definir cómo dar seguimiento a los compromisos de entrega.
-
-Elegí registrar la fecha y las actividades de cada compromiso para verificar su cumplimiento automáticamente al importar reportes válidos. La fecha real de entrega permite reconocer el cumplimiento aunque el reporte llegue después. Se propone incluir todo el día acordado. Sigue definir cómo intervenir si quedan pendientes después de esa fecha.
-
-Elegí mostrar la alerta «Compromiso pendiente de seguimiento» y sugerir un mensaje editable si un corte válido confirma pendientes tras la fecha acordada. Con tres o más actividades vencidas en total, se añade un plan de recuperación. El envío por WhatsApp sigue siendo manual. Sigue revisar el caso de un estudiante que no responde.
-
-### 2026-12-21 · Cierre de semana · Success Tracker
-
-**Hice:** Avancé por mi propia cuenta y me siento más segura con los comandos que usé. Definí cómo clasificar las respuestas y dar seguimiento a los compromisos de entrega.
-**Aprendí:** Recordar los objetivos del proyecto me ayuda a decidir. Podemos volver y modificar las reglas que lo necesiten.
-**Me costó:** Definir bien ciertas reglas.
-**Duda para el facilitador:** Ninguna por ahora. Consultaré con Student Success cómo proceder si no hay respuesta por WhatsApp.
-**Commits:** 174e0ad, 2a7b9fe, 6d33c1b, c746069, ad3a4bf.
-**Siguiente paso:** Dedicar 20 minutos a afinar las reglas y clasificaciones antes de las pruebas. Revisar tres compromisos ficticios (entrega puntual, tardía y pendiente) y anotar el estado y la acción esperados para cada uno.
-**Retos completados:** Ninguno nuevo en este bloque.
-
-### 2026-12-21 · Pausa de la sesión
-Definí el seguimiento de compromisos pendientes. Queda abierta la decisión sobre qué hacer cuando un estudiante no responde por WhatsApp. Antes de definir una regla, consultaré a quien desempeña actualmente el rol de Student Success. Retomar aquí con su experiencia sobre cuándo y cómo volver a contactar al estudiante.
