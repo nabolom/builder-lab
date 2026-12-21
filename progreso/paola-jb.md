@@ -244,3 +244,11 @@ Creemos que importar los reportes, priorizar casos y preparar borradores persona
 ### 2026-12-18 · R3 completado
 Corregí `git comit` a `git commit`. Aprendí a distinguir un error de escritura de uno de ubicación. Entré a `builder-lab` y confirmé con `git status` que no había cambios pendientes.
 Sigue identificar cuándo verificar la ubicación en Success Tracker.
+
+### 2026-12-21 · Success Tracker · Historial de entregas
+Elegí actualizar el estado vigente y conservar el historial de cambios por estudiante y actividad. Cada cambio se identifica por los cortes comparados. Repetir un reporte no duplica el historial.
+Sigue revisar con datos ficticios qué ocurre cuando cambia la calificación sin cambiar el estado de entrega.
+
+Acepté las cinco clasificaciones de seguimiento por entrega. El avance autónomo sería poco frecuente porque solemos intervenir desde la primera falta detectada. Antes de revisar calificaciones, falta precisar qué intervención cuenta con una entrega vencida.
+
+Acordamos probar 24 horas desde el envío del recordatorio grupal cuando hay una entrega vencida. Si sigue pendiente en el primer corte válido al cumplirse el plazo o después, corresponde contacto individual. Con dos o más no se espera. El intervalo es una hipótesis para el próximo piloto. Falta decidir si el recordatorio grupal cuenta para medir recuperación.

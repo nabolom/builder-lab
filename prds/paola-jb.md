@@ -74,6 +74,8 @@ Success Tracker permite identificar en cada corte a quién contactar y preparar 
 **HU-1 · Actualizar el corte**
 Como responsable de Student Success, quiero importar el reporte para evitar recapturar avances.
 - Dado un Excel o CSV válido, cuando lo importe dos veces, entonces veré un registro por estudiante y actividad en el corte, sin duplicados.
+- Dado un corte válido más reciente donde cambia el estado de una entrega, cuando lo importe, entonces veré el nuevo estado y podré consultar el anterior y el nuevo con las fechas y horas de ambos cortes para ese estudiante y actividad.
+- Si vuelvo a importar el mismo reporte o el estado sigue igual en el siguiente corte, no se agregará un cambio al historial de esa entrega.
 - Dado un archivo sin identificador, cuando lo cargue, entonces veré la columna faltante y se conservará el último corte válido.
 - Dado un formato incompatible, cuando intente importarlo, entonces veré qué formatos se aceptan y el último corte válido seguirá disponible.
 - Dado un reporte anterior al corte vigente, cuando intente cargarlo, entonces veré ambas fechas y el reporte anterior no sustituirá al actual.
@@ -82,7 +84,9 @@ Como responsable de Student Success, quiero importar el reporte para evitar reca
 
 **HU-2 · Priorizar contactos**
 Como responsable de Student Success, quiero filtrar por grupo para identificar a quién contactar en cada corte.
-- Dado un calendario confirmado, cuando consulte el grupo, entonces veré el avance grupal e individual y el nivel por tareas vencidas sin entregar. Con 0 está al corriente, con 1 el rezago es leve, con 2 moderado y con 3 o más crítico. Solo los últimos dos requieren contacto individual.
+- Dado un calendario confirmado, cuando consulte el grupo, entonces veré el avance grupal e individual y el nivel por tareas vencidas sin entregar. Con 0 está al corriente, con 1 el rezago es leve, con 2 moderado y con 3 o más crítico.
+- Con una entrega vencida, si el recordatorio grupal se envió el lunes a las 12:00 y la actividad sigue pendiente, el martes a las 7:00 aún no se sugerirá contacto individual. A las 12:00 sí se sugerirá si el corte confirma que sigue pendiente. Si ya entregó, se descartará la sugerencia.
+- Con dos o más entregas vencidas se sugerirá contacto individual sin esperar a que se cumplan las 24 horas.
 - Dado un plazo desconocido, cuando consulte el corte, entonces veré «Fecha por confirmar» y la tarea no contará como vencida.
 - Fuera de alcance: penalizaciones por incumplir el corte.
 
@@ -115,11 +119,29 @@ Como responsable de Student Success, quiero distinguir riesgo académico de reza
 ### Seguimiento por corte
 El reporte contiene identificador, grupo, porcentaje de avance, estado y fecha de cada entrega y calificaciones. La agenda aporta los vencimientos. Una entrega sin evaluar no cuenta como vencida sin entregar.
 
+**Seguimiento de cada entrega**
+
+| Clasificación | Cuándo aplica |
+|---|---|
+| Avance normal | Se entregó dentro del plazo. |
+| Avance autónomo | Se entregó fuera de plazo sin intervención previa de Student Success para esa falta. |
+| Recuperación posterior a intervención | Se entregó fuera de plazo después de una intervención para esa falta. El orden temporal por sí mismo no demuestra causalidad. |
+| En seguimiento | La entrega sigue vencida y pendiente después de una intervención. |
+| Pendiente de intervención | La entrega está vencida y pendiente, sin intervención previa. |
+
+Student Success suele intervenir al detectar la primera falta, por lo que se espera que el avance autónomo sea poco frecuente. Registrar la fecha, hora y tipo de intervención y las actividades relacionadas. Comparar con la hora real de entrega. Si los datos no permiten determinar el orden, solicitar revisión sin inferirlo de la hora de importación.
+
+**Regla provisional de 24 horas.** Con una sola entrega vencida, registrar el envío efectivo del recordatorio grupal. En el primer corte válido al cumplirse 24 horas desde el envío o después, sugerir contacto individual si la misma entrega sigue pendiente. Si falta la hora del envío, pedir confirmación antes de calcular el plazo. El envío del mensaje individual sigue siendo manual. Revisar el intervalo con los resultados del próximo piloto.
+
+Para medir la recuperación queda por decidir si el recordatorio grupal cuenta como intervención. Registrar por separado los recordatorios grupales y los contactos individuales.
+
+**Nivel de rezago por estudiante**
+
 | Tareas vencidas sin entregar | Nivel | Intervención |
 |---:|---|---|
 | 0 | Al corriente | Reconocimiento grupal |
-| 1 | Leve | Recordatorio grupal |
-| 2 | Moderado | Contacto individual para conocer la situación, ofrecer apoyo y recordar fechas |
+| 1 | Leve | Recordatorio grupal y contacto individual si persiste el rezago tras 24 horas desde el envío |
+| 2 | Moderado | Contacto individual prioritario para conocer la situación, ofrecer apoyo y recordar fechas |
 | 3 o más | Crítico | Contacto individual más un plan personalizado que priorice las tareas indispensables antes del cierre |
 
 Con dos tareas vencidas y una entregada sin nota, corresponde seguimiento moderado. Si el estudiante reporta que subió una tarea en otro lugar, verificar el registro antes de sugerir acciones. Student Success resuelve dudas de orientación, escala problemas técnicos y coordina una sesión de Teams si persisten.
@@ -145,6 +167,6 @@ Inicio el 11 de enero. Fechas sujetas a confirmación oficial.
 
 ### Medición del piloto
 
-Incluir carga, revisión, contacto, elaboración de planes y trabajo fuera de horario. Medir aparte las cinco horas semanales dedicadas a producir 15–21 artes grupales. Comparar los resultados de calidad con los mismos criterios del piloto anterior. El tiempo de respuesta observado fue de 1 a 15 minutos. Falta definir el plazo de contacto proactivo.
+Incluir carga, revisión, contacto, elaboración de planes y trabajo fuera de horario. Medir aparte las cinco horas semanales dedicadas a producir 15–21 artes grupales. Comparar los resultados de calidad con los mismos criterios del piloto anterior. El tiempo de respuesta observado fue de 1 a 15 minutos. Medir el tiempo entre el recordatorio grupal y el contacto individual para evaluar el plazo provisional de 24 horas.
 
 Si no se cumple la meta de tiempo, medir cada paso del proceso. Si disminuye la calidad, revisar los casos y mensajes antes de ampliar el uso. En las pruebas con datos ficticios, priorizar la compatibilidad del archivo y la calidad de los datos.
