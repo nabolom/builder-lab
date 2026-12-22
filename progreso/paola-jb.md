@@ -302,3 +302,11 @@ Si persiste el rezago sin respuesta, ambas partes continúan el seguimiento. En 
 Revisé tres casos ficticios. Para las dos entregas a tiempo (C) y las dos con una tardía (B), Student Success valida manualmente antes de cerrar. Si faltan dos de tres tras el plazo (D), se muestra únicamente la alerta con ambas actividades. Student Success decide el siguiente paso.
 
 Aprendí a distinguir la detección automática del cierre manual. Elegí la opción C. La fecha es obligatoria y la hora es opcional. Sin hora explícita se aceptan entregas hasta las 23:59 del día acordado.
+
+### 2026-12-21 · Revisión local de 03e409b
+
+Resultado CORRIGE. Revisé la rama frente a la copia local de origin/main. No pude consultar el PR en GitHub. Falta aclarar qué regla prevalece cuando un compromiso vence con dos actividades pendientes. Repetir el caso C y comprobar que solo aparece la alerta, sin sugerencia adicional de contacto por esas actividades.
+
+Acordé dar prioridad a la alerta de compromiso vencido para las mismas actividades. Añadí al PRD el caso de dos entregas pendientes de tres. El resultado esperado es una sola alerta sin sugerencia adicional de contacto.
+
+Resultado final de la revisión local de documentación: PASA. El estudiante ya respondió y acordó una acción con fecha de entrega. La alerta permite revisar ese compromiso sin sugerir otro contacto por las mismas actividades.

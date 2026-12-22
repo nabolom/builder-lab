@@ -87,6 +87,8 @@ Como responsable de Student Success, quiero filtrar por grupo para identificar a
 - Dado un calendario confirmado, cuando consulte el grupo, entonces veré el avance grupal e individual y el nivel por tareas vencidas sin entregar. Con 0 está al corriente, con 1 el rezago es leve, con 2 moderado y con 3 o más crítico.
 - Con una entrega vencida, si el recordatorio grupal se envió el lunes a las 12:00 y la actividad sigue pendiente, el martes a las 7:00 aún no se sugerirá contacto individual. A las 12:00 sí se sugerirá si el corte confirma que sigue pendiente. Si ya entregó, se descartará la sugerencia.
 - Con dos o más entregas vencidas se sugerirá contacto individual sin esperar a que se cumplan las 24 horas.
+- La alerta «Compromiso pendiente de seguimiento» tiene prioridad sobre ambas reglas de contacto individual. Mientras esté activa, no se sugerirá contacto por las actividades incluidas en ella. Para las demás actividades vencidas se aplican las reglas anteriores.
+- Si el compromiso de entregar tres actividades vence el miércoles y el corte del jueves a las 7:00 confirma que faltan dos, se mostrará una sola alerta con ambas actividades, sin sugerencia adicional de contacto. Student Success decidirá cómo proceder.
 - Dado un plazo desconocido, cuando consulte el corte, entonces veré «Fecha por confirmar» y la tarea no contará como vencida.
 - Fuera de alcance: penalizaciones por incumplir el corte.
 
