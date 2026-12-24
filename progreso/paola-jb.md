@@ -310,3 +310,74 @@ Resultado CORRIGE. Revisé la rama frente a la copia local de origin/main. No pu
 Acordé dar prioridad a la alerta de compromiso vencido para las mismas actividades. Añadí al PRD el caso de dos entregas pendientes de tres. El resultado esperado es una sola alerta sin sugerencia adicional de contacto.
 
 Resultado final de la revisión local de documentación: PASA. El estudiante ya respondió y acordó una acción con fecha de entrega. La alerta permite revisar ese compromiso sin sugerir otro contacto por las mismas actividades.
+
+### 2026-12-22 · Arranque
+El diagnóstico marcó tres pendientes. Confirmé origin en nabolom/builder-lab. Codex funciona en la app. Queda verificar la sesión de GitHub y la detección del mentor desde PowerShell local. Sigue ejecutar gh auth status.
+
+PowerShell local confirmó la sesión activa de GitHub por HTTPS. Falta comprobar codex --version.
+
+PowerShell local confirmó codex-cli 0.179.0. RESULTADO: TODO LISTO (11 revisiones, incluidas las comprobaciones manuales). Sigue confirmar cómo se calculó el 71 % del piloto anterior.
+
+### 2026-12-23 · Success Tracker
+Validé la fórmula de recuperación con datos ficticios. De 200 estudiantes con rezago, 150 finalizaron el curso. El 75 % supera la meta del 71 % por 4 puntos porcentuales. Cada estudiante cuenta una vez. Sigue definir qué mostrar si nadie tuvo rezago. El ejemplo no confirma el umbral de calificación del piloto anterior.
+
+Elegí la opción C. Si nadie tuvo rezago durante el curso, el tablero muestra «Sin estudiantes con rezago» sin calcular ni mostrar un porcentaje. Sigue comprobar el caso con estudiantes en rezago y cero recuperaciones.
+
+Elegí la opción A. Si hubo estudiantes con rezago y ninguno de ellos finalizó el curso, el tablero muestra «0 % de recuperación». Validé el caso de 0 de 50. Sigue comprobar cómo se cuentan los episodios repetidos.
+
+Confirmé que cada estudiante cuenta una sola vez por curso. Si tuvo tres episodios de rezago y finalizó el curso, suma uno al numerador y uno al denominador. Queda cerrada la validación de los ejemplos del indicador de recuperación.
+
+Con siete entregas y examen presentado, un promedio ponderado menor de 70 corresponde a «Finalización» y uno de 70 o más a «Finalización exitosa». Sigue revisar cómo se agrupan ambos resultados en las métricas.
+
+Elegí A para la meta de recuperación del 71 %. Cuentan «Finalización» y «Finalización exitosa», una vez por estudiante con rezago, independientemente del promedio. Sigue definir el alcance de la meta de finalización del 90 %.
+
+Elegí A para la meta de finalización del certificado (≥ 90 %). Se incluyen «Finalización» y «Finalización exitosa» y se cuenta una sola vez a cada estudiante.
+
+El tablero mostrará la finalización global sin desglose. Hoy registro las interacciones realizadas sin medir el tiempo de seguimiento. Queda definir cómo evaluar la meta de dos horas diarias en el piloto.
+
+Elegí B. El cronómetro de Success Tracker suma el tiempo activo del día sin contar pausas. Documenté la prueba de 75 minutos y el límite de 120. Sigue definir qué pasa al cerrar el tablero con el cronómetro activo.
+
+Elegí C. Si cierro Success Tracker con el cronómetro activo, al volver puedo confirmar o corregir la hora de finalización. El periodo cuenta una sola vez hasta la hora confirmada.
+
+El cronómetro sigue sin alertas al superar dos horas. La meta se evalúa al cierre del piloto con el promedio diario (≤ 120 minutos). Falta definir qué días entran en el promedio.
+
+Elegí C. El promedio del piloto incluye únicamente los días con actividades de seguimiento. Cada día cuenta una vez aunque haya varios periodos. La meta es de hasta 120 minutos por día de seguimiento.
+
+Corregí el antecedente de satisfacción con Student Success. El piloto anterior tuvo menciones positivas en entrevistas, sin medición cuantitativa específica. El 95 % queda como propuesta por confirmar. Se incluirá una pregunta en las encuestas de medio término y cierre. Sigue definir la pregunta y la escala.
+
+Corrección de satisfacción. La única medición será al cierre del piloto. Guardé la pregunta propuesta, la escala de 1 a 5 y la opción «No identifico haber recibido acompañamiento». Queda definir el cálculo y confirmar la meta.
+
+Confirmé la meta de satisfacción de al menos 90 % en la encuesta de cierre. El CSAT incluye las respuestas 4 y 5 sobre las de 1 a 5. Quienes no identifican acompañamiento se reportan aparte sobre el total de respuestas a la pregunta.
+
+La encuesta de cierre se realizará en Microsoft Forms. Se prevé cargar el Excel exportado en Success Tracker. Sigue identificar el formato de la columna de satisfacción con un ejemplo sin datos personales.
+
+La encuesta de Microsoft Forms está en construcción. La posición 24 es provisional. Cuando esté disponible el Excel de prueba, verificar el encabezado y las seis opciones con datos ficticios.
+
+Confirmé que los indicadores se actualizarán durante el piloto y las metas se evaluarán al cierre. La satisfacción queda pendiente hasta importar la encuesta. La opción C de resumen y detalle sigue como propuesta.
+
+Descarté las cuatro tarjetas del tablero principal. El único indicador del piloto visible allí será el tiempo promedio diario. Los cuatro indicadores se podrán consultar en «Resultados del piloto».
+
+Elegí A y D. Primero veré el estado del grupo y después los pendientes por actividad vencida. Sigue definir qué veré al seleccionar una actividad.
+
+Elegí C. Al seleccionar una actividad vencida, veré quiénes siguen pendientes, su nivel de rezago y el último seguimiento. Podré preparar mensajes individuales en esa misma vista. El envío seguirá siendo manual.
+
+Elegí C. Podré preparar mensajes individuales o en lote desde la actividad vencida. Cada estudiante tendrá un borrador personalizado con revisión individual y envío manual por WhatsApp.
+
+Elegí C. Cada borrador parte de todas las actividades pendientes del estudiante. Puedo elegir cuáles mencionar sin modificar el rezago ni los demás borradores del lote.
+
+Elegí C. Los borradores individuales y en lote consideran los pendientes actuales, las interacciones anteriores y los compromisos de recuperación. Si ya hay una fecha acordada, el borrador evita pedirla otra vez.
+
+Elegí C. Los mensajes mantendrán un tono cercano y empático. La urgencia dependerá del rezago, el historial y los plazos confirmados. Sigue revisar un ejemplo con vencimiento hoy.
+
+La ficha individual se abrirá en una pantalla independiente. Podré mantener abiertas las cinco secciones o cualquier combinación de ellas. Al volver al tablero conservaré los filtros y la posición.
+
+Decidí que al cambiar de estudiante la ficha volverá a su estado inicial. Queda definir qué secciones se abrirán de inicio.
+
+### 2026-12-24 · Ficha individual
+Elegí C. Cada ficha se abre con Información general y Actividades pendientes desplegadas y las otras tres secciones cerradas.
+
+Decidí mostrar el indicador de riesgo académico y su alerta únicamente en Desempeño académico. El nivel de rezago permanece en Información general.
+
+Confirmé los siete campos de Información general. Para limitar los datos personales visibles, dejé fuera de la ficha el correo y el número de teléfono o WhatsApp.
+
+Dejé pendiente decidir si mostrar puntos acumulados y promedio máximo posible en Desempeño académico. Se mantiene el cálculo interno de riesgo académico. Sigue revisar cómo presentar estos datos con claridad.
